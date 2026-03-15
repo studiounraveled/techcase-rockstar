@@ -1,0 +1,4382 @@
+USER_ID;SEX;AGE_CATEGORY;RAW_ARTIST;RAW_SONG
+333;female;55-64;Pink Floyd;Hey You
+333;female;55-64;Tom Petty;I Won't Back Down
+333;female;55-64;Billy Squier;The Stroke
+333;female;55-64;Heart;Barracuda
+333;female;55-64;Foreigner;Juke Box Hero
+333;female;55-64;Van Halen;Jump
+333;female;55-64;Pink Floyd;Comfortably Numb
+333;female;55-64;Pink Floyd;Time
+333;female;55-64;Fleetwood Mac;Dreams
+333;female;55-64;AC/DC;Thunderstruck
+333;female;55-64;Pink Floyd;Hey You
+333;female;55-64;Pink Floyd;Hey You
+156;female;25-34;Pink Floyd;Comfortably Numb
+156;female;25-34;Lynyrd Skynyrd;Simple Man
+156;female;25-34;Steppenwolf;Born to Be Wild
+156;female;25-34;Lynyrd Skynyrd;Free Bird
+156;female;25-34;Boston;More Than a Feeling
+156;female;25-34;Pink Floyd;Money/
+156;female;25-34;Lynyrd Skynyrd;Simple Man
+156;female;25-34;Blue Oyster Cult;Burnin' For You
+156;female;25-34;Pink Floyd;Hey You
+156;female;25-34;Black Sabbath;Sweet Leaf
+156;female;25-34;The Doors;People Are Strange
+156;female;25-34;Led Zeppelin;Over the Hills and Far Away
+156;female;25-34;Lynyrd Skynyrd;Free Bird
+156;female;25-34;Boston;Smokin'
+668;female;45-54;Supertramp;The Logical Song
+668;female;45-54;Aerosmith;Dream On
+668;female;45-54;AC/DC;You Shook Me All Night Long
+668;female;45-54;Foreigner;Juke Box Hero
+668;female;45-54;Aerosmith;Walk This Way
+668;female;45-54;Fleetwood Mac;Go Your Own Way
+668;female;45-54;Van Halen;Unchained
+668;female;45-54;The Rolling Stones;Start Me Up
+668;female;45-54;Journey;Any Way You Want It
+668;female;45-54;Supertramp;Goodbye Stranger
+668;female;45-54;AC/DC;Highway to Hell
+668;female;45-54;Pat Benatar;Heartbreaker
+668;female;45-54;Molly Hatchet;Flirtin' With Disaster
+606;male;35-44;Steve Miller Band;Rock'n Me
+606;male;35-44;Van Halen;Unchained
+606;male;35-44;Bad Company;Can't Get Enough
+606;male;35-44;Queen;Killer Queen
+606;male;35-44;Eagles;Hotel California
+606;male;35-44;Heart;Crazy On You
+606;male;35-44;Queen / David Bowie;Under Pressure
+606;male;35-44;Bad Company;Feel Like Makin' Love
+606;male;35-44;Aerosmith;Walk This Way
+562;female;35-44;AC/DC;Hells Bells
+562;female;35-44;AC/DC;Back In Black
+562;female;35-44;AC/DC;Thunderstruck
+562;female;35-44;Queen;You're My Best Friend
+562;female;35-44;Queen;Killer Queen
+562;female;35-44;Queen;Another One Bites The Dust
+562;female;35-44;Queen;Another One Bites The Dust
+562;female;35-44;Led Zeppelin;Rock And Roll
+562;female;35-44;AC/DC;Highway to Hell
+562;female;35-44;.38 Special;Hold On Loosely
+562;female;35-44;Boston;More Than a Feeling
+562;female;35-44;AC/DC;T.n.t.
+562;female;35-44;Queen;Bohemian Rhapsody
+390;male;55-64;Pink Floyd;Comfortably Numb
+390;male;55-64;Pink Floyd;Comfortably Numb
+390;male;55-64;The Marshall Tucker Band;Can't You See
+390;male;55-64;Creedence Clearwater Revival;Proud Mary
+390;male;55-64;Boston;Don't Look Back
+390;male;55-64;Foreigner;Hot Blooded
+390;male;55-64;Kansas;Carry on Wayward Son
+390;male;55-64;Boston;Don't Look Back
+390;male;55-64;Boston;Foreplay/long Time
+390;male;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+390;male;55-64;Billy Squier;The Stroke
+390;male;55-64;Foreigner;Urgent
+314;female;65+;The Marshall Tucker Band;Can't You See
+314;female;65+;Who;Behind Blue Eyes
+314;female;65+;Night Ranger;Sister Christian
+314;female;65+;Santana;Oye Como Va
+314;female;65+;Steve Miller Band;The Joker
+314;female;65+;Led Zeppelin;Over The Hills And Far Away
+314;female;65+;Aerosmith;Dream On
+314;female;65+;Santana;Oye Como Va
+314;female;65+;Led Zeppelin;Over the Hills and Far Away
+314;female;65+;Led Zeppelin;All My Love
+314;female;65+;Aerosmith;Rag Doll
+314;female;65+;Edgar Winter Group;Frankenstein
+314;female;65+;The Who;Behind Blue Eyes
+314;female;65+;Who;Won't Get Fooled Again
+314;female;65+;Bryan Adams;Summer Of '69
+283;female;35-44;AC/DC;T.n.t.
+283;female;35-44;Ram Jam;Black Betty
+283;female;35-44;Queen;Killer Queen
+283;female;35-44;Queen;Bohemian Rhapsody
+283;female;35-44;Queen;We Will Rock You/we Are The Champions
+283;female;35-44;Steppenwolf;Magic Carpet Ride
+283;female;35-44;Queen;Bohemian Rhapsody
+283;female;35-44;Queen;Fat Bottomed Girls
+283;female;35-44;Heart;Barracuda
+283;female;35-44;Rolling Stones;Honky Tonk Women
+283;female;35-44;AC/DC;Back In Black
+969;male;45-54;Bad Company;Burnin' Sky
+969;male;45-54;Deep Purple;Woman From Tokyo
+969;male;45-54;Steve Miller Band;The Joker
+969;male;45-54;AC/DC;You Shook Me All Night Long
+969;male;45-54;Deep Purple;Woman From Tokyo
+969;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+969;male;45-54;Rush;Freewill
+969;male;45-54;Billy Joel;You May Be Right
+969;male;45-54;Def Leppard;Pour Some Sugar On Me
+969;male;45-54;Queen / David Bowie;Under Pressure
+969;male;45-54;Led Zeppelin;D'yer Mak'er
+969;male;45-54;ZZ Top;Cheap Sunglasses
+969;male;45-54;Pat Benatar;Heartbreaker
+170;male;45-54;Steppenwolf;Born to Be Wild
+170;male;45-54;Journey;Don't Stop Believin'
+170;male;45-54;Electric Light Orchestra;Don't Bring Me Down
+170;male;45-54;J. Geils Band;Centerfold
+170;male;45-54;Aerosmith;Come Together
+170;male;45-54;ZZ Top;Cheap Sunglasses
+170;male;45-54;Rush;The Spirit of Radio
+170;male;45-54;Queen;Another One Bites The Dust
+170;male;45-54;Stevie Nicks;Edge of Seventeen
+170;male;45-54;Fleetwood Mac;Dreams
+170;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+166;male;55-64;Queen;We Will Rock You/we Are The Champions
+166;male;55-64;Pink Floyd;Hey You
+166;male;55-64;Boston;Don't Look Back
+166;male;55-64;Queen;Somebody To Love
+166;male;55-64;Aerosmith;Come Together
+166;male;55-64;Queen;We Will Rock You/we Are The Champions
+166;male;55-64;Boston;Peace Of Mind
+296;male;65+;Eddie Money;Shakin'
+296;male;65+;Steve Miller Band;The Joker
+296;male;65+;Led Zeppelin;Over the Hills and Far Away
+296;male;65+;Heart;Barracuda
+296;male;65+;Who;Won't Get Fooled Again
+296;male;65+;Who;Won't Get Fooled Again
+296;male;65+;The Marshall Tucker Band;Can't You See
+296;male;65+;Alice Cooper;No More Mr. Nice Guy
+296;male;65+;Steve Miller Band;The Joker
+552;male;25-34;Led Zeppelin;Black Dog
+552;male;25-34;Black Sabbath;Sweet Leaf
+552;male;25-34;Led Zeppelin;D'yer Mak'er
+552;male;25-34;Judas Priest;Living After Midnight
+552;male;25-34;Joe Walsh;All Night Long
+552;male;25-34;Led Zeppelin;Whole Lotta Love
+552;male;25-34;Alice Cooper;School's Out
+552;male;25-34;Dire Straits;Sultans of Swing
+552;male;25-34;Lynyrd Skynyrd;Free Bird
+552;male;25-34;Fleetwood Mac;Gypsy
+552;male;25-34;Lynyrd Skynyrd;Simple Man
+552;male;25-34;Led Zeppelin;Rock and Roll
+552;male;25-34;Led Zeppelin;Good Times Bad Times
+581;female;25-34;Lynyrd Skynyrd;Free Bird
+581;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+581;female;25-34;Journey;Stone In Love
+581;female;25-34;Pink Floyd;Time
+581;female;25-34;The Rolling Stones;Under My Thumb
+581;female;25-34;Dire Straits;Sultans Of Swing
+581;female;25-34;Lynyrd Skynyrd;Free Bird
+581;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+581;female;25-34;Fleetwood Mac;Gypsy
+581;female;25-34;Heart;Crazy On You
+581;female;25-34;Lynyrd Skynyrd;Free Bird
+1139;female;45-54;The Rolling Stones;Sympathy for the Devil
+1139;female;45-54;Van Halen;Jamie's Cryin'
+1139;female;45-54;Blue Oyster Cult;Burnin' For You
+1139;female;45-54;J. Geils Band;Centerfold
+1139;female;45-54;AC/DC;Highway To Hell
+1139;female;45-54;Rush;Freewill
+1139;female;45-54;Triumph;Lay It On The Line
+1139;female;45-54;Def Leppard;Animal
+1139;female;45-54;J. Geils Band;Centerfold
+1139;female;45-54;Styx;Renegade
+1139;female;45-54;Supertramp;The Logical Song
+1139;female;45-54;Pat Benatar;Heartbreaker
+159;male;25-34;Black Sabbath;Sweet Leaf
+159;male;25-34;Led Zeppelin;Ramble On
+159;male;25-34;Led Zeppelin;Black Dog
+159;male;25-34;Led Zeppelin;Kashmir
+159;male;25-34;Led Zeppelin;Over The Hills And Far Away
+159;male;25-34;Led Zeppelin;The Ocean
+159;male;25-34;Led Zeppelin;All My Love
+159;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+159;male;25-34;Aerosmith;Walk This Way
+159;male;25-34;Lynyrd Skynyrd;Free Bird
+159;male;25-34;Lynyrd Skynyrd;Free Bird
+159;male;25-34;Dire Straits;Sultans of Swing
+159;male;25-34;Boston;Don't Look Back
+512;female;25-34;Steppenwolf;Born to Be Wild
+512;female;25-34;Lynyrd Skynyrd;Simple Man
+512;female;25-34;Led Zeppelin;Immigrant Song
+512;female;25-34;Black Sabbath;Sweet Leaf
+512;female;25-34;The Police;Roxanne
+512;female;25-34;Eagles;Hotel California
+512;female;25-34;Lynyrd Skynyrd;Simple Man
+512;female;25-34;Black Sabbath;Paranoid
+512;female;25-34;Boston;Smokin'
+512;female;25-34;Judas Priest;Living After Midnight
+512;female;25-34;Pink Floyd;Money/
+512;female;25-34;Pink Floyd;Money/
+964;male;25-34;Lynyrd Skynyrd;Free Bird
+964;male;25-34;Led Zeppelin;Misty Mountain Hop
+964;male;25-34;Journey;Wheel In the Sky
+964;male;25-34;Lynyrd Skynyrd;Simple Man
+964;male;25-34;Led Zeppelin;Ramble On
+964;male;25-34;Dire Straits;Sultans of Swing
+964;male;25-34;Cheap Trick;I Want You to Want Me
+964;male;25-34;Led Zeppelin;Whole Lotta Love
+964;male;25-34;Led Zeppelin;Ramble On
+964;male;25-34;Heart;Barracuda
+556;male;18-24;The Rolling Stones;Under My Thumb
+556;male;18-24;David Bowie;Rebel Rebel
+556;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+556;male;18-24;Dire Straits;Sultans Of Swing
+556;male;18-24;The Rolling Stones;You Can't Always Get What You Want
+556;male;18-24;The Rolling Stones;You Can't Always Get What You Want
+556;male;18-24;Eddie Money;Two Tickets to Paradise
+556;male;18-24;Styx;Renegade
+1024;female;35-44;Heart;Crazy On You
+1024;female;35-44;AC/DC;You Shook Me All Night Long
+1024;female;35-44;AC/DC;Back In Black
+1024;female;35-44;Cream;White Room
+1024;female;35-44;Queen;Bohemian Rhapsody
+1024;female;35-44;.38 Special;Caught Up In You
+1024;female;35-44;Golden Earring;Radar Love
+1024;female;35-44;Queen;Fat Bottomed Girls
+1024;female;35-44;Queen;Another One Bites The Dust
+1024;female;35-44;Queen;You're My Best Friend
+674;female;45-54;J. Geils Band;Give It To Me
+674;female;45-54;Rush;Limelight
+674;female;45-54;Rush;Tom Sawyer
+674;female;45-54;Lynyrd Skynyrd;Gimme Three Steps
+674;female;45-54;Rush;The Spirit Of Radio
+674;female;45-54;Billy Joel;You May Be Right
+674;female;45-54;Stevie Nicks;Edge of Seventeen
+674;female;45-54;Foreigner;Urgent
+674;female;45-54;Buffalo Springfield;For What It's Worth
+118;male;35-44;The Who;Baba O'Riley
+118;male;35-44;Fleetwood Mac;The Chain
+118;male;35-44;Eddie Money;Shakin'
+118;male;35-44;Styx;Blue Collar Man
+118;male;35-44;Van Halen;Dance The Night Away
+118;male;35-44;Fleetwood Mac;Go Your Own Way
+118;male;35-44;Creedence Clearwater Revival;Have You Ever Seen the Rain?
+118;male;35-44;Fleetwood Mac;Gypsy
+118;male;35-44;Eddie Money;Take Me Home Tonight
+118;male;35-44;Van Halen;Dance the Night Away
+118;male;35-44;Boston;Foreplay / Long Time
+431;male;25-34;Led Zeppelin;Over the Hills and Far Away
+431;male;25-34;Dire Straits;Sultans Of Swing
+431;male;25-34;Led Zeppelin;The Ocean
+431;male;25-34;Boston;More Than a Feeling
+431;male;25-34;Led Zeppelin;D'yer Mak'er
+431;male;25-34;Led Zeppelin;D'yer Mak'er
+431;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+431;male;25-34;John Mellencamp;Jack & Diane
+431;male;25-34;Dire Straits;Sultans of Swing
+431;male;25-34;Lynyrd Skynyrd;Simple Man
+431;male;25-34;Dire Straits;Sultans of Swing
+431;male;25-34;Led Zeppelin;Over The Hills And Far Away
+970;male;55-64;Queen;We Will Rock You/we Are The Champions
+970;male;55-64;Scorpions;Rock You Like a Hurricane
+970;male;55-64;Buffalo Springfield;For What It's Worth
+970;male;55-64;Pink Floyd;Comfortably Numb
+970;male;55-64;Lynyrd Skynyrd;What's Your Name
+970;male;55-64;Boston;Peace Of Mind
+970;male;55-64;Foreigner;Hot Blooded
+970;male;55-64;Pink Floyd;Run Like Hell
+970;male;55-64;Foreigner;Head Games
+970;male;55-64;Fleetwood Mac;The Chain
+801;male;45-54;Journey;Don't Stop Believin'
+801;male;45-54;Eddie Money;Take Me Home Tonight
+801;male;45-54;Queen;Crazy Little Thing Called Love
+801;male;45-54;Police;Don't Stand So Close To Me
+801;male;45-54;Phil Collins;In the Air Tonight
+801;male;45-54;Supertramp;Goodbye Stranger
+801;male;45-54;Heart;Magic Man
+801;male;45-54;Pat Benatar;Heartbreaker
+801;male;45-54;Queen;Another One Bites The Dust
+801;male;45-54;Def Leppard;Animal
+801;male;45-54;Supertramp;Breakfast in America
+801;male;45-54;Police;Message In A Bottle
+801;male;45-54;Supertramp;Goodbye Stranger
+1180;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+1180;female;35-44;Led Zeppelin;Immigrant Song
+1180;female;35-44;Aerosmith;Dream On
+1180;female;35-44;AC/DC;You Shook Me All Night Long
+1180;female;35-44;Queen;Somebody To Love
+1180;female;35-44;Heart;Magic Man
+1180;female;35-44;Queen;Bohemian Rhapsody
+1180;female;35-44;Queen;Crazy Little Thing Called Love
+423;female;45-54;Van Halen;Dance the Night Away
+423;female;45-54;Rush;The Spirit of Radio
+423;female;45-54;Supertramp;The Logical Song
+423;female;45-54;Queen;Fat Bottomed Girls
+423;female;45-54;Pat Benatar;Hit Me With Your Best Shot
+423;female;45-54;Fleetwood Mac;Dreams
+423;female;45-54;Pat Benatar;Heartbreaker
+423;female;45-54;Yes;Long Distance Runaround/the Fish
+423;female;45-54;Van Halen;Unchained
+423;female;45-54;AC/DC;Hells Bells
+423;female;45-54;Triumph;Lay It On The Line
+423;female;45-54;Foreigner;Urgent
+423;female;45-54;Aerosmith;Sweet Emotion
+423;female;45-54;Journey;Lights
+545;male;65+;The Who;Behind Blue Eyes
+545;male;65+;AC/DC;Highway to Hell
+545;male;65+;U2;New Year's Day
+545;male;65+;Aerosmith;Dream On
+545;male;65+;Who;Won't Get Fooled Again
+545;male;65+;Who;Behind Blue Eyes
+545;male;65+;Deep Purple;Smoke On The Water
+794;female;55-64;Foreigner;Juke Box Hero
+794;female;55-64;Fleetwood Mac;Gypsy
+794;female;55-64;ZZ Top;Legs (Edit Version)
+794;female;55-64;Foreigner;Head Games
+794;female;55-64;Pink Floyd;Comfortably Numb
+794;female;55-64;Kansas;Carry On Wayward Son
+794;female;55-64;Def Leppard;Photograph
+794;female;55-64;Kiss;Detroit Rock City
+794;female;55-64;Santana;Black Magic Woman
+794;female;55-64;Billy Squier;The Stroke
+794;female;55-64;Foreigner;Juke Box Hero
+1194;male;45-54;Supertramp;The Logical Song
+1194;male;45-54;Foreigner;Head Games
+1194;male;45-54;Foreigner;Head Games
+1194;male;45-54;Rush;The Spirit of Radio
+1194;male;45-54;J. Geils Band;Centerfold
+1194;male;45-54;Rush;Tom Sawyer
+1194;male;45-54;ZZ Top;Cheap Sunglasses
+1194;male;45-54;Police;Don't Stand So Close To Me
+1194;male;45-54;Pat Benatar;Heartbreaker
+1194;male;45-54;Journey;Lights
+1194;male;45-54;Led Zeppelin;Rock and Roll
+294;male;45-54;Van Halen;Beautiful Girls
+294;male;45-54;Queen / David Bowie;Under Pressure
+294;male;45-54;The Rolling Stones;Beast of Burden
+294;male;45-54;The Rolling Stones;Start Me Up
+294;male;45-54;.38 Special;Hold On Loosely
+294;male;45-54;Supertramp;The Logical Song
+294;male;45-54;J. Geils Band;Centerfold
+294;male;45-54;Journey;Who's Crying Now
+294;male;45-54;The Guess Who;American Woman
+294;male;45-54;The Rolling Stones;Start Me Up
+294;male;45-54;Pretenders;Brass In Pocket
+294;male;45-54;Edgar Winter Group;Frankenstein
+294;male;45-54;Cheap Trick;I Want You To Want Me
+883;male;65+;Led Zeppelin;Over The Hills And Far Away
+883;male;65+;Who;Behind Blue Eyes
+883;male;65+;John Mellencamp;Jack & Diane
+883;male;65+;Van Halen;Why Can't This Be Love
+883;male;65+;Aerosmith;Dream On
+883;male;65+;The Who;Baba O'Riley
+883;male;65+;R.E.M.;The One I Love
+303;male;35-44;Santana;Oye Como Va
+303;male;35-44;Edgar Winter Group;Frankenstein
+303;male;35-44;Edgar Winter Group;Frankenstein
+303;male;35-44;Aerosmith;What It Takes
+303;male;35-44;Fleetwood Mac;Gypsy
+303;male;35-44;Billy Squier;The Stroke
+303;male;35-44;Dire Straits;Sultans of Swing
+303;male;35-44;Joe Walsh;All Night Long
+303;male;35-44;Kansas;Carry On Wayward Son
+840;female;45-54;Foreigner;Head Games
+840;female;45-54;Styx;Renegade
+840;female;45-54;Led Zeppelin;The Ocean
+840;female;45-54;Rush;Limelight
+840;female;45-54;Tom Petty & The Heartbreakers;American Girl
+840;female;45-54;Styx;Renegade
+840;female;45-54;Supertramp;The Logical Song
+840;female;45-54;Kansas;Carry On Wayward Son
+840;female;45-54;Queen;Crazy Little Thing Called Love
+840;female;45-54;Bad Company;Feel Like Makin' Love
+840;female;45-54;Foreigner;Juke Box Hero
+840;female;45-54;Molly Hatchet;Flirtin' With Disaster
+809;female;45-54;Van Halen;Dance the Night Away
+809;female;45-54;Aerosmith;Sweet Emotion
+809;female;45-54;Rush;Tom Sawyer
+809;female;45-54;Electric Light Orchestra;Don't Bring Me Down
+809;female;45-54;ZZ Top;Gimme All Your Lovin
+809;female;45-54;Led Zeppelin;Kashmir
+809;female;45-54;Red Rider;Lunatic Fringe
+809;female;45-54;Billy Idol;White Wedding
+809;female;45-54;Pink Floyd;Run Like Hell
+809;female;45-54;Santana;Black Magic Woman
+809;female;45-54;Triumph;Magic Power
+809;female;45-54;AC/DC;Highway To Hell
+809;female;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+809;female;45-54;Styx;Renegade
+809;female;45-54;Fleetwood Mac;Dreams
+809;female;45-54;Aerosmith;Sweet Emotion
+646;male;65+;Steve Miller Band;The Joker
+646;male;65+;Who;Behind Blue Eyes
+646;male;65+;Edgar Winter Group;Frankenstein
+646;male;65+;Rod Stewart;Maggie May
+646;male;65+;Eagles;Take It Easy
+646;male;65+;Billy Idol;White Wedding
+646;male;65+;Who;Won't Get Fooled Again
+646;male;65+;Led Zeppelin;D'yer Mak'er
+646;male;65+;Aerosmith;Dream On
+646;male;65+;Yes;I've Seen All Good People
+646;male;65+;The Who;Baba O'Riley
+646;male;65+;The Who;Baba O'Riley
+193;female;55-64;ZZ Top;Sharp Dressed Man
+193;female;55-64;Def Leppard;Photograph
+193;female;55-64;Pink Floyd;Comfortably Numb
+193;female;55-64;Tom Petty & The Heartbreakers;Don't Do Me Like That
+193;female;55-64;Def Leppard;Photograph
+193;female;55-64;Heart;Straight On
+193;female;55-64;Foreigner;Hot Blooded
+193;female;55-64;Edgar Winter Group;Frankenstein
+193;female;55-64;Kansas;Dust In The Wind
+1045;male;25-34;Ozzy Osbourne;Crazy Train
+1045;male;25-34;Rod Stewart;Maggie May
+1045;male;25-34;Led Zeppelin;Good Times Bad Times
+1045;male;25-34;The Doobie Brothers;Black Water
+1045;male;25-34;Dire Straits;Sultans of Swing
+1045;male;25-34;Led Zeppelin;Ramble On
+1045;male;25-34;Dire Straits;Sultans Of Swing
+1045;male;25-34;Led Zeppelin;Black Dog
+1045;male;25-34;Lynyrd Skynyrd;Simple Man
+1045;male;25-34;Black Sabbath;Sweet Leaf
+1045;male;25-34;Aerosmith;Dream On
+360;male;25-34;Dire Straits;Sultans Of Swing
+360;male;25-34;Led Zeppelin;The Ocean
+360;male;25-34;Led Zeppelin;Misty Mountain Hop
+360;male;25-34;Pink Floyd;Time
+360;male;25-34;Journey;Stone In Love
+360;male;25-34;Led Zeppelin;Rock and Roll
+360;male;25-34;Led Zeppelin;Black Dog
+360;male;25-34;Lynyrd Skynyrd;Simple Man
+360;male;25-34;Led Zeppelin;Over the Hills and Far Away
+360;male;25-34;Led Zeppelin;Stairway To Heaven
+360;male;25-34;Dire Straits;Sultans Of Swing
+360;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+360;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+360;male;25-34;Led Zeppelin;Stairway to Heaven
+360;male;25-34;Jimi Hendrix;Purple Haze
+880;male;35-44;Aerosmith;What It Takes
+880;male;35-44;Led Zeppelin;Immigrant Song
+880;male;35-44;Eagles;In The City
+880;male;35-44;Buffalo Springfield;For What It's Worth
+880;male;35-44;Jackson Browne;Running On Empty
+880;male;35-44;Foreigner;Cold As Ice
+880;male;35-44;Styx;Renegade
+880;male;35-44;ZZ Top;Tube Snake Boogie
+880;male;35-44;Def Leppard;Pour Some Sugar On Me
+266;male;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+266;male;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+266;male;55-64;Billy Squier;The Stroke
+266;male;55-64;Pink Floyd;Money/
+266;male;55-64;Foreigner;Juke Box Hero
+266;male;55-64;Foreigner;Urgent
+266;male;55-64;Queen;Fat Bottomed Girls
+266;male;55-64;Boston;More Than a Feeling
+266;male;55-64;Foreigner;Head Games
+266;male;55-64;Santana;Black Magic Woman
+705;female;45-54;Rush;Freewill
+705;female;45-54;ZZ Top;Tube Snake Boogie
+705;female;45-54;Foreigner;Double Vision
+705;female;45-54;Journey;Any Way You Want It
+705;female;45-54;Billy Joel;You May Be Right
+705;female;45-54;Eagles;Hotel California (Live)
+845;female;35-44;Queen;Another One Bites the Dust
+845;female;35-44;The Jimi Hendrix Experience;Fire
+845;female;35-44;Queen;Killer Queen
+845;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+845;female;35-44;Golden Earring;Twilight Zone
+845;female;35-44;The Rolling Stones;Honky Tonk Women
+845;female;35-44;Queen;Crazy Little Thing Called Love
+845;female;35-44;AC/DC;Back In Black
+845;female;35-44;AC/DC;T.N.T.
+845;female;35-44;Journey;Separate Ways {worlds Apart}
+845;female;35-44;Queen;We Will Rock You/we Are The Champions
+498;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+498;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+498;female;25-34;Dire Straits;Sultans of Swing
+498;female;25-34;Led Zeppelin;Whole Lotta Love
+498;female;25-34;Talking Heads;Burning Down The House
+498;female;25-34;Pink Floyd;Money
+498;female;25-34;Judas Priest;Living After Midnight
+498;female;25-34;Pink Floyd;Hey You
+247;female;45-54;Fleetwood Mac;Dreams
+247;female;45-54;Ozzy Osbourne;Flying High Again
+247;female;45-54;AC/DC;Highway to Hell
+247;female;45-54;AC/DC;Highway to Hell
+247;female;45-54;Aerosmith;Walk This Way
+247;female;45-54;Blue Oyster Cult;Burnin' For You
+247;female;45-54;Pat Benatar;Hit Me With Your Best Shot
+247;female;45-54;Fleetwood Mac;Dreams
+247;female;45-54;Black Sabbath;Paranoid
+247;female;45-54;ZZ Top;Tube Snake Boogie
+247;female;45-54;Red Rider;Lunatic Fringe
+247;female;45-54;Aerosmith;Come Together
+247;female;45-54;Fleetwood Mac;Go Your Own Way
+247;female;45-54;Van Halen;Dance The Night Away
+198;male;45-54;Journey;Don't Stop Believin'
+198;male;45-54;Rush;Limelight
+198;male;45-54;Boston;More Than a Feeling
+198;male;45-54;Boston;Feelin' Satisfied
+198;male;45-54;Rush;Limelight
+198;male;45-54;Foreigner;Urgent
+198;male;45-54;Rush;Tom Sawyer
+198;male;45-54;AC/DC;Back In Black
+198;male;45-54;Rush;The Spirit of Radio
+198;male;45-54;AC/DC;You Shook Me All Night Long
+198;male;45-54;Blue Oyster Cult;Burnin' For You
+571;male;65+;Who;Won't Get Fooled Again
+571;male;65+;Santana;Oye Como Va
+571;male;65+;U2;New Year's Day
+571;male;65+;Led Zeppelin;Over the Hills and Far Away
+571;male;65+;Who;Behind Blue Eyes
+571;male;65+;Steve Miller Band;The Joker
+571;male;65+;Def Leppard;Photograph
+571;male;65+;The Who;Baba O'Riley
+571;male;65+;Dire Straits;Money for Nothing
+571;male;65+;The Rolling Stones;Start Me Up
+571;male;65+;Journey;Wheel In the Sky
+697;male;45-54;AC/DC;Highway To Hell
+697;male;45-54;Foreigner;Urgent
+697;male;45-54;The Police;Every Little Thing She Does Is Magic
+697;male;45-54;AC/DC;Highway To Hell
+697;male;45-54;U2;New Year's Day
+697;male;45-54;Styx;Renegade
+697;male;45-54;Molly Hatchet;Flirtin' With Disaster
+697;male;45-54;Boston;More Than a Feeling
+697;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+697;male;45-54;Rush;Limelight
+268;female;45-54;Molly Hatchet;Flirtin' With Disaster
+268;female;45-54;AC/DC;Dirty Deeds Done Dirt Cheap
+268;female;45-54;Pat Benatar;Heartbreaker
+268;female;45-54;Electric Light Orchestra;Don't Bring Me Down
+268;female;45-54;Journey;Who's Crying Now
+268;female;45-54;Supertramp;The Logical Song
+268;female;45-54;Police;Don't Stand So Close To Me
+268;female;45-54;Stevie Nicks;Edge of Seventeen
+268;female;45-54;Queen;Somebody To Love
+268;female;45-54;Electric Light Orchestra;Don't Bring Me Down
+1187;female;25-34;Pink Floyd;Time
+1187;female;25-34;Buffalo Springfield;For What It's Worth
+1187;female;25-34;U2;New Year's Day
+1187;female;25-34;Lynyrd Skynyrd;Free Bird
+1187;female;25-34;The Rolling Stones;Miss You
+1187;female;25-34;Lynyrd Skynyrd;Simple Man
+1187;female;25-34;Bad Company;Feel Like Makin' Love
+1187;female;25-34;Judas Priest;Living After Midnight
+1187;female;25-34;Lynyrd Skynyrd;Free Bird
+1187;female;25-34;Black Sabbath;Sweet Leaf
+1187;female;25-34;Buffalo Springfield;For What It's Worth
+1187;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+1187;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+1187;female;25-34;Lynyrd Skynyrd;What's Your Name
+1187;female;25-34;Pink Floyd;Young Lust
+311;male;18-24;Bob Seger;Old Time Rock & Roll
+311;male;18-24;David Bowie;Rebel Rebel
+311;male;18-24;Queen;Crazy Little Thing Called Love
+311;male;18-24;Guns N' Roses;Sweet Child O' Mine
+311;male;18-24;Bad Company;Rock And Roll Fantasy
+311;male;18-24;Def Leppard;Foolin'
+1169;female;35-44;AC/DC;Back In Black
+1169;female;35-44;AC/DC;Hells Bells
+1169;female;35-44;38 Special;Hold On Loosely
+1169;female;35-44;AC/DC;Highway to Hell
+1169;female;35-44;AC/DC;Highway to Hell
+1169;female;35-44;Queen;Killer Queen
+1169;female;35-44;Queen;Somebody To Love
+1169;female;35-44;AC/DC;Highway To Hell
+1169;female;35-44;Electric Light Orchestra;Don't Bring Me Down
+1169;female;35-44;Rush;Freewill
+1169;female;35-44;Led Zeppelin;Good Times Bad Times
+1175;male;35-44;Fleetwood Mac;Don't Stop
+1175;male;35-44;Creedence Clearwater Revival;Have You Ever Seen the Rain?
+1175;male;35-44;Electric Light Orchestra;Don't Bring Me Down
+1175;male;35-44;Santana;Oye Como Va
+1175;male;35-44;Black Sabbath;Sweet Leaf
+1175;male;35-44;The Marshall Tucker Band;Can't You See
+1175;male;35-44;Led Zeppelin;D'yer Mak'er
+1175;male;35-44;Eagles;The Long Run
+1175;male;35-44;Fleetwood Mac;The Chain
+1175;male;35-44;Led Zeppelin;D'yer Mak'er
+1175;male;35-44;The Who;Pinball Wizard
+1175;male;35-44;Scorpions;No One Like You
+1033;female;35-44;Queen;You're My Best Friend
+1033;female;35-44;Aerosmith;Sweet Emotion
+1033;female;35-44;Rush;Freewill
+1033;female;35-44;AC/DC;You Shook Me All Night Long
+1033;female;35-44;AC/DC;Highway To Hell
+1033;female;35-44;Bon Jovi;Wanted Dead Or Alive
+1033;female;35-44;Pink Floyd;Run Like Hell
+1033;female;35-44;AC/DC;Back In Black
+1033;female;35-44;Queen;You're My Best Friend
+1033;female;35-44;AC/DC;You Shook Me All Night Long
+1033;female;35-44;AC/DC;T.N.T.
+852;female;25-34;Steve Miller Band;Fly Like an Eagle
+852;female;25-34;Black Sabbath;Sweet Leaf
+852;female;25-34;Led Zeppelin;Over the Hills and Far Away
+852;female;25-34;Joe Walsh;Life's Been Good
+852;female;25-34;Judas Priest;Living After Midnight
+852;female;25-34;Judas Priest;Living After Midnight
+852;female;25-34;ZZ Top;Legs (Edit Version)
+852;female;25-34;Joe Walsh;Life's Been Good
+852;female;25-34;Steppenwolf;Magic Carpet Ride
+852;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+852;female;25-34;Van Halen;Dance The Night Away
+438;female;65+;Santana;Oye Como Va
+438;female;65+;Rush;Freewill
+438;female;65+;The Who;Baba O'Riley
+438;female;65+;Santana;Oye Como Va
+438;female;65+;Van Halen;Dance The Night Away
+438;female;65+;Who;Won't Get Fooled Again
+438;female;65+;The Who;Baba O'Riley
+438;female;65+;Aerosmith;Dream On
+438;female;65+;Steely Dan;Do It Again
+438;female;65+;Sammy Hagar;I Can't Drive 55
+438;female;65+;Aerosmith;Dream On
+438;female;65+;Steve Miller Band;Fly Like an Eagle
+863;female;55-64;Queen;We Will Rock You/we Are The Champions
+863;female;55-64;Boston;More Than A Feeling
+863;female;55-64;Billy Squier;The Stroke
+863;female;55-64;David Bowie;Rebel Rebel
+863;female;55-64;Steve Miller Band;The Joker
+863;female;55-64;Heart;Straight On
+863;female;55-64;Nirvana;Come As You Are
+863;female;55-64;Pink Floyd;Money
+863;female;55-64;Pink Floyd;Comfortably Numb
+863;female;55-64;Foreigner;Juke Box Hero
+863;female;55-64;Scorpions;No One Like You
+832;female;45-54;Aerosmith;Sweet Emotion
+832;female;45-54;Supertramp;Goodbye Stranger
+832;female;45-54;Cheap Trick;I Want You to Want Me
+832;female;45-54;Yes;Long Distance Runaround/the Fish
+832;female;45-54;Pretenders;Brass In Pocket
+832;female;45-54;Creedence Clearwater Revival;Have You Ever Seen the Rain?
+534;male;65+;Led Zeppelin;Rock and Roll
+534;male;65+;Who;Won't Get Fooled Again
+534;male;65+;Montrose;Bad Motor Scooter
+534;male;65+;John Mellencamp;Hurts So Good
+534;male;65+;Electric Light Orchestra;Don't Bring Me Down
+534;male;65+;Alice Cooper;No More Mr. Nice Guy
+534;male;65+;The Who;Baba O'Riley
+534;male;65+;Yes;I've Seen All Good People
+534;male;65+;Edgar Winter Group;Frankenstein
+651;female;65+;Aerosmith;Dream On
+651;female;65+;Deep Purple;Smoke On The Water
+651;female;65+;Who;Behind Blue Eyes
+651;female;65+;The Who;Behind Blue Eyes
+651;female;65+;Santana;Oye Como Va
+651;female;65+;The Who;Baba O'Riley
+651;female;65+;The Guess Who;American Woman
+651;female;65+;Who;Won't Get Fooled Again
+651;female;65+;Black Sabbath;Paranoid
+651;female;65+;Deep Purple;Smoke On The Water
+251;male;45-54;Def Leppard;Foolin'
+251;male;45-54;Van Halen;Unchained
+251;male;45-54;Queen;Another One Bites the Dust
+251;male;45-54;Styx;Too Much Time On My Hands
+251;male;45-54;Aerosmith;Come Together
+251;male;45-54;Tom Petty & The Heartbreakers;Breakdown
+455;female;35-44;AC/DC;Highway To Hell
+455;female;35-44;AC/DC;Hells Bells
+455;female;35-44;Queen;We Will Rock You/we Are The Champions
+455;female;35-44;Ozzy Osbourne;Flying High Again
+455;female;35-44;AC/DC;T.N.T.
+455;female;35-44;Queen;Somebody To Love
+455;female;35-44;Queen;We Will Rock You/we Are The Champions
+455;female;35-44;Steve Miller Band;Rock'n Me
+1197;female;18-24;Heart;Magic Man
+1197;female;18-24;Phil Collins;In the Air Tonight
+1197;female;18-24;Pat Benatar;Heartbreaker
+1197;female;18-24;Steppenwolf;Magic Carpet Ride
+1197;female;18-24;Stevie Nicks;Stand Back
+1197;female;18-24;Golden Earring;Radar Love
+1197;female;18-24;Boston;Peace of Mind
+1197;female;18-24;Rod Stewart;Maggie May
+1197;female;18-24;Who;Who Are You
+1197;female;18-24;Golden Earring;Radar Love
+1197;female;18-24;Queen;Crazy Little Thing Called Love
+1197;female;18-24;U2;Mysterious Ways
+439;female;55-64;Van Halen;I'll Wait
+439;female;55-64;Van Halen;I'll Wait
+439;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+439;female;55-64;Boston;More Than A Feeling
+439;female;55-64;Queen;We Will Rock You/we Are The Champions
+439;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+439;female;55-64;The Rolling Stones;Sympathy for the Devil
+439;female;55-64;Pink Floyd;Money/
+439;female;55-64;Pink Floyd;Comfortably Numb
+439;female;55-64;J. Geils Band;Give It To Me
+439;female;55-64;Foreigner;Hot Blooded
+439;female;55-64;Foreigner;Head Games
+439;female;55-64;Van Halen;Ain't Talkin' 'Bout Love
+1051;female;35-44;Lynyrd Skynyrd;Simple Man
+1051;female;35-44;AC/DC;Highway To Hell
+1051;female;35-44;Heart;Barracuda
+1051;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+1051;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+1051;female;35-44;Fleetwood Mac;Monday Morning
+1051;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+1051;female;35-44;Queen;Somebody to Love
+1051;female;35-44;Queen;You're My Best Friend
+1051;female;35-44;Queen;Bohemian Rhapsody
+1051;female;35-44;Queen;Killer Queen
+882;male;45-54;Journey;Lights
+882;male;45-54;Def Leppard;Rock Of Ages
+882;male;45-54;Foreigner;Juke Box Hero
+882;male;45-54;Supertramp;The Logical Song
+882;male;45-54;The Rolling Stones;Start Me Up
+882;male;45-54;Rush;Tom Sawyer
+882;male;45-54;ZZ Top;Gimme All Your Lovin'
+882;male;45-54;Queen;You're My Best Friend
+882;male;45-54;Van Halen;Dance the Night Away
+882;male;45-54;Pat Benatar;Heartbreaker
+882;male;45-54;Jethro Tull;Locomotive Breath
+657;female;65+;Steve Miller Band;The Joker
+657;female;65+;The Who;Behind Blue Eyes
+657;female;65+;Steve Miller Band;The Joker
+657;female;65+;The Police;Roxanne
+657;female;65+;Yes;I've Seen All Good People
+657;female;65+;The Who;Baba O'Riley
+657;female;65+;Who;Behind Blue Eyes
+657;female;65+;Rush;The Spirit Of Radio
+657;female;65+;Led Zeppelin;Over the Hills and Far Away
+657;female;65+;Golden Earring;Radar Love
+554;male;25-34;Boston;More Than A Feeling
+554;male;25-34;Lynyrd Skynyrd;Free Bird
+554;male;25-34;Dire Straits;Sultans of Swing
+554;male;25-34;Journey;Lights
+554;male;25-34;Blue Oyster Cult;Burnin' For You
+554;male;25-34;Molly Hatchet;Flirtin' With Disaster
+554;male;25-34;Led Zeppelin;Hey Hey What Can I Do
+554;male;25-34;Lynyrd Skynyrd;Simple Man
+554;male;25-34;Led Zeppelin;The Ocean
+554;male;25-34;Led Zeppelin;Good Times Bad Times
+554;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+769;female;45-54;Police;Don't Stand So Close To Me
+769;female;45-54;Billy Idol;White Wedding
+769;female;45-54;AC/DC;Highway to Hell
+769;female;45-54;Led Zeppelin;Stairway to Heaven
+769;female;45-54;AC/DC;Highway To Hell
+769;female;45-54;Supertramp;The Logical Song
+769;female;45-54;Pink Floyd;Young Lust
+769;female;45-54;Aerosmith;Walk This Way
+219;female;45-54;AC/DC;You Shook Me All Night Long
+219;female;45-54;Journey;Any Way You Want It
+219;female;45-54;Santana;Black Magic Woman
+219;female;45-54;Supertramp;Goodbye Stranger
+219;female;45-54;Electric Light Orchestra;Don't Bring Me Down
+219;female;45-54;Molly Hatchet;Flirtin' With Disaster
+574;male;45-54;Blue Oyster Cult;Burnin' For You
+574;male;45-54;Led Zeppelin;Immigrant Song
+574;male;45-54;Rush;Tom Sawyer
+574;male;45-54;Lynyrd Skynyrd;Sweet Home Alabama
+574;male;45-54;Supertramp;Goodbye Stranger
+574;male;45-54;Journey;Lights
+574;male;45-54;Police;Message In A Bottle
+574;male;45-54;Blue Oyster Cult;Burnin' For You
+574;male;45-54;AC/DC;Back In Black
+574;male;45-54;Foreigner;Urgent
+574;male;45-54;Pink Floyd;Hey You
+574;male;45-54;Rush;Tom Sawyer
+574;male;45-54;Journey;Any Way You Want It
+574;male;45-54;Supertramp;The Logical Song
+574;male;45-54;Queen;Another One Bites The Dust
+574;male;45-54;Supertramp;Breakfast in America
+574;male;45-54;Fleetwood Mac;Don't Stop
+1191;female;25-34;Dire Straits;Sultans Of Swing
+1191;female;25-34;Santana;Evil Ways
+1191;female;25-34;Jimi Hendrix;Purple Haze
+1191;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+1191;female;25-34;Lynyrd Skynyrd;Free Bird
+1191;female;25-34;Phil Collins;I Don't Care Anymore
+1191;female;25-34;Lynyrd Skynyrd;Free Bird
+1191;female;25-34;Genesis;Abacab
+1191;female;25-34;Bad Company;Bad Company
+1191;female;25-34;.38 Special;Hold On Loosely
+1191;female;25-34;Heart;Magic Man
+751;male;35-44;Def Leppard;Rock of Ages
+751;male;35-44;Led Zeppelin;Over The Hills And Far Away
+751;male;35-44;Thin Lizzy;The Boys Are Back In Town
+751;male;35-44;Styx;Renegade
+751;male;35-44;Billy Squier;Everybody Wants You
+751;male;35-44;Fleetwood Mac;Don't Stop
+751;male;35-44;Styx;Blue Collar Man
+751;male;35-44;Aerosmith;Dream On
+751;male;35-44;Heart;Magic Man
+751;male;35-44;Twisted Sister;We're Not Gonna Take It
+751;male;35-44;Rod Stewart;Maggie May
+751;male;35-44;Supertramp;Give a Little Bit
+751;male;35-44;Supertramp;Breakfast in America
+515;male;35-44;Boston;Foreplay / Long Time
+515;male;35-44;Van Halen;Dance The Night Away
+515;male;35-44;Fleetwood Mac;Don't Stop
+515;male;35-44;Kansas;Carry on Wayward Son
+515;male;35-44;DAVID BOWIE;FAME
+515;male;35-44;J. Geils Band;Centerfold
+515;male;35-44;Heart;Crazy On You
+515;male;35-44;Bob Seger;Old Time Rock & Roll
+515;male;35-44;Aerosmith;Dream On
+515;male;35-44;Supertramp;The Logical Song
+515;male;35-44;Cars;Just What I Needed
+515;male;35-44;Eagles;Hotel California (Live)
+515;male;35-44;Eagles;Hotel California
+379;female;45-54;Pat Benatar;Heartbreaker
+379;female;45-54;Guns N' Roses;Paradise City
+379;female;45-54;Pink Floyd;Money
+379;female;45-54;Led Zeppelin;Immigrant Song
+379;female;45-54;Styx;Renegade
+379;female;45-54;Kansas;Carry On Wayward Son
+379;female;45-54;David Bowie;Space Oddity
+379;female;45-54;Aerosmith;Walk This Way
+379;female;45-54;Styx;Renegade
+379;female;45-54;Queen;Crazy Little Thing Called Love
+172;male;55-64;Foreigner;Urgent
+172;male;55-64;Boston;Peace of Mind
+172;male;55-64;Montrose;Bad Motor Scooter
+172;male;55-64;Def Leppard;Photograph
+172;male;55-64;ZZ Top;Tush
+172;male;55-64;Toto;Hold the Line
+172;male;55-64;Heart;Straight On
+172;male;55-64;Talking Heads;Burning Down the House
+172;male;55-64;Queen;We Will Rock You/we Are The Champions
+321;male;35-44;Tom Petty;You Wreck Me
+321;male;35-44;Kansas;Carry On Wayward Son
+321;male;35-44;Foghat;Slow Ride
+321;male;35-44;Talking Heads;Burning Down The House
+321;male;35-44;ZZ Top;Tube Snake Boogie
+321;male;35-44;Pat Benatar;Hit Me With Your Best Shot
+321;male;35-44;Journey;Don't Stop Believin'
+321;male;35-44;Heart;Magic Man
+321;male;35-44;Joe Walsh;All Night Long
+1040;male;45-54;Triumph;Magic Power
+1040;male;45-54;Alice Cooper;School's Out
+1040;male;45-54;Steve Miller Band;The Joker
+1040;male;45-54;Dire Straits;Sultans of Swing
+1040;male;45-54;Blue Oyster Cult;Burnin' For You
+1040;male;45-54;AC/DC;You Shook Me All Night Long
+1040;male;45-54;Phil Collins;In The Air Tonight
+1040;male;45-54;Rush;Freewill
+1040;male;45-54;Manfred Mann's Earth Band;Blinded By The Light
+1040;male;45-54;Journey;Who's Crying Now
+1040;male;45-54;Triumph;Magic Power
+1070;male;35-44;ZZ Top;Cheap Sunglasses
+1070;male;35-44;John Mellencamp;Hurts So Good
+1070;male;35-44;The Rolling Stones;Beast of Burden
+1070;male;35-44;Bob Seger;Old Time Rock & Roll
+1070;male;35-44;Electric Light Orchestra;Don't Bring Me Down
+1070;male;35-44;Styx;Blue Collar Man
+1070;male;35-44;T. Rex;Bang A Gong {get It On}
+1070;male;35-44;Red Rider;Lunatic Fringe
+1070;male;35-44;Journey;Who's Crying Now
+1070;male;35-44;Led Zeppelin;Immigrant Song
+1070;male;35-44;Tom Petty;You Wreck Me
+1070;male;35-44;Phil Collins;I Don't Care Anymore
+685;female;65+;The Who;Behind Blue Eyes
+685;female;65+;Aerosmith;Dream On
+685;female;65+;The Cars;Good Times Roll
+685;female;65+;Santana;Oye Como Va
+685;female;65+;Steve Miller Band;The Joker
+685;female;65+;Led Zeppelin;D'yer Mak'er
+685;female;65+;Golden Earring;Radar Love
+685;female;65+;Led Zeppelin;Over the Hills and Far Away
+685;female;65+;The Who;Baba O'Riley
+685;female;65+;The Who;Baba O'Riley
+685;female;65+;Steve Miller Band;Rock'n Me
+685;female;65+;Kiss;Detroit Rock City
+1002;female;55-64;Led Zeppelin;Ramble On
+1002;female;55-64;Lynyrd Skynyrd;Dixie/Sweet Home Alabama
+1002;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+1002;female;55-64;Def Leppard;Photograph
+1002;female;55-64;Pink Floyd;Comfortably Numb
+1002;female;55-64;Pink Floyd;Hey You
+1002;female;55-64;Def Leppard;Photograph
+1002;female;55-64;Foreigner;Juke Box Hero
+1002;female;55-64;Boston;Peace Of Mind
+1002;female;55-64;The Beatles;Revolution
+1002;female;55-64;Van Halen;Panama
+1002;female;55-64;Pink Floyd;Money
+1002;female;55-64;T. Rex;Bang A Gong {get It On}
+1167;male;45-54;Van Halen;Why Can't This Be Love
+1167;male;45-54;Pretenders;Brass In Pocket
+1167;male;45-54;Van Halen;Unchained
+1167;male;45-54;Supertramp;Breakfast in America
+1167;male;45-54;Aerosmith;Sweet Emotion
+1167;male;45-54;Blue Oyster Cult;Burnin' For You
+1167;male;45-54;Pat Benatar;Hit Me With Your Best Shot
+1167;male;45-54;Eddie Money;Two Tickets to Paradise
+1167;male;45-54;AC/DC;Hells Bells
+1167;male;45-54;Supertramp;The Logical Song
+1167;male;45-54;Yes;Long Distance Runaround/the Fish
+1167;male;45-54;Fleetwood Mac;Dreams
+1167;male;45-54;Van Halen;Unchained
+427;female;35-44;AC/DC;Highway to Hell
+427;female;35-44;Bon Jovi;Wanted Dead or Alive
+427;female;35-44;Tom Petty;Runnin' Down a Dream
+427;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+427;female;35-44;Queen;Killer Queen
+427;female;35-44;Queen;Killer Queen
+427;female;35-44;AC/DC;T.n.t.
+427;female;35-44;Billy Idol;White Wedding
+427;female;35-44;AC/DC;Back In Black
+427;female;35-44;Boston;Smokin'
+322;male;35-44;Nazareth;Hair of the Dog
+322;male;35-44;AC/DC;Highway To Hell
+322;male;35-44;Toto;Hold the Line
+322;male;35-44;Billy Squier;Everybody Wants You
+322;male;35-44;Boston;Peace of Mind
+322;male;35-44;The Rolling Stones;Beast of Burden
+322;male;35-44;Toto;Hold the Line
+322;male;35-44;ZZ Top;Gimme All Your Lovin'
+322;male;35-44;Kansas;Carry On Wayward Son
+322;male;35-44;Queen;Killer Queen
+322;male;35-44;Journey;Separate Ways {worlds Apart}
+776;female;35-44;Queen;Bohemian Rhapsody
+776;female;35-44;AC/DC;Thunderstruck
+776;female;35-44;Steve Miller Band;Fly Like an Eagle
+776;female;35-44;Queen;We Will Rock You/we Are The Champions
+776;female;35-44;AC/DC;Thunderstruck
+776;female;35-44;Boston;Feelin' Satisfied
+776;female;35-44;Queen;We Will Rock You/we Are The Champions
+776;female;35-44;Red Rider;Lunatic Fringe
+776;female;35-44;AC/DC;Back In Black
+776;female;35-44;AC/DC;You Shook Me All Night Long
+776;female;35-44;Queen;Another One Bites The Dust
+616;male;65+;The Who;Baba O'Riley
+616;male;65+;Led Zeppelin;Over the Hills and Far Away
+616;male;65+;The Who;Behind Blue Eyes
+616;male;65+;Free;All Right Now
+616;male;65+;Who;Won't Get Fooled Again
+616;male;65+;Pink Floyd;Money/
+616;male;65+;Ratt;Round And Round
+616;male;65+;The Who;Baba O'Riley
+616;male;65+;Led Zeppelin;D'yer Mak'er
+510;female;35-44;Foreigner;Double Vision
+510;female;35-44;Styx;Renegade
+510;female;35-44;Queen;Bohemian Rhapsody
+510;female;35-44;AC/DC;You Shook Me All Night Long
+510;female;35-44;Queen;Fat Bottomed Girls
+510;female;35-44;Foreigner;Double Vision
+510;female;35-44;Aerosmith;Come Together
+510;female;35-44;Queen;Crazy Little Thing Called Love
+510;female;35-44;AC/DC;Back In Black
+510;female;35-44;Queen;Killer Queen
+510;female;35-44;AC/DC;You Shook Me All Night Long
+510;female;35-44;AC/DC;Back In Black
+510;female;35-44;Lynyrd Skynyrd;Tuesday's Gone
+1010;male;45-54;Rush;Tom Sawyer
+1010;male;45-54;Fleetwood Mac;Dreams
+1010;male;45-54;The Police;Every Little Thing She Does Is Magic
+1010;male;45-54;Genesis;Abacab
+1010;male;45-54;Aerosmith;Come Together
+1010;male;45-54;The Police;Every Little Thing She Does Is Magic
+1010;male;45-54;Steely Dan;Do It Again
+1010;male;45-54;Billy Squier;The Stroke
+1010;male;45-54;Styx;Renegade
+1010;male;45-54;Aerosmith;Sweet Emotion
+1010;male;45-54;Blue Oyster Cult;Burnin' For You
+1010;male;45-54;Rush;The Spirit of Radio
+1041;female;65+;The Who;Behind Blue Eyes
+1041;female;65+;Steppenwolf;Born to Be Wild
+1041;female;65+;ZZ Top;Tush
+1041;female;65+;Steve Miller Band;The Joker
+1041;female;65+;Steve Miller Band;The Joker
+1041;female;65+;Queen;We Will Rock You/we Are The Champions
+1041;female;65+;Led Zeppelin;Over The Hills And Far Away
+1041;female;65+;Santana;Oye Como Va
+1041;female;65+;Black Sabbath;Paranoid
+1041;female;65+;Yes;I've Seen All Good People
+1041;female;65+;Golden Earring;Radar Love
+1041;female;65+;The Marshall Tucker Band;Can't You See
+1041;female;65+;The Who;Behind Blue Eyes
+763;male;45-54;Phil Collins;In The Air Tonight
+763;male;45-54;AC/DC;Hells Bells
+763;male;45-54;Queen;Another One Bites The Dust
+763;male;45-54;ZZ Top;Cheap Sunglasses
+763;male;45-54;Aerosmith;Back in the Saddle
+763;male;45-54;Triumph;Magic Power
+763;male;45-54;David Bowie;Space Oddity
+763;male;45-54;Pink Floyd;Run Like Hell
+763;male;45-54;The Police;Every Little Thing She Does Is Magic
+763;male;45-54;The Rolling Stones;Start Me Up
+763;male;45-54;Aerosmith;Come Together
+763;male;45-54;Supertramp;Goodbye Stranger
+763;male;45-54;Rush;Limelight
+1130;female;45-54;Tom Petty;You Wreck Me
+1130;female;45-54;Electric Light Orchestra;Don't Bring Me Down
+1130;female;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+1130;female;45-54;AC/DC;You Shook Me All Night Long
+1130;female;45-54;Pat Benatar;Heartbreaker
+1130;female;45-54;Rush;Tom Sawyer
+1130;female;45-54;Blue Oyster Cult;Burnin' For You
+1130;female;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+1130;female;45-54;AC/DC;Hells Bells
+1130;female;45-54;Def Leppard;Photograph
+1130;female;45-54;Rush;Tom Sawyer
+1130;female;45-54;Supertramp;Goodbye Stranger
+1130;female;45-54;Aerosmith;Walk This Way
+1130;female;45-54;Aerosmith;Back in the Saddle
+1130;female;45-54;AC/DC;Highway to Hell
+1130;female;45-54;AC/DC;Back In Black
+1130;female;45-54;Blue Oyster Cult;Burnin' For You
+1140;male;35-44;Aerosmith;Dream On
+1140;male;35-44;Joe Cocker;Feelin' Alright
+1140;male;35-44;Styx;Blue Collar Man
+1140;male;35-44;Journey;Lights
+1140;male;35-44;Led Zeppelin;Over The Hills And Far Away
+1140;male;35-44;Aerosmith;Sweet Emotion
+1140;male;35-44;David Bowie;Rebel Rebel
+1140;male;35-44;Van Halen;Jump
+1140;male;35-44;The Rolling Stones;Beast of Burden
+1140;male;35-44;Led Zeppelin;Immigrant Song
+376;male;25-34;Dire Straits;Sultans of Swing
+376;male;25-34;Led Zeppelin;Black Dog
+376;male;25-34;Ozzy Osbourne;Flying High Again
+376;male;25-34;AC/DC;You Shook Me All Night Long
+376;male;25-34;Guns N' Roses;Paradise City
+376;male;25-34;Black Sabbath;Sweet Leaf
+376;male;25-34;Led Zeppelin;Good Times Bad Times
+376;male;25-34;Led Zeppelin;Kashmir
+376;male;25-34;Lynyrd Skynyrd;Simple Man
+376;male;25-34;Judas Priest;Living After Midnight
+376;male;25-34;Led Zeppelin;Misty Mountain Hop
+1156;male;35-44;Bob Seger;Old Time Rock & Roll
+1156;male;35-44;Red Rider;Lunatic Fringe
+1156;male;35-44;Aerosmith;Dream On
+1156;male;35-44;Aerosmith;Dream On
+1156;male;35-44;Tom Petty;You Wreck Me
+1156;male;35-44;Cream;White Room
+1156;male;35-44;Eagles;In The City
+1156;male;35-44;Eagles;Take It Easy
+1156;male;35-44;ZZ Top;Legs/
+1156;male;35-44;ZZ Top;Legs/
+1156;male;35-44;Eddie Money;Take Me Home Tonight
+1156;male;35-44;Thin Lizzy;The Boys Are Back In Town
+1156;male;35-44;Kansas;Carry On Wayward Son
+357;female;55-64;Foreigner;Urgent
+357;female;55-64;Foghat;Slow Ride
+357;female;55-64;Lynyrd Skynyrd;What's Your Name
+357;female;55-64;Boston;More Than A Feeling
+357;female;55-64;Def Leppard;Photograph
+357;female;55-64;Cheap Trick;I Want You To Want Me
+357;female;55-64;Def Leppard;Photograph
+357;female;55-64;Boston;More Than a Feeling
+357;female;55-64;Boston;More Than a Feeling
+867;male;45-54;Peter Gabriel;Sledgehammer
+867;male;45-54;Journey;Wheel In The Sky
+867;male;45-54;Tom Petty;Runnin' Down a Dream
+867;male;45-54;Foreigner;Head Games
+867;male;45-54;Aerosmith;Back in the Saddle
+867;male;45-54;Supertramp;Breakfast in America
+679;female;55-64;Billy Squier;Everybody Wants You
+679;female;55-64;Boston;Rock And Roll Band
+679;female;55-64;Billy Squier;The Stroke
+679;female;55-64;ZZ Top;Legs (Edit Version)
+679;female;55-64;Queen;We Will Rock You/we Are The Champions
+679;female;55-64;Guns N' Roses;Knockin' On Heaven's Door
+679;female;55-64;Foreigner;Head Games
+656;male;25-34;Van Halen;Jamie's Cryin'
+656;male;25-34;Styx;Blue Collar Man
+656;male;25-34;Lynyrd Skynyrd;Free Bird
+656;male;25-34;Led Zeppelin;Rock And Roll
+656;male;25-34;Led Zeppelin;Rock And Roll
+656;male;25-34;Dire Straits;Sultans Of Swing
+656;male;25-34;Led Zeppelin;Good Times Bad Times
+656;male;25-34;AC/DC;You Shook Me All Night Long
+656;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+656;male;25-34;Led Zeppelin;Hey Hey What Can I Do
+656;male;25-34;Led Zeppelin;Good Times Bad Times
+656;male;25-34;Lynyrd Skynyrd;Simple Man
+656;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+374;male;45-54;Van Halen;I'll Wait
+374;male;45-54;AC/DC;You Shook Me All Night Long
+374;male;45-54;DAVID BOWIE;FAME
+374;male;45-54;Supertramp;Breakfast in America
+374;male;45-54;Bon Jovi;You Give Love A Bad Name
+374;male;45-54;The Rolling Stones;Start Me Up
+374;male;45-54;Van Halen;Dance The Night Away
+374;male;45-54;Pat Benatar;Heartbreaker
+374;male;45-54;Aerosmith;Come Together
+374;male;45-54;.38 Special;Hold On Loosely
+374;male;45-54;Jimi Hendrix;Foxey Lady
+869;male;65+;Yes;I've Seen All Good People
+869;male;65+;Joe Walsh;Rocky Mountain Way
+869;male;65+;Def Leppard;Photograph
+869;male;65+;Led Zeppelin;D'yer Mak'er
+869;male;65+;Yes;I've Seen All Good People
+869;male;65+;Steve Miller Band;The Joker
+869;male;65+;Led Zeppelin;D'yer Mak'er
+869;male;65+;Santana;Oye Como Va
+869;male;65+;Creedence Clearwater Revival;Have You Ever Seen the Rain?
+869;male;65+;Aerosmith;Back in the Saddle
+869;male;65+;Styx;Renegade
+703;male;35-44;Tom Petty;You Wreck Me
+703;male;35-44;Styx;Renegade
+703;male;35-44;ZZ Top;Tush
+703;male;35-44;Journey;Lights
+703;male;35-44;Jimi Hendrix;All Along the Watchtower
+703;male;35-44;Thin Lizzy;The Boys Are Back In Town
+703;male;35-44;Jimi Hendrix Experience;All Along The Watchtower
+703;male;35-44;Foghat;Slow Ride
+703;male;35-44;Boston;Smokin'
+703;male;35-44;The Rolling Stones;Beast of Burden
+703;male;35-44;Creedence Clearwater Revival;Have You Ever Seen the Rain?
+543;female;45-54;Fleetwood Mac;Go Your Own Way
+543;female;45-54;Yes;Roundabout
+543;female;45-54;Red Rider;Lunatic Fringe
+543;female;45-54;Van Halen;Dance The Night Away
+543;female;45-54;Tom Petty;Free Fallin'
+543;female;45-54;AC/DC;You Shook Me All Night Long
+543;female;45-54;Foreigner;Urgent
+543;female;45-54;Pink Floyd;Young Lust
+543;female;45-54;ZZ Top;Tube Snake Boogie
+543;female;45-54;Pat Benatar;Heartbreaker
+543;female;45-54;Queen;Another One Bites the Dust
+543;female;45-54;Aerosmith;Sweet Emotion
+543;female;45-54;J. Geils Band;Centerfold
+543;female;45-54;Stevie Nicks;Edge of Seventeen
+543;female;45-54;Phil Collins;In the Air Tonight
+1181;male;25-34;Lynyrd Skynyrd;Free Bird
+1181;male;25-34;Joe Walsh;All Night Long
+1181;male;25-34;Led Zeppelin;Immigrant Song
+1181;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+1181;male;25-34;Led Zeppelin;Misty Mountain Hop
+1181;male;25-34;Heart;Magic Man
+1181;male;25-34;Lynyrd Skynyrd;Free Bird
+1181;male;25-34;Led Zeppelin;Over the Hills and Far Away
+1181;male;25-34;The Cars;Just What I Needed
+1181;male;25-34;Led Zeppelin;Misty Mountain Hop
+1181;male;25-34;Led Zeppelin;D'yer Mak'er
+1181;male;25-34;John Mellencamp;Jack & Diane
+1181;male;25-34;Supertramp;Give a Little Bit
+1181;male;25-34;Dire Straits;Sultans of Swing
+702;female;65+;Edgar Winter Group;Frankenstein
+702;female;65+;Yes;I've Seen All Good People
+702;female;65+;Jimi Hendrix;Purple Haze
+702;female;65+;Montrose;Bad Motor Scooter
+702;female;65+;The Who;Baba O'Riley
+702;female;65+;Aerosmith;Dream On
+702;female;65+;T. Rex;Bang A Gong {get It On}
+702;female;65+;Jimi Hendrix Experience;All Along The Watchtower
+702;female;65+;Steve Miller Band;The Joker
+702;female;65+;The Who;Baba O'Riley
+513;male;45-54;Aerosmith;Dream On
+513;male;45-54;Yes;Long Distance Runaround/the Fish
+513;male;45-54;AC/DC;Highway to Hell
+513;male;45-54;Queen;Another One Bites The Dust
+513;male;45-54;Eagles;The Long Run
+513;male;45-54;Van Halen;Beautiful Girls
+513;male;45-54;Led Zeppelin;Whole Lotta Love
+513;male;45-54;Phil Collins;In The Air Tonight
+513;male;45-54;Heart;Crazy On You
+513;male;45-54;Steppenwolf;Born to Be Wild
+513;male;45-54;AC/DC;You Shook Me All Night Long
+475;female;35-44;Guns N' Roses;Sweet Child O' Mine
+475;female;35-44;Dire Straits;Money for Nothing
+475;female;35-44;Bad Company;Feel Like Makin' Love
+475;female;35-44;Queen;You're My Best Friend
+475;female;35-44;AC/DC;Back In Black
+475;female;35-44;Peter Gabriel;In Your Eyes
+475;female;35-44;AC/DC;You Shook Me All Night Long
+475;female;35-44;AC/DC;You Shook Me All Night Long
+475;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+475;female;35-44;AC/DC;You Shook Me All Night Long
+475;female;35-44;Queen;Fat Bottomed Girls
+475;female;35-44;Queen;Somebody to Love
+475;female;35-44;Queen;Another One Bites the Dust
+475;female;35-44;Bad Company;Feel Like Makin' Love
+329;female;25-34;Triumph;Lay It On The Line
+329;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+329;female;25-34;Buffalo Springfield;For What It's Worth
+329;female;25-34;Dire Straits;Sultans of Swing
+329;female;25-34;Steppenwolf;Magic Carpet Ride
+329;female;25-34;Lynyrd Skynyrd;Simple Man
+329;female;25-34;John Mellencamp;Hurts So Good
+329;female;25-34;Lynyrd Skynyrd;Simple Man
+329;female;25-34;Jimi Hendrix;All Along the Watchtower
+329;female;25-34;Steppenwolf;Magic Carpet Ride
+329;female;25-34;Dire Straits;Sultans of Swing
+329;female;25-34;Cheap Trick;I Want You to Want Me
+329;female;25-34;The Doors;People Are Strange
+246;female;45-54;Yes;Long Distance Runaround/the Fish
+246;female;45-54;Aerosmith;Sweet Emotion
+246;female;45-54;Pink Floyd;Comfortably Numb
+246;female;45-54;Pat Benatar;Heartbreaker
+246;female;45-54;AC/DC;T.N.T.
+246;female;45-54;Lynyrd Skynyrd;Dixie/Sweet Home Alabama
+246;female;45-54;Aerosmith;Come Together
+246;female;45-54;Journey;Any Way You Want It
+246;female;45-54;Yes;Long Distance Runaround/the Fish
+246;female;45-54;Aerosmith;Sweet Emotion
+626;male;45-54;Aerosmith;Sweet Emotion
+626;male;45-54;Foreigner;Urgent
+626;male;45-54;Talking Heads;Burning Down the House
+626;male;45-54;Journey;Don't Stop Believin'
+626;male;45-54;Pink Floyd;Run Like Hell
+626;male;45-54;Queen;Fat Bottomed Girls
+626;male;45-54;Pink Floyd;Young Lust
+626;male;45-54;Rush;Tom Sawyer
+626;male;45-54;Heart;Barracuda
+626;male;45-54;Yes;Owner of a Lonely Heart
+626;male;45-54;Aerosmith;Come Together
+626;male;45-54;Fleetwood Mac;Go Your Own Way
+610;male;25-34;Dire Straits;Sultans of Swing
+610;male;25-34;Guns N' Roses;Welcome To The Jungle
+610;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+610;male;25-34;Dire Straits;Sultans Of Swing
+610;male;25-34;Dire Straits;Sultans Of Swing
+610;male;25-34;Lynyrd Skynyrd;Simple Man
+610;male;25-34;Led Zeppelin;D'yer Mak'er
+610;male;25-34;Led Zeppelin;Whole Lotta Love
+610;male;25-34;Led Zeppelin;Kashmir
+610;male;25-34;Queen;Fat Bottomed Girls
+1155;female;65+;Alice Cooper;No More Mr. Nice Guy
+1155;female;65+;Santana;Oye Como Va
+1155;female;65+;The Who;Who Are You
+1155;female;65+;David Bowie;Space Oddity
+1155;female;65+;Aerosmith;Dream On
+1155;female;65+;Bad Company;Can't Get Enough
+1155;female;65+;Who;Behind Blue Eyes
+1155;female;65+;Santana;Oye Como Va
+1155;female;65+;Who;Behind Blue Eyes
+878;male;65+;Aerosmith;Back in the Saddle
+878;male;65+;Aerosmith;Dream On
+878;male;65+;Pretenders;Brass In Pocket
+878;male;65+;Yes;Owner of a Lonely Heart
+878;male;65+;Who;Won't Get Fooled Again
+878;male;65+;Golden Earring;Radar Love
+878;male;65+;Steve Miller Band;The Joker
+878;male;65+;Yes;I've Seen All Good People
+878;male;65+;Who;Won't Get Fooled Again
+878;male;65+;Golden Earring;Radar Love
+878;male;65+;The Marshall Tucker Band;Can't You See
+878;male;65+;Who;Won't Get Fooled Again
+153;male;35-44;Journey;Don't Stop Believin'
+153;male;35-44;Eagles;Hotel California (Live)
+153;male;35-44;Boston;Feelin' Satisfied
+153;male;35-44;ZZ Top;Tush
+153;male;35-44;Van Halen;Dance the Night Away
+153;male;35-44;Foreigner;Cold As Ice
+153;male;35-44;Eddie Money;Take Me Home Tonight
+153;male;35-44;Bad Company;Feel Like Makin' Love
+153;male;35-44;John Mellencamp;Hurts So Good
+153;male;35-44;Ram Jam;Black Betty
+153;male;35-44;Heart;Crazy On You
+986;female;25-34;Van Halen;Dance The Night Away
+986;female;25-34;Lynyrd Skynyrd;Free Bird
+986;female;25-34;Lynyrd Skynyrd;Simple Man
+986;female;25-34;Led Zeppelin;Immigrant Song
+986;female;25-34;Yes;Owner of a Lonely Heart
+986;female;25-34;David Bowie;Space Oddity
+986;female;25-34;Pink Floyd;Young Lust
+986;female;25-34;Steppenwolf;Born to Be Wild
+986;female;25-34;Led Zeppelin;Over the Hills and Far Away
+986;female;25-34;Steppenwolf;Born to Be Wild
+986;female;25-34;.38 Special;Hold On Loosely
+986;female;25-34;Dire Straits;Sultans of Swing
+217;female;55-64;Lynyrd Skynyrd;Free Bird
+217;female;55-64;Boston;Rock And Roll Band
+217;female;55-64;Foreigner;Hot Blooded
+217;female;55-64;Billy Squier;Everybody Wants You
+217;female;55-64;Billy Squier;The Stroke
+217;female;55-64;Boston;Peace of Mind
+217;female;55-64;Queen;Bohemian Rhapsody
+217;female;55-64;Led Zeppelin;All My Love
+217;female;55-64;Billy Squier;The Stroke
+217;female;55-64;Scorpions;No One Like You
+261;male;45-54;Journey;Don't Stop Believin'
+261;male;45-54;Journey;Lights
+261;male;45-54;AC/DC;Back In Black
+261;male;45-54;ZZ Top;Tube Snake Boogie
+261;male;45-54;Deep Purple;Woman From Tokyo
+261;male;45-54;Boston;More Than a Feeling
+261;male;45-54;Queen / David Bowie;Under Pressure
+261;male;45-54;AC/DC;Dirty Deeds Done Dirt Cheap
+261;male;45-54;Aerosmith;Back in the Saddle
+261;male;45-54;Journey;Don't Stop Believin'
+261;male;45-54;Boston;Peace of Mind
+747;male;55-64;AC/DC;Back In Black
+747;male;55-64;Cheap Trick;Surrender
+747;male;55-64;AC/DC;Hells Bells
+747;male;55-64;Pink Floyd;Hey You
+747;male;55-64;Cheap Trick;Surrender
+747;male;55-64;Queen;Crazy Little Thing Called Love
+747;male;55-64;Manfred Mann's Earth Band;Blinded By The Light
+747;male;55-64;Boston;Feelin' Satisfied
+747;male;55-64;Boston;More Than A Feeling
+747;male;55-64;Tom Petty & The Heartbreakers;Breakdown
+747;male;55-64;Pink Floyd;Time
+1152;male;45-54;Heart;Magic Man
+1152;male;45-54;Red Rider;Lunatic Fringe
+1152;male;45-54;Fleetwood Mac;Dreams
+1152;male;45-54;Aerosmith;Sweet Emotion
+1152;male;45-54;Jimi Hendrix;Purple Haze
+916;male;35-44;Queen;Fat Bottomed Girls
+916;male;35-44;Steve Miller Band;Swingtown
+916;male;35-44;Queen;Somebody to Love
+916;male;35-44;Fleetwood Mac;The Chain
+916;male;35-44;Steve Miller Band;Rock'n Me
+916;male;35-44;Journey;Don't Stop Believin'
+916;male;35-44;Eagles;Lyin' Eyes
+916;male;35-44;Journey;Lights
+916;male;35-44;Supertramp;Give a Little Bit
+916;male;35-44;Led Zeppelin;Good Times Bad Times
+1176;male;55-64;Boston;More Than A Feeling
+1176;male;55-64;Pink Floyd;Time
+1176;male;55-64;Boston;Peace Of Mind
+1176;male;55-64;Boston;Don't Look Back
+1176;male;55-64;Talking Heads;Burning Down the House
+1176;male;55-64;AC/DC;You Shook Me All Night Long
+1176;male;55-64;Rush;The Spirit Of Radio
+1176;male;55-64;.38 Special;Caught Up In You
+1176;male;55-64;Pink Floyd;Hey You
+1176;male;55-64;Queen;We Will Rock You/we Are The Champions
+537;male;65+;Cheap Trick;Surrender
+537;male;65+;J. Geils Band;Centerfold
+537;male;65+;Who;Won't Get Fooled Again
+537;male;65+;Led Zeppelin;Over The Hills And Far Away
+537;male;65+;Led Zeppelin;All My Love
+537;male;65+;Alice Cooper;No More Mr. Nice Guy
+537;male;65+;Santana;Oye Como Va
+537;male;65+;The Who;Behind Blue Eyes
+537;male;65+;Jimi Hendrix Experience;All Along The Watchtower
+715;male;35-44;Journey;Wheel In The Sky
+715;male;35-44;Nazareth;Hair of the Dog
+715;male;35-44;Journey;Lights
+715;male;35-44;Queen;Killer Queen
+715;male;35-44;Styx;Renegade
+715;male;35-44;Styx;Blue Collar Man
+715;male;35-44;Eagles;Lyin' Eyes
+715;male;35-44;Aerosmith;Walk This Way
+715;male;35-44;Heart;Magic Man
+715;male;35-44;Ram Jam;Black Betty
+715;male;35-44;Fleetwood Mac;Gypsy
+715;male;35-44;Bad Company;Feel Like Makin' Love
+1129;female;45-54;Van Halen;Dance the Night Away
+1129;female;45-54;Kansas;Carry On Wayward Son
+1129;female;45-54;Deep Purple;Woman From Tokyo
+1129;female;45-54;Van Halen;Dance the Night Away
+1129;female;45-54;38 Special;Hold On Loosely
+1129;female;45-54;Joe Walsh;Rocky Mountain Way
+1129;female;45-54;Aerosmith;Come Together
+1129;female;45-54;Red Rider;Lunatic Fringe
+1129;female;45-54;Journey;Don't Stop Believin'
+1129;female;45-54;Rush;Limelight
+1129;female;45-54;Styx;Renegade
+1129;female;45-54;Supertramp;The Logical Song
+1129;female;45-54;Styx;Renegade
+499;female;35-44;Guns N' Roses;Sweet Child O' Mine
+499;female;35-44;AC/DC;You Shook Me All Night Long
+499;female;35-44;AC/DC;You Shook Me All Night Long
+499;female;35-44;Supertramp;Goodbye Stranger
+499;female;35-44;Queen;You're My Best Friend
+499;female;35-44;The Beatles;Revolution
+499;female;35-44;Tom Petty & The Heartbreakers;Breakdown
+499;female;35-44;Queen;Another One Bites the Dust
+495;female;65+;Pat Benatar;Hit Me With Your Best Shot
+495;female;65+;Santana;Oye Como Va
+495;female;65+;The Beatles;Get Back
+495;female;65+;The Who;Baba O'Riley
+495;female;65+;Deep Purple;Smoke On The Water
+495;female;65+;Aerosmith;Dream On
+495;female;65+;Led Zeppelin;Over The Hills And Far Away
+495;female;65+;AC/DC;T.N.T.
+495;female;65+;The Who;Behind Blue Eyes
+495;female;65+;Pat Benatar;Hit Me With Your Best Shot
+495;female;65+;Led Zeppelin;Over The Hills And Far Away
+1079;female;45-54;Queen;Killer Queen
+1079;female;45-54;Jimi Hendrix Experience;All Along The Watchtower
+1079;female;45-54;Dire Straits;Money for Nothing
+1079;female;45-54;AC/DC;Back In Black
+1079;female;45-54;Queen / David Bowie;Under Pressure
+1079;female;45-54;Pink Floyd;Young Lust
+1079;female;45-54;Rush;Limelight
+584;male;55-64;Foreigner;Urgent
+584;male;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+584;male;55-64;R.E.M.;The One I Love
+584;male;55-64;Def Leppard;Photograph
+584;male;55-64;Joe Walsh;Life's Been Good
+584;male;55-64;Pink Floyd;Comfortably Numb
+584;male;55-64;Def Leppard;Photograph
+1165;male;55-64;Jethro Tull;Locomotive Breath
+1165;male;55-64;Boston;Don't Look Back
+1165;male;55-64;Billy Squier;The Stroke
+1165;male;55-64;Boston;Peace of Mind
+1165;male;55-64;The Rolling Stones;Start Me Up
+1165;male;55-64;Boston;Don't Look Back
+1165;male;55-64;Foreigner;Double Vision
+1165;male;55-64;Def Leppard;Photograph
+1165;male;55-64;Boston;Peace Of Mind
+1165;male;55-64;Heart;Straight On
+1165;male;55-64;Foreigner;Double Vision
+362;male;35-44;Metallica;Enter Sandman
+362;male;35-44;Aerosmith;Dream On
+362;male;35-44;The Rolling Stones;Beast of Burden
+362;male;35-44;Queen;Killer Queen
+362;male;35-44;.38 Special;Caught Up In You
+362;male;35-44;ZZ Top;Tube Snake Boogie
+362;male;35-44;The Rolling Stones;Beast of Burden
+362;male;35-44;Kansas;Carry On Wayward Son
+362;male;35-44;Santana;Black Magic Woman
+362;male;35-44;Joe Cocker;Feelin' Alright
+362;male;35-44;Led Zeppelin;Immigrant Song
+362;male;35-44;Heart;Barracuda
+362;male;35-44;AC/DC;Highway to Hell
+362;male;35-44;David Bowie;Rebel Rebel
+362;male;35-44;Journey;Lights
+671;male;55-64;Kiss;Rock And Roll All Nite
+671;male;55-64;Foreigner;Urgent
+671;male;55-64;War;Low Rider
+671;male;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+671;male;55-64;Boston;Don't Look Back
+671;male;55-64;Guns N' Roses;Knockin' On Heaven's Door
+671;male;55-64;Foreigner;Juke Box Hero
+1087;male;35-44;Van Halen;Beautiful Girls
+1087;male;35-44;Eagles;Take It Easy
+1087;male;35-44;ZZ Top;Got Me Under Pressure
+1087;male;35-44;Santana;Oye Como Va
+1087;male;35-44;Bob Seger;Old Time Rock & Roll
+1087;male;35-44;Joe Walsh;Rocky Mountain Way
+1087;male;35-44;Heart;Magic Man
+1087;male;35-44;Aerosmith;Dream On
+1087;male;35-44;Kansas;Carry On Wayward Son
+1087;male;35-44;AC/DC;Back In Black
+1087;male;35-44;Who;Won't Get Fooled Again
+116;male;65+;Led Zeppelin;Over the Hills and Far Away
+116;male;65+;Steve Miller Band;The Joker
+116;male;65+;Led Zeppelin;Over the Hills and Far Away
+116;male;65+;Santana;Oye Como Va
+116;male;65+;Santana;Oye Como Va
+116;male;65+;Guns N' Roses;Sweet Child O' Mine
+116;male;65+;Styx;Come Sail Away
+116;male;65+;Queen;Bohemian Rhapsody
+116;male;65+;Van Halen;Jump
+116;male;65+;Yes;I've Seen All Good People
+1081;female;45-54;The Beatles;Get Back
+1081;female;45-54;J. Geils Band;Centerfold
+1081;female;45-54;Phil Collins;In The Air Tonight
+1081;female;45-54;Supertramp;Breakfast in America
+1081;female;45-54;Manfred Mann's Earth Band;Blinded By The Light
+1081;female;45-54;Van Halen;Beautiful Girls
+1081;female;45-54;Pat Benatar;Heartbreaker
+1081;female;45-54;Eric Clapton;Cocaine
+1081;female;45-54;Stevie Nicks;Edge of Seventeen
+1081;female;45-54;Genesis;Abacab
+1081;female;45-54;Journey;Separate Ways {worlds Apart}
+843;male;55-64;The Who;Behind Blue Eyes
+843;male;55-64;Led Zeppelin;Good Times Bad Times
+843;male;55-64;Boston;Rock And Roll Band
+843;male;55-64;Queen;Crazy Little Thing Called Love
+843;male;55-64;Queen;Crazy Little Thing Called Love
+843;male;55-64;Pink Floyd;Run Like Hell
+843;male;55-64;Boston;Rock And Roll Band
+843;male;55-64;Foreigner;Urgent
+843;male;55-64;The Rolling Stones;Jumpin' Jack Flash
+843;male;55-64;Rolling Stones;Honky Tonk Women
+843;male;55-64;Phil Collins;I Don't Care Anymore
+222;male;35-44;Van Halen;Dance The Night Away
+222;male;35-44;Journey;Wheel In The Sky
+222;male;35-44;Supertramp;The Logical Song
+222;male;35-44;Led Zeppelin;D'yer Mak'er
+222;male;35-44;Toto;Hold the Line
+222;male;35-44;Queen;Somebody to Love
+222;male;35-44;Dire Straits;Sultans of Swing
+222;male;35-44;Journey;Lights
+222;male;35-44;Jethro Tull;Locomotive Breath
+803;male;35-44;Dire Straits;Sultans Of Swing
+803;male;35-44;Led Zeppelin;D'yer Mak'er
+803;male;35-44;Led Zeppelin;Over the Hills and Far Away
+803;male;35-44;The Who;Baba O'Riley
+803;male;35-44;Santana;Oye Como Va
+803;male;35-44;ZZ Top;Cheap Sunglasses
+803;male;35-44;Journey;Don't Stop Believin'
+803;male;35-44;Queen;Killer Queen
+803;male;35-44;ZZ Top;Tube Snake Boogie
+803;male;35-44;Van Halen;Panama
+803;male;35-44;Dire Straits;Sultans Of Swing
+803;male;35-44;Van Halen;Runnin' With The Devil
+803;male;35-44;Cars;Just What I Needed
+803;male;35-44;Billy Squier;Everybody Wants You
+1011;male;45-54;Rush;Tom Sawyer
+1011;male;45-54;Rush;Tom Sawyer
+1011;male;45-54;Queen;Another One Bites The Dust
+1011;male;45-54;Aerosmith;Sweet Emotion
+1011;male;45-54;Queen / David Bowie;Under Pressure
+1011;male;45-54;AC/DC;Back In Black
+1011;male;45-54;Billy Joel;Piano Man
+1011;male;45-54;AC/DC;You Shook Me All Night Long
+1011;male;45-54;Blue Oyster Cult;Burnin' For You
+1011;male;45-54;The Rolling Stones;Start Me Up
+654;female;65+;Edgar Winter Group;Frankenstein
+654;female;65+;The Who;Behind Blue Eyes
+654;female;65+;Who;Won't Get Fooled Again
+654;female;65+;The Who;Who Are You
+654;female;65+;Steve Miller Band;The Joker
+654;female;65+;Who;Behind Blue Eyes
+654;female;65+;Steve Miller Band;The Joker
+654;female;65+;Aerosmith;Dream On
+654;female;65+;Santana;Oye Como Va
+654;female;65+;Steve Miller Band;The Joker
+654;female;65+;Queen;We Will Rock You/we Are The Champions
+654;female;65+;The Who;Behind Blue Eyes
+873;female;45-54;Aerosmith;Walk This Way
+873;female;45-54;AC/DC;Highway to Hell
+873;female;45-54;U2;New Year's Day
+873;female;45-54;Aerosmith;Walk This Way
+873;female;45-54;Pat Benatar;Heartbreaker
+873;female;45-54;Def Leppard;Photograph
+873;female;45-54;J. Geils Band;Centerfold
+873;female;45-54;Aerosmith;Walk This Way
+873;female;45-54;AC/DC;You Shook Me All Night Long
+873;female;45-54;Styx;Renegade
+873;female;45-54;Van Halen;Hot For Teacher
+873;female;45-54;Supertramp;Goodbye Stranger
+873;female;45-54;ZZ Top;Tube Snake Boogie
+873;female;45-54;Foreigner;Head Games
+378;male;25-34;Black Sabbath;Sweet Leaf
+378;male;25-34;Led Zeppelin;Over the Hills and Far Away
+378;male;25-34;Black Sabbath;Sweet Leaf
+378;male;25-34;Foreigner;Juke Box Hero
+378;male;25-34;Led Zeppelin;The Ocean
+378;male;25-34;Judas Priest;Living After Midnight
+378;male;25-34;Rolling Stones;Sympathy For The Devil
+378;male;25-34;Lynyrd Skynyrd;Free Bird
+378;male;25-34;The Who;Pinball Wizard
+378;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+378;male;25-34;Led Zeppelin;Whole Lotta Love
+378;male;25-34;Black Sabbath;Sweet Leaf
+892;male;45-54;The Rolling Stones;Start Me Up
+892;male;45-54;Aerosmith;Back in the Saddle
+892;male;45-54;Santana;Black Magic Woman
+892;male;45-54;Eagles;Lyin' Eyes
+892;male;45-54;Fleetwood Mac;Don't Stop
+761;male;35-44;Free;All Right Now
+761;male;35-44;Journey;Don't Stop Believin'
+761;male;35-44;AC/DC;You Shook Me All Night Long
+761;male;35-44;Bob Seger;Old Time Rock & Roll
+761;male;35-44;Tom Petty & The Heartbreakers;Breakdown
+761;male;35-44;Van Halen;Beautiful Girls
+761;male;35-44;Dire Straits;Sultans Of Swing
+761;male;35-44;Fleetwood Mac;Go Your Own Way
+761;male;35-44;Led Zeppelin;D'yer Mak'er
+761;male;35-44;Led Zeppelin;Immigrant Song
+761;male;35-44;Guns N' Roses;Sweet Child O' Mine
+761;male;35-44;Aerosmith;Dream On
+761;male;35-44;Styx;Renegade
+761;male;35-44;Van Halen;Dancing In The Street
+453;female;45-54;Van Halen;Unchained
+453;female;45-54;Triumph;Lay It On The Line
+453;female;45-54;ZZ Top;Tube Snake Boogie
+453;female;45-54;Queen;Somebody to Love
+453;female;45-54;Rolling Stones;Sympathy For The Devil
+453;female;45-54;Golden Earring;Twilight Zone
+453;female;45-54;The Beatles;Revolution
+1131;male;45-54;Stevie Nicks;Edge of Seventeen
+1131;male;45-54;AC/DC;Highway To Hell
+1131;male;45-54;Foreigner;Urgent
+1131;male;45-54;Bon Jovi;Livin' On A Prayer
+1131;male;45-54;Foreigner;Urgent
+1131;male;45-54;Rush;Freewill
+1131;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+1131;male;45-54;The Rolling Stones;Start Me Up
+1131;male;45-54;Eagles;The Long Run
+1131;male;45-54;Supertramp;Breakfast in America
+1131;male;45-54;Queen;Crazy Little Thing Called Love
+1131;male;45-54;U2;New Year's Day
+1131;male;45-54;Van Halen;Ain't Talkin' 'Bout Love
+1131;male;45-54;AC/DC;Back In Black
+1131;male;45-54;Styx;Come Sail Away
+1131;male;45-54;Free;All Right Now
+405;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+405;female;35-44;AC/DC;Highway To Hell
+405;female;35-44;Queen;Crazy Little Thing Called Love
+405;female;35-44;AC/DC;Highway To Hell
+405;female;35-44;Cheap Trick;Surrender
+405;female;35-44;Pretenders;Back On The Chain Gang
+405;female;35-44;AC/DC;Back In Black
+405;female;35-44;Queen;Bohemian Rhapsody
+405;female;35-44;AC/DC;T.n.t.
+405;female;35-44;Free;All Right Now
+405;female;35-44;Queen;Killer Queen
+550;female;35-44;Queen;Crazy Little Thing Called Love
+550;female;35-44;Queen;Killer Queen
+550;female;35-44;Queen;We Will Rock You/we Are The Champions
+550;female;35-44;Queen;Somebody To Love
+550;female;35-44;AC/DC;You Shook Me All Night Long
+550;female;35-44;Lynyrd Skynyrd;Tuesday's Gone
+550;female;35-44;Queen;Bohemian Rhapsody
+550;female;35-44;AC/DC;You Shook Me All Night Long
+550;female;35-44;Deep Purple;Smoke On The Water
+1160;female;25-34;Aerosmith;Come Together
+1160;female;25-34;The Doors;People Are Strange
+1160;female;25-34;Van Halen;Panama
+1160;female;25-34;Dire Straits;Sultans Of Swing
+1160;female;25-34;Lynyrd Skynyrd;Free Bird
+1160;female;25-34;Jimi Hendrix;Foxey Lady
+1160;female;25-34;Pink Floyd;Comfortably Numb
+1160;female;25-34;Dire Straits;Sultans of Swing
+1160;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+569;male;45-54;J. Geils Band;Centerfold
+569;male;45-54;Bad Company;Shooting Star
+569;male;45-54;Eagles;Lyin' Eyes
+569;male;45-54;Van Halen;Unchained
+569;male;45-54;Styx;Renegade
+569;male;45-54;Styx;Renegade
+569;male;45-54;Boston;More Than A Feeling
+108;male;45-54;Joe Walsh;All Night Long
+108;male;45-54;Peter Gabriel;Sledgehammer
+108;male;45-54;Supertramp;Goodbye Stranger
+108;male;45-54;Kiss;Rock And Roll All Nite
+108;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+108;male;45-54;Eagles;The Long Run
+108;male;45-54;Led Zeppelin;Ramble On
+108;male;45-54;Pink Floyd;Young Lust
+108;male;45-54;Styx;Too Much Time On My Hands
+108;male;45-54;Queen / David Bowie;Under Pressure
+108;male;45-54;Supertramp;Goodbye Stranger
+108;male;45-54;The Police;Roxanne
+108;male;45-54;AC/DC;You Shook Me All Night Long
+108;male;45-54;Aerosmith;Come Together
+108;male;45-54;Phil Collins;In The Air Tonight
+108;male;45-54;Queen / David Bowie;Under Pressure
+844;male;25-34;Dire Straits;Sultans Of Swing
+844;male;25-34;Led Zeppelin;Rock and Roll
+844;male;25-34;Black Sabbath;Sweet Leaf
+844;male;25-34;The Who;Who Are You
+844;male;25-34;Def Leppard;Rock of Ages
+844;male;25-34;ZZ Top;Got Me Under Pressure
+844;male;25-34;Dire Straits;Sultans of Swing
+844;male;25-34;Led Zeppelin;D'yer Mak'er
+844;male;25-34;Lynyrd Skynyrd;Free Bird
+844;male;25-34;Led Zeppelin;Over the Hills and Far Away
+1001;male;55-64;Pink Floyd;Hey You
+1001;male;55-64;Free;All Right Now
+1001;male;55-64;Boston;More Than A Feeling
+1001;male;55-64;Billy Squier;The Stroke
+1001;male;55-64;Cheap Trick;Surrender
+1001;male;55-64;Rush;Freewill
+1001;male;55-64;Ratt;Round And Round
+1001;male;55-64;Boston;Something About You
+1001;male;55-64;Queen;Crazy Little Thing Called Love
+1001;male;55-64;Boston;Something About You
+1001;male;55-64;Boston;Don't Look Back
+841;male;18-24;Rush;Limelight
+841;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+841;male;18-24;Billy Squier;Everybody Wants You
+841;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+841;male;18-24;Van Halen;Jump
+841;male;18-24;Yes;Long Distance Runaround/the Fish
+1102;female;55-64;Pink Floyd;Comfortably Numb
+1102;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+1102;female;55-64;Pink Floyd;Comfortably Numb
+1102;female;55-64;Kiss;Detroit Rock City
+1102;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+1102;female;55-64;Billy Idol;White Wedding
+1102;female;55-64;Pink Floyd;Time
+1102;female;55-64;Foreigner;Juke Box Hero
+1102;female;55-64;Boston;Peace Of Mind
+617;male;45-54;The Rolling Stones;Beast of Burden
+617;male;45-54;Kansas;Dust In The Wind
+617;male;45-54;Aerosmith;Sweet Emotion
+617;male;45-54;Van Halen;Dance the Night Away
+617;male;45-54;AC/DC;You Shook Me All Night Long
+617;male;45-54;Guns N' Roses;Sweet Child O' Mine
+617;male;45-54;Montrose;Bad Motor Scooter
+617;male;45-54;Journey;Don't Stop Believin'
+617;male;45-54;Fleetwood Mac;Go Your Own Way
+617;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+617;male;45-54;The Rolling Stones;Start Me Up
+617;male;45-54;AC/DC;Thunderstruck
+617;male;45-54;Blue Oyster Cult;Burnin' For You
+885;male;55-64;Pink Floyd;Comfortably Numb
+885;male;55-64;ZZ Top;La Grange
+885;male;55-64;Derek & The Dominos;Layla
+885;male;55-64;Boston;Peace of Mind
+885;male;55-64;Cheap Trick;Surrender
+885;male;55-64;Aerosmith;Come Together
+885;male;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+885;male;55-64;Foreigner;Urgent
+885;male;55-64;Van Halen;Dance The Night Away
+885;male;55-64;Pink Floyd;Comfortably Numb
+885;male;55-64;Boston;Don't Look Back
+885;male;55-64;Pink Floyd;Money
+287;female;35-44;Lynyrd Skynyrd;Sweet Home Alabama/
+287;female;35-44;Queen;Bohemian Rhapsody
+287;female;35-44;Led Zeppelin;Rock And Roll
+287;female;35-44;Queen;Bohemian Rhapsody
+287;female;35-44;Queen;Fat Bottomed Girls
+287;female;35-44;Queen;We Will Rock You/we Are The Champions
+287;female;35-44;Queen;Crazy Little Thing Called Love
+287;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+287;female;35-44;Derek & The Dominos;Layla
+287;female;35-44;Queen;Bohemian Rhapsody
+287;female;35-44;Queen;Bohemian Rhapsody
+287;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+287;female;35-44;AC/DC;Highway To Hell
+624;male;45-54;Yes;Long Distance Runaround/the Fish
+624;male;45-54;Rush;Tom Sawyer
+624;male;45-54;Billy Joel;You May Be Right
+624;male;45-54;Pink Floyd;Hey You
+624;male;45-54;Styx;Renegade
+624;male;45-54;Aerosmith;Sweet Emotion
+624;male;45-54;J. Geils Band;Give It To Me
+624;male;45-54;AC/DC;You Shook Me All Night Long
+624;male;45-54;Pink Floyd;Run Like Hell
+624;male;45-54;AC/DC;You Shook Me All Night Long
+1039;female;55-64;Pink Floyd;Hey You
+1039;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+1039;female;55-64;Boston;Don't Look Back
+1039;female;55-64;Guns N' Roses;Knockin' On Heaven's Door
+1039;female;55-64;Steppenwolf;Born to Be Wild
+1039;female;55-64;Boston;More Than a Feeling
+1039;female;55-64;Foreigner;Urgent
+1039;female;55-64;Boston;More Than A Feeling
+1039;female;55-64;Boston;Smokin'
+1039;female;55-64;Queen;Crazy Little Thing Called Love
+213;male;65+;Yes;I've Seen All Good People
+213;male;65+;Golden Earring;Radar Love
+213;male;65+;Joe Walsh;Life's Been Good
+213;male;65+;Santana;Oye Como Va
+213;male;65+;The Who;Baba O'Riley
+213;male;65+;Who;Won't Get Fooled Again
+213;male;65+;The Rolling Stones;Sympathy for the Devil
+213;male;65+;Black Sabbath;Paranoid
+213;male;65+;Alice Cooper;No More Mr. Nice Guy
+213;male;65+;Aerosmith;Dream On
+213;male;65+;Who;Behind Blue Eyes
+213;male;65+;Heart;Magic Man
+996;male;45-54;Van Halen;Beautiful Girls
+996;male;45-54;Led Zeppelin;All My Love
+996;male;45-54;Foghat;Slow Ride
+996;male;45-54;Eagles;The Long Run
+996;male;45-54;Pink Floyd;Wish You Were Here
+996;male;45-54;Joe Walsh;Life's Been Good
+745;female;18-24;Bon Jovi;Livin' On A Prayer
+745;female;18-24;Fleetwood Mac;The Chain
+745;female;18-24;Foreigner;Cold As Ice
+745;female;18-24;Bon Jovi;Wanted Dead Or Alive
+745;female;18-24;The Rolling Stones;Miss You
+745;female;18-24;Joe Walsh;Life's Been Good
+745;female;18-24;Styx;Renegade
+745;female;18-24;The Who;Behind Blue Eyes
+745;female;18-24;Cheap Trick;Surrender
+745;female;18-24;The Cars;Good Times Roll
+745;female;18-24;Led Zeppelin;All My Love
+745;female;18-24;J. Geils Band;Centerfold
+410;male;45-54;Rush;Limelight
+410;male;45-54;Supertramp;Breakfast in America
+410;male;45-54;Aerosmith;Sweet Emotion
+410;male;45-54;Supertramp;The Logical Song
+410;male;45-54;AC/DC;You Shook Me All Night Long
+410;male;45-54;Journey;Don't Stop Believin'
+410;male;45-54;Van Halen;Dance the Night Away
+410;male;45-54;Cheap Trick;I Want You to Want Me
+410;male;45-54;Queen;Another One Bites The Dust
+410;male;45-54;ZZ Top;Legs (Edit Version)
+410;male;45-54;Rush;Limelight
+410;male;45-54;Guns N' Roses;Paradise City
+410;male;45-54;Journey;Any Way You Want It
+410;male;45-54;Led Zeppelin;Over The Hills And Far Away
+410;male;45-54;Aerosmith;Walk This Way
+410;male;45-54;Foreigner;Juke Box Hero
+410;male;45-54;Genesis;Abacab
+966;female;45-54;The Rolling Stones;Honky Tonk Women
+966;female;45-54;Deep Purple;Woman From Tokyo
+966;female;45-54;.38 Special;Hold On Loosely
+966;female;45-54;Journey;Any Way You Want It
+966;female;45-54;Lynyrd Skynyrd;Free Bird
+966;female;45-54;AC/DC;Back In Black
+966;female;45-54;Stevie Nicks;Edge of Seventeen
+966;female;45-54;J. Geils Band;Give It To Me
+966;female;45-54;Pretenders;Brass In Pocket
+966;female;45-54;Journey;Who's Crying Now
+966;female;45-54;AC/DC;You Shook Me All Night Long
+966;female;45-54;Yes;Long Distance Runaround/the Fish
+966;female;45-54;Heart;Straight On
+759;female;55-64;Queen;Crazy Little Thing Called Love
+759;female;55-64;Pink Floyd;Comfortably Numb
+759;female;55-64;Queen;We Will Rock You/we Are The Champions
+759;female;55-64;Led Zeppelin;All My Love
+759;female;55-64;Queen;Crazy Little Thing Called Love
+759;female;55-64;Foreigner;Hot Blooded
+759;female;55-64;Pink Floyd;Comfortably Numb
+759;female;55-64;Boston;Peace Of Mind
+759;female;55-64;Def Leppard;Photograph
+759;female;55-64;Blue Oyster Cult;Burnin' For You
+1044;male;55-64;Boston;More Than A Feeling
+1044;male;55-64;.38 Special;Caught Up In You
+1044;male;55-64;Boston;Peace Of Mind
+1044;male;55-64;The Who;Pinball Wizard
+1044;male;55-64;Van Halen;Runnin' With The Devil
+1044;male;55-64;AC/DC;T.N.T.
+1044;male;55-64;Whitesnake;Here I Go Again
+1044;male;55-64;Boston;Rock And Roll Band
+1044;male;55-64;Journey;Don't Stop Believin'
+1044;male;55-64;Boston;Smokin'
+1044;male;55-64;Def Leppard;Photograph
+1044;male;55-64;Boston;Don't Look Back
+728;male;35-44;Bad Company;Feel Like Makin' Love
+728;male;35-44;Heart;Barracuda
+728;male;35-44;Journey;Lights
+728;male;35-44;Styx;Renegade
+728;male;35-44;Creedence Clearwater Revival;Have You Ever Seen the Rain?
+728;male;35-44;Tom Petty;You Don't Know How It Feels
+728;male;35-44;Queen;Killer Queen
+728;male;35-44;Fleetwood Mac;Gypsy
+728;male;35-44;Queen;Killer Queen
+728;male;35-44;Supertramp;Give a Little Bit
+308;male;45-54;Bad Company;Shooting Star
+308;male;45-54;Aerosmith;Come Together
+308;male;45-54;Styx;Too Much Time On My Hands
+308;male;45-54;AC/DC;You Shook Me All Night Long
+308;male;45-54;Foreigner;Urgent
+308;male;45-54;Foreigner;Urgent
+308;male;45-54;AC/DC;You Shook Me All Night Long
+308;male;45-54;Fleetwood Mac;Dreams
+308;male;45-54;Rush;Tom Sawyer
+308;male;45-54;Guns N' Roses;Sweet Child O' Mine
+308;male;45-54;Van Halen;Beautiful Girls
+308;male;45-54;Queen / David Bowie;Under Pressure
+308;male;45-54;Van Halen;Dance the Night Away
+308;male;45-54;Journey;Separate Ways (Worlds Apart)
+308;male;45-54;Fleetwood Mac;Go Your Own Way
+1085;female;35-44;AC/DC;Thunderstruck
+1085;female;35-44;Foghat;Slow Ride
+1085;female;35-44;AC/DC;Highway To Hell
+1085;female;35-44;Queen;Another One Bites the Dust
+1085;female;35-44;Queen;Killer Queen
+1085;female;35-44;AC/DC;Thunderstruck
+1085;female;35-44;Queen;Fat Bottomed Girls
+1085;female;35-44;Foreigner;Hot Blooded
+1085;female;35-44;AC/DC;T.n.t.
+487;male;55-64;Police;Message In A Bottle
+487;male;55-64;Foreigner;Urgent
+487;male;55-64;.38 Special;Caught Up In You
+487;male;55-64;Lynyrd Skynyrd;Dixie/Sweet Home Alabama
+487;male;55-64;Steppenwolf;Born to Be Wild
+487;male;55-64;Queen;We Will Rock You/we Are The Champions
+487;male;55-64;Foreigner;Hot Blooded
+487;male;55-64;Steve Miller Band;Rock'n Me
+487;male;55-64;Boston;Peace of Mind
+487;male;55-64;Billy Squier;The Stroke
+487;male;55-64;Styx;Come Sail Away
+1046;male;35-44;Eagles;Hotel California
+1046;male;35-44;The Who;Baba O'Riley
+1046;male;35-44;Black Sabbath;Iron Man
+1046;male;35-44;U2;New Year's Day
+1046;male;35-44;Journey;Wheel In The Sky
+1046;male;35-44;Bad Company;Can't Get Enough
+1046;male;35-44;Jethro Tull;Locomotive Breath
+1046;male;35-44;Queen;Somebody To Love
+1046;male;35-44;Foreigner;Cold As Ice
+270;male;45-54;Blue Oyster Cult;Burnin' For You
+270;male;45-54;AC/DC;Dirty Deeds Done Dirt Cheap
+270;male;45-54;Rush;Limelight
+270;male;45-54;Electric Light Orchestra;Don't Bring Me Down
+270;male;45-54;Eagles;Hotel California
+270;male;45-54;Aerosmith;Sweet Emotion
+270;male;45-54;Van Halen;Unchained
+270;male;45-54;Boston;More Than a Feeling
+270;male;45-54;Van Halen;Unchained
+270;male;45-54;Journey;Who's Crying Now
+1134;female;25-34;Eagles;Take It Easy
+1134;female;25-34;Dire Straits;Sultans of Swing
+1134;female;25-34;Pink Floyd;Comfortably Numb
+1134;female;25-34;Tom Petty & The Heartbreakers;Breakdown
+1134;female;25-34;Jimi Hendrix;Purple Haze
+1134;female;25-34;Judas Priest;Living After Midnight
+1134;female;25-34;Jimi Hendrix;Foxey Lady
+1134;female;25-34;The Rolling Stones;Under My Thumb
+1134;female;25-34;Led Zeppelin;Immigrant Song
+1134;female;25-34;Lynyrd Skynyrd;Free Bird
+1134;female;25-34;Black Sabbath;Sweet Leaf
+902;male;35-44;Heart;Barracuda
+902;male;35-44;Fleetwood Mac;Gypsy
+902;male;35-44;John Mellencamp;Pink Houses
+902;male;35-44;John Mellencamp;Hurts So Good
+902;male;35-44;U2;New Year's Day
+902;male;35-44;Van Halen;Dance The Night Away
+902;male;35-44;Alice Cooper;No More Mr. Nice Guy
+902;male;35-44;Bad Company;Feel Like Makin' Love
+902;male;35-44;Heart;Crazy On You
+902;male;35-44;Heart;Barracuda
+902;male;35-44;Led Zeppelin;Over The Hills And Far Away
+902;male;35-44;Van Halen;Dance The Night Away
+902;male;35-44;Styx;Renegade
+648;female;65+;The Marshall Tucker Band;Can't You See
+648;female;65+;The Who;Behind Blue Eyes
+648;female;65+;Aerosmith;Dream On
+648;female;65+;Billy Idol;White Wedding
+648;female;65+;Yes;Roundabout
+648;female;65+;The Who;Baba O'Riley
+648;female;65+;The Who;Baba O'Riley
+648;female;65+;Ram Jam;Black Betty
+648;female;65+;Yes;I've Seen All Good People
+648;female;65+;Led Zeppelin;Over The Hills And Far Away
+648;female;65+;Aerosmith;Dream On
+648;female;65+;Who;Won't Get Fooled Again
+648;female;65+;Alice Cooper;No More Mr. Nice Guy
+105;female;35-44;AC/DC;You Shook Me All Night Long
+105;female;35-44;The Beatles;Get Back
+105;female;35-44;Stevie Nicks;Edge of Seventeen
+105;female;35-44;Queen;You're My Best Friend
+105;female;35-44;AC/DC;You Shook Me All Night Long
+105;female;35-44;AC/DC;Hells Bells
+105;female;35-44;AC/DC;You Shook Me All Night Long
+105;female;35-44;Queen;You're My Best Friend
+105;female;35-44;Van Halen;You Really Got Me
+105;female;35-44;AC/DC;Hells Bells
+718;female;45-54;Van Halen;Dance The Night Away
+718;female;45-54;Foreigner;Juke Box Hero
+718;female;45-54;AC/DC;Highway to Hell
+718;female;45-54;Queen / David Bowie;Under Pressure
+718;female;45-54;Journey;Any Way You Want It
+718;female;45-54;Rush;Freewill
+718;female;45-54;Led Zeppelin;Good Times Bad Times
+718;female;45-54;Pat Benatar;Heartbreaker
+718;female;45-54;Supertramp;The Logical Song
+718;female;45-54;Led Zeppelin;Ramble On
+718;female;45-54;Pink Floyd;Hey You
+718;female;45-54;Led Zeppelin;Over The Hills And Far Away
+718;female;45-54;Pat Benatar;Hit Me With Your Best Shot
+436;male;45-54;AC/DC;Back In Black
+436;male;45-54;Boston;Feelin' Satisfied
+436;male;45-54;Queen;Another One Bites The Dust
+436;male;45-54;Aerosmith;Dream On
+436;male;45-54;Supertramp;Breakfast in America
+436;male;45-54;Eagles;The Long Run
+436;male;45-54;Rush;Limelight
+436;male;45-54;Electric Light Orchestra;Don't Bring Me Down
+436;male;45-54;Styx;Renegade
+436;male;45-54;U2;Pride (In the Name of Love)
+605;female;55-64;Queen;Crazy Little Thing Called Love
+605;female;55-64;Pink Floyd;Comfortably Numb
+605;female;55-64;Pink Floyd;Comfortably Numb
+605;female;55-64;Black Sabbath;Paranoid
+605;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+605;female;55-64;Rush;The Spirit Of Radio
+605;female;55-64;Boston;Don't Look Back
+605;female;55-64;Pink Floyd;Money
+124;female;55-64;Boston;More Than a Feeling
+124;female;55-64;Heart;Straight On
+124;female;55-64;AC/DC;Highway To Hell
+124;female;55-64;AC/DC;Back In Black
+124;female;55-64;Def Leppard;Photograph
+124;female;55-64;Queen;We Will Rock You/we Are The Champions
+124;female;55-64;Foreigner;Urgent
+124;female;55-64;Foreigner;Juke Box Hero
+124;female;55-64;Boston;More Than A Feeling
+124;female;55-64;Pink Floyd;Hey You
+124;female;55-64;Foreigner;Head Games
+124;female;55-64;Boston;More Than a Feeling
+124;female;55-64;Queen;Another One Bites the Dust
+1057;female;55-64;Ozzy Osbourne;Crazy Train
+1057;female;55-64;Whitesnake;Here I Go Again
+1057;female;55-64;Foreigner;Head Games
+1057;female;55-64;Pink Floyd;Run Like Hell
+1057;female;55-64;Bad Company;Can't Get Enough
+1057;female;55-64;Foreigner;Hot Blooded
+1057;female;55-64;Boston;More Than a Feeling
+1057;female;55-64;Billy Squier;The Stroke
+1057;female;55-64;Heart;Straight On
+476;female;35-44;Queen;Bohemian Rhapsody
+476;female;35-44;Black Sabbath;Paranoid
+476;female;35-44;Queen;You're My Best Friend
+476;female;35-44;Queen;You're My Best Friend
+476;female;35-44;AC/DC;You Shook Me All Night Long
+476;female;35-44;AC/DC;You Shook Me All Night Long
+476;female;35-44;AC/DC;Highway to Hell
+476;female;35-44;Queen;Another One Bites The Dust
+476;female;35-44;AC/DC;You Shook Me All Night Long
+476;female;35-44;AC/DC;Hells Bells
+476;female;35-44;Queen;Another One Bites The Dust
+476;female;35-44;Thin Lizzy;The Boys Are Back In Town
+1004;male;35-44;Eagles;Hotel California
+1004;male;35-44;Eagles;Hotel California
+1004;male;35-44;Fleetwood Mac;The Chain
+1004;male;35-44;Journey;Lights
+1004;male;35-44;Bryan Adams;Summer Of '69
+1004;male;35-44;Heart;Magic Man
+1004;male;35-44;Bob Seger;Old Time Rock & Roll
+1004;male;35-44;Queen;Somebody To Love
+1004;male;35-44;Journey;Any Way You Want It
+1004;male;35-44;Foghat;Slow Ride
+1004;male;35-44;The Who;Baba O'Riley
+1004;male;35-44;ZZ Top;Tube Snake Boogie
+1004;male;35-44;Thin Lizzy;The Boys Are Back In Town
+1004;male;35-44;Eagles;Hotel California
+956;female;55-64;Billy Squier;The Stroke
+956;female;55-64;Queen;We Will Rock You/we Are The Champions
+956;female;55-64;Foreigner;Juke Box Hero
+956;female;55-64;Journey;Wheel In The Sky
+956;female;55-64;Tom Petty & The Heartbreakers;American Girl
+956;female;55-64;Boston;More Than A Feeling
+956;female;55-64;Boston;More Than a Feeling
+956;female;55-64;Foreigner;Head Games
+956;female;55-64;Foreigner;Hot Blooded
+956;female;55-64;Foreigner;Urgent
+956;female;55-64;Billy Squier;The Stroke
+931;male;55-64;Dire Straits;Money for Nothing
+931;male;55-64;Pink Floyd;Run Like Hell
+931;male;55-64;Billy Squier;The Stroke
+931;male;55-64;Boston;Don't Look Back
+931;male;55-64;Boston;Foreplay/long Time
+931;male;55-64;Aerosmith;Come Together
+931;male;55-64;Boston;More Than a Feeling
+931;male;55-64;Styx;Renegade
+419;female;55-64;Police;Message In A Bottle
+419;female;55-64;Billy Squier;The Stroke
+419;female;55-64;Aerosmith;What It Takes
+419;female;55-64;Queen;We Will Rock You/we Are The Champions
+419;female;55-64;Queen;Bohemian Rhapsody
+419;female;55-64;Boston;Smokin'
+419;female;55-64;Def Leppard;Animal
+419;female;55-64;.38 Special;Caught Up In You
+419;female;55-64;Def Leppard;Photograph
+419;female;55-64;Foreigner;Hot Blooded
+350;female;18-24;The Cars;Good Times Roll
+350;female;18-24;The Who;Who Are You
+350;female;18-24;Queen;Killer Queen
+350;female;18-24;Metallica;Enter Sandman
+350;female;18-24;Pretenders;Back On The Chain Gang
+350;female;18-24;Black Sabbath;Sweet Leaf
+350;female;18-24;Bad Company;Feel Like Makin' Love
+350;female;18-24;Queen;Another One Bites The Dust
+350;female;18-24;J. Geils Band;Centerfold
+350;female;18-24;Aerosmith;What It Takes
+350;female;18-24;Led Zeppelin;Black Dog
+350;female;18-24;Peter Gabriel;Sledgehammer
+164;male;25-34;Led Zeppelin;Kashmir
+164;male;25-34;Led Zeppelin;Rock And Roll
+164;male;25-34;Lynyrd Skynyrd;Free Bird
+164;male;25-34;Tom Petty & The Heartbreakers;American Girl
+164;male;25-34;The Doors;People Are Strange
+164;male;25-34;Led Zeppelin;Kashmir
+164;male;25-34;Billy Idol;Rebel Yell
+164;male;25-34;Led Zeppelin;Immigrant Song
+164;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+164;male;25-34;Led Zeppelin;D'yer Mak'er
+164;male;25-34;Lynyrd Skynyrd;Free Bird
+164;male;25-34;Van Halen;Panama
+351;male;45-54;Supertramp;Breakfast in America
+351;male;45-54;Molly Hatchet;Flirtin' With Disaster
+351;male;45-54;Foreigner;Head Games
+351;male;45-54;Rush;Tom Sawyer
+351;male;45-54;Blue Oyster Cult;Burnin' For You
+351;male;45-54;Van Halen;Beautiful Girls
+351;male;45-54;Kansas;Carry On Wayward Son
+351;male;45-54;AC/DC;Dirty Deeds Done Dirt Cheap
+351;male;45-54;Queen / David Bowie;Under Pressure
+351;male;45-54;Rush;Tom Sawyer
+351;male;45-54;Van Halen;Dance the Night Away
+351;male;45-54;Journey;Any Way You Want It
+351;male;45-54;The Rolling Stones;Miss You
+1019;male;65+;The Who;Behind Blue Eyes
+1019;male;65+;The Who;Baba O'Riley
+1019;male;65+;Aerosmith;Dream On
+1019;male;65+;Santana;Oye Como Va
+1019;male;65+;Kansas;Dust In The Wind
+1019;male;65+;Journey;Separate Ways {worlds Apart}
+1019;male;65+;Golden Earring;Radar Love
+1019;male;65+;Heart;Barracuda
+1019;male;65+;Edgar Winter Group;Frankenstein
+1019;male;65+;Who;Won't Get Fooled Again
+1121;female;65+;The Who;Baba O'Riley
+1121;female;65+;The Who;Behind Blue Eyes
+1121;female;65+;Montrose;Bad Motor Scooter
+1121;female;65+;Billy Squier;The Stroke
+1121;female;65+;Alice Cooper;No More Mr. Nice Guy
+1121;female;65+;The Who;Behind Blue Eyes
+1121;female;65+;The Who;Behind Blue Eyes
+1121;female;65+;DAVID BOWIE;FAME
+1121;female;65+;Golden Earring;Radar Love
+185;female;55-64;Heart;Magic Man
+185;female;55-64;Van Halen;Dance the Night Away
+185;female;55-64;Foreigner;Juke Box Hero
+185;female;55-64;Billy Squier;The Stroke
+185;female;55-64;Boston;Something About You
+185;female;55-64;Def Leppard;Photograph
+185;female;55-64;Pink Floyd;Money
+185;female;55-64;Fleetwood Mac;Gypsy
+185;female;55-64;Cheap Trick;Surrender
+192;male;35-44;Boston;Foreplay / Long Time
+192;male;35-44;Journey;Lights
+192;male;35-44;ZZ Top;Tube Snake Boogie
+192;male;35-44;Santana;Black Magic Woman
+192;male;35-44;Who;Won't Get Fooled Again
+192;male;35-44;Steve Miller Band;Fly Like an Eagle
+192;male;35-44;Styx;Renegade
+192;male;35-44;Queen;Killer Queen
+192;male;35-44;R.E.M.;The One I Love
+192;male;35-44;Supertramp;Give a Little Bit
+192;male;35-44;Led Zeppelin;Immigrant Song
+192;male;35-44;Black Sabbath;Paranoid
+854;female;25-34;Heart;Straight On
+854;female;25-34;Lynyrd Skynyrd;Simple Man
+854;female;25-34;Kansas;Carry on Wayward Son
+854;female;25-34;Lynyrd Skynyrd;Simple Man
+854;female;25-34;Bad Company;Can't Get Enough
+854;female;25-34;Pink Floyd;Time
+854;female;25-34;The Doors;People Are Strange
+854;female;25-34;Pink Floyd;Money
+854;female;25-34;Santana;Evil Ways
+854;female;25-34;Black Sabbath;Sweet Leaf
+854;female;25-34;U2;New Year's Day
+602;male;45-54;Tom Petty & The Heartbreakers;Breakdown
+602;male;45-54;AC/DC;You Shook Me All Night Long
+602;male;45-54;Journey;Any Way You Want It
+602;male;45-54;Journey;Any Way You Want It
+602;male;45-54;Rush;Tom Sawyer
+602;male;45-54;Foreigner;Head Games
+602;male;45-54;Queen;Another One Bites the Dust
+602;male;45-54;Supertramp;The Logical Song
+602;male;45-54;Manfred Mann's Earth Band;Blinded By The Light
+602;male;45-54;Triumph;Lay It On The Line
+940;male;55-64;Foreigner;Hot Blooded
+940;male;55-64;Billy Squier;The Stroke
+940;male;55-64;Phil Collins;In the Air Tonight
+940;male;55-64;John Mellencamp;Hurts So Good
+940;male;55-64;Pink Floyd;Money/
+940;male;55-64;Tom Petty & The Heartbreakers;American Girl
+940;male;55-64;Kansas;Carry On Wayward Son
+940;male;55-64;Pink Floyd;Time
+940;male;55-64;Boston;Foreplay/long Time
+175;male;35-44;The Police;Every Little Thing She Does Is Magic
+175;male;35-44;Kansas;Carry On Wayward Son
+175;male;35-44;Led Zeppelin;Rock And Roll
+175;male;35-44;Heart;Crazy On You
+175;male;35-44;Tom Petty & The Heartbreakers;American Girl
+175;male;35-44;The Rolling Stones;Beast of Burden
+175;male;35-44;Van Halen;Dance the Night Away
+175;male;35-44;Bad Company;Feel Like Makin' Love
+175;male;35-44;Bon Jovi;Livin' On A Prayer
+175;male;35-44;Led Zeppelin;Immigrant Song
+175;male;35-44;Heart;Magic Man
+175;male;35-44;Aerosmith;Dream On
+175;male;35-44;Kansas;Carry On Wayward Son
+175;male;35-44;Styx;Come Sail Away
+1149;male;45-54;Bad Company;Feel Like Makin' Love
+1149;male;45-54;Pretenders;Brass In Pocket
+1149;male;45-54;AC/DC;Highway to Hell
+1149;male;45-54;Supertramp;Goodbye Stranger
+1149;male;45-54;Genesis;Abacab
+1149;male;45-54;David Essex;Rock On
+1149;male;45-54;Phil Collins;In the Air Tonight
+1149;male;45-54;Aerosmith;Walk This Way
+1149;male;45-54;Triumph;Lay It On The Line
+1149;male;45-54;Boston;Feelin' Satisfied
+1149;male;45-54;Journey;Any Way You Want It
+1149;male;45-54;Rush;Tom Sawyer
+650;male;65+;U2;Sunday Bloody Sunday
+650;male;65+;Yes;I've Seen All Good People
+650;male;65+;Alice Cooper;No More Mr. Nice Guy
+650;male;65+;Led Zeppelin;Over The Hills And Far Away
+650;male;65+;Deep Purple;Smoke On The Water
+650;male;65+;Yes;I've Seen All Good People
+650;male;65+;Eddie Money;Shakin'
+650;male;65+;Yes;I've Seen All Good People
+650;male;65+;Montrose;Bad Motor Scooter
+889;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+889;male;18-24;Fleetwood Mac;Dreams
+889;male;18-24;Yes;Long Distance Runaround/the Fish
+889;male;18-24;Queen;Crazy Little Thing Called Love
+889;male;18-24;Bob Seger;Old Time Rock & Roll
+889;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+889;male;18-24;Bon Jovi;Wanted Dead or Alive
+889;male;18-24;Fleetwood Mac;Dreams
+889;male;18-24;Bad Company;Rock And Roll Fantasy
+889;male;18-24;Fleetwood Mac;Monday Morning
+233;male;55-64;Pink Floyd;Run Like Hell
+233;male;55-64;Journey;Any Way You Want It
+233;male;55-64;Cheap Trick;Surrender
+233;male;55-64;Billy Squier;The Stroke
+233;male;55-64;Pink Floyd;Money/
+233;male;55-64;Boston;Peace of Mind
+233;male;55-64;Pink Floyd;Hey You
+233;male;55-64;Boston;Peace Of Mind
+233;male;55-64;Golden Earring;Twilight Zone
+233;male;55-64;Pink Floyd;Run Like Hell
+236;male;35-44;Billy Joel;Piano Man
+236;male;35-44;Fleetwood Mac;Go Your Own Way
+236;male;35-44;Rod Stewart;Maggie May
+236;male;35-44;Whitesnake;Here I Go Again
+236;male;35-44;Led Zeppelin;Black Dog
+236;male;35-44;Aerosmith;Dream On
+236;male;35-44;Van Halen;Beautiful Girls
+236;male;35-44;Heart;Crazy On You
+236;male;35-44;Who;Won't Get Fooled Again
+236;male;35-44;Queen;Killer Queen
+236;male;35-44;Heart;Crazy On You
+236;male;35-44;Tom Petty;You Wreck Me
+236;male;35-44;Bad Company;Feel Like Makin' Love
+780;female;35-44;Queen;Bohemian Rhapsody
+780;female;35-44;Queen;You're My Best Friend
+780;female;35-44;AC/DC;You Shook Me All Night Long
+780;female;35-44;Foreigner;Double Vision
+780;female;35-44;Queen;Another One Bites The Dust
+780;female;35-44;Queen;Bohemian Rhapsody
+780;female;35-44;Queen;Another One Bites The Dust
+780;female;35-44;AC/DC;Highway to Hell
+780;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+780;female;35-44;Deep Purple;Woman From Tokyo
+591;female;25-34;Dire Straits;Sultans of Swing
+591;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+591;female;25-34;Buffalo Springfield;For What It's Worth
+591;female;25-34;Steppenwolf;Born to Be Wild
+591;female;25-34;Lynyrd Skynyrd;Free Bird
+591;female;25-34;Golden Earring;Twilight Zone
+591;female;25-34;Joe Walsh;Rocky Mountain Way
+591;female;25-34;U2;I Still Haven't Found What I'm Looking For
+591;female;25-34;The Rolling Stones;Sympathy for the Devil
+591;female;25-34;Pink Floyd;Money/
+667;male;45-54;ZZ Top;Cheap Sunglasses
+667;male;45-54;Alice Cooper;No More Mr. Nice Guy
+667;male;45-54;Van Halen;Dance The Night Away
+667;male;45-54;Rush;Freewill
+667;male;45-54;Blue Oyster Cult;Burnin' For You
+667;male;45-54;Heart;Crazy On You
+667;male;45-54;Yes;Long Distance Runaround/the Fish
+274;male;45-54;Rush;Freewill
+274;male;45-54;AC/DC;You Shook Me All Night Long
+274;male;45-54;Rush;Freewill
+274;male;45-54;Pat Benatar;Heartbreaker
+274;male;45-54;Triumph;Lay It On The Line
+274;male;45-54;Journey;Any Way You Want It
+274;male;45-54;Aerosmith;Back in the Saddle
+274;male;45-54;38 Special;Hold On Loosely
+274;male;45-54;Boston;Smokin'
+274;male;45-54;Van Halen;Beautiful Girls
+1108;male;55-64;Def Leppard;Rock Of Ages
+1108;male;55-64;Billy Squier;The Stroke
+1108;male;55-64;Foreigner;Juke Box Hero
+1108;male;55-64;Cheap Trick;Surrender
+1108;male;55-64;Van Halen;Jump
+1108;male;55-64;Pink Floyd;Time
+1108;male;55-64;Pat Benatar;Hit Me With Your Best Shot
+1108;male;55-64;Foreigner;Juke Box Hero
+1108;male;55-64;Boston;More Than A Feeling
+1108;male;55-64;Foreigner;Juke Box Hero
+645;male;25-34;Judas Priest;Living After Midnight
+645;male;25-34;Led Zeppelin;The Ocean
+645;male;25-34;Led Zeppelin;D'yer Mak'er
+645;male;25-34;Dire Straits;Sultans of Swing
+645;male;25-34;Led Zeppelin;Ramble On
+645;male;25-34;Lynyrd Skynyrd;Free Bird
+645;male;25-34;Black Sabbath;Sweet Leaf
+645;male;25-34;Led Zeppelin;Rock and Roll
+645;male;25-34;Scorpions;Rock You Like A Hurricane
+645;male;25-34;The Beatles;Get Back
+645;male;25-34;Dire Straits;Sultans of Swing
+645;male;25-34;Led Zeppelin;Black Dog
+645;male;25-34;Dire Straits;Sultans Of Swing
+726;male;25-34;Led Zeppelin;Good Times Bad Times
+726;male;25-34;Black Sabbath;Sweet Leaf
+726;male;25-34;Lynyrd Skynyrd;Free Bird
+726;male;25-34;Led Zeppelin;Over The Hills And Far Away
+726;male;25-34;Led Zeppelin;Stairway to Heaven
+726;male;25-34;Lynyrd Skynyrd;Free Bird
+726;male;25-34;Journey;Any Way You Want It
+726;male;25-34;Ozzy Osbourne;Crazy Train
+726;male;25-34;Led Zeppelin;Hey Hey What Can I Do
+726;male;25-34;Led Zeppelin;The Ocean
+726;male;25-34;Dire Straits;Sultans of Swing
+726;male;25-34;Judas Priest;Living After Midnight
+538;male;55-64;Pink Floyd;Comfortably Numb
+538;male;55-64;Def Leppard;Photograph
+538;male;55-64;R.E.M.;The One I Love
+538;male;55-64;Billy Squier;The Stroke
+538;male;55-64;Foreigner;Juke Box Hero
+538;male;55-64;Aerosmith;Come Together
+538;male;55-64;Queen;We Will Rock You/we Are The Champions
+538;male;55-64;Boston;Foreplay/long Time
+538;male;55-64;Def Leppard;Photograph
+1124;female;45-54;Queen;Crazy Little Thing Called Love
+1124;female;45-54;AC/DC;Back In Black
+1124;female;45-54;Cheap Trick;I Want You to Want Me
+1124;female;45-54;Rush;Tom Sawyer
+1124;female;45-54;Aerosmith;Back in the Saddle
+1124;female;45-54;Pretenders;Brass In Pocket
+1124;female;45-54;AC/DC;You Shook Me All Night Long
+1124;female;45-54;Rush;Tom Sawyer
+1124;female;45-54;Aerosmith;Come Together
+1124;female;45-54;ZZ Top;Tube Snake Boogie
+1124;female;45-54;Jimi Hendrix;Purple Haze
+1124;female;45-54;Queen;Another One Bites The Dust
+1124;female;45-54;Rush;Limelight
+1124;female;45-54;Who;Won't Get Fooled Again
+1029;male;35-44;Heart;Barracuda
+1029;male;35-44;The Rolling Stones;Beast of Burden
+1029;male;35-44;The Guess Who;American Woman
+1029;male;35-44;Aerosmith;Dream On
+1029;male;35-44;Bad Company;Feel Like Makin' Love
+1029;male;35-44;AC/DC;You Shook Me All Night Long
+1029;male;35-44;Aerosmith;Dream On
+1029;male;35-44;Thin Lizzy;The Boys Are Back In Town
+1029;male;35-44;Steve Miller Band;Rock'n Me
+1029;male;35-44;Santana;Black Magic Woman
+1029;male;35-44;Toto;Hold the Line
+1029;male;35-44;U2;I Still Haven't Found What I'm Looking For
+1089;female;65+;Aerosmith;Dream On
+1089;female;65+;Santana;Oye Como Va
+1089;female;65+;Supertramp;Give a Little Bit
+1089;female;65+;The Marshall Tucker Band;Can't You See
+1089;female;65+;AC/DC;Hells Bells
+1089;female;65+;Who;Won't Get Fooled Again
+1146;female;25-34;Lynyrd Skynyrd;Simple Man
+1146;female;25-34;Lynyrd Skynyrd;Simple Man
+1146;female;25-34;Dire Straits;Sultans Of Swing
+1146;female;25-34;Judas Priest;Living After Midnight
+1146;female;25-34;Ozzy Osbourne;Flying High Again
+1146;female;25-34;Whitesnake;Here I Go Again
+1146;female;25-34;Eagles;Hotel California
+1146;female;25-34;The Rolling Stones;Under My Thumb
+1146;female;25-34;Steve Miller Band;Fly Like an Eagle
+1146;female;25-34;Pink Floyd;Money
+1146;female;25-34;Lynyrd Skynyrd;Free Bird
+1146;female;25-34;Steve Miller Band;Fly Like an Eagle
+811;female;35-44;Boston;Smokin'
+811;female;35-44;AC/DC;T.N.T.
+811;female;35-44;AC/DC;Back In Black
+811;female;35-44;Queen;Somebody to Love
+811;female;35-44;AC/DC;You Shook Me All Night Long
+811;female;35-44;Steve Miller Band;Swingtown
+811;female;35-44;Lynyrd Skynyrd;What's Your Name
+811;female;35-44;Queen;We Will Rock You/we Are The Champions
+811;female;35-44;Styx;Blue Collar Man
+811;female;35-44;AC/DC;You Shook Me All Night Long
+811;female;35-44;Billy Squier;The Stroke
+811;female;35-44;AC/DC;Hells Bells
+310;male;35-44;Billy Joel;Piano Man
+310;male;35-44;Santana;Oye Como Va
+310;male;35-44;Supertramp;Give a Little Bit
+310;male;35-44;Cars;Just What I Needed
+310;male;35-44;Journey;Lights
+310;male;35-44;ZZ Top;Gimme All Your Lovin
+310;male;35-44;Van Halen;Beautiful Girls
+310;male;35-44;Steve Miller Band;Rock'n Me
+310;male;35-44;Nazareth;Hair of the Dog
+310;male;35-44;Kansas;Carry On Wayward Son
+310;male;35-44;John Mellencamp;Hurts So Good
+310;male;35-44;Boston;Feelin' Satisfied
+310;male;35-44;Van Halen;Panama
+310;male;35-44;Billy Squier;Everybody Wants You
+835;male;35-44;Fleetwood Mac;The Chain
+835;male;35-44;Jethro Tull;Locomotive Breath
+835;male;35-44;Eddie Money;Take Me Home Tonight
+835;male;35-44;Eagles;Hotel California
+835;male;35-44;Led Zeppelin;All My Love
+835;male;35-44;The Rolling Stones;Beast of Burden
+835;male;35-44;Tom Petty & The Heartbreakers;Breakdown
+835;male;35-44;Journey;Don't Stop Believin'
+835;male;35-44;Kiss;Detroit Rock City
+835;male;35-44;Steve Miller Band;Rock'n Me
+835;male;35-44;Fleetwood Mac;Go Your Own Way
+835;male;35-44;Electric Light Orchestra;Don't Bring Me Down
+835;male;35-44;Ram Jam;Black Betty
+424;male;18-24;David Bowie;Rebel Rebel
+424;male;18-24;Bad Company;Feel Like Makin' Love
+424;male;18-24;Boston;Don't Look Back
+424;male;18-24;Fleetwood Mac;Don't Stop
+424;male;18-24;Police;Message In A Bottle
+424;male;18-24;Pink Floyd;Wish You Were Here
+424;male;18-24;The Rolling Stones;Honky Tonk Women
+424;male;18-24;The Rolling Stones;Honky Tonk Women
+1096;female;55-64;Pink Floyd;Money
+1096;female;55-64;Jethro Tull;Locomotive Breath
+1096;female;55-64;Foreigner;Juke Box Hero
+1096;female;55-64;Manfred Mann's Earth Band;Blinded By The Light
+1096;female;55-64;Lynyrd Skynyrd;Free Bird
+1096;female;55-64;Pink Floyd;Hey You
+1096;female;55-64;Boston;Don't Look Back
+1096;female;55-64;Foreigner;Juke Box Hero
+1096;female;55-64;Boston;Don't Look Back
+1096;female;55-64;Led Zeppelin;Hey Hey What Can I Do
+1096;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+1096;female;55-64;Guns N' Roses;Knockin' On Heaven's Door
+792;female;65+;Who;Behind Blue Eyes
+792;female;65+;The Who;Behind Blue Eyes
+792;female;65+;Led Zeppelin;Over the Hills and Far Away
+792;female;65+;Joe Walsh;Rocky Mountain Way
+792;female;65+;Deep Purple;Smoke On The Water
+792;female;65+;Bon Jovi;You Give Love a Bad Name
+792;female;65+;Bad Company;Shooting Star
+770;female;45-54;Aerosmith;Sweet Emotion
+770;female;45-54;Manfred Mann's Earth Band;Blinded By The Light
+770;female;45-54;Aerosmith;Sweet Emotion
+770;female;45-54;David Essex;Rock On
+770;female;45-54;Stevie Nicks;Edge of Seventeen
+770;female;45-54;Styx;Come Sail Away
+770;female;45-54;Styx;Renegade
+770;female;45-54;The Rolling Stones;You Can't Always Get What You Want
+770;female;45-54;Journey;Don't Stop Believin'
+770;female;45-54;Rush;The Spirit of Radio
+770;female;45-54;Boston;Feelin' Satisfied
+770;female;45-54;The Doors;People Are Strange
+770;female;45-54;Supertramp;The Logical Song
+770;female;45-54;The Police;Every Little Thing She Does Is Magic
+1032;male;25-34;Led Zeppelin;Black Dog
+1032;male;25-34;.38 Special;Hold On Loosely
+1032;male;25-34;Led Zeppelin;All My Love
+1032;male;25-34;Lynyrd Skynyrd;Simple Man
+1032;male;25-34;Led Zeppelin;Ramble On
+1032;male;25-34;Judas Priest;Living After Midnight
+1032;male;25-34;Tom Petty;Runnin' Down A Dream
+1032;male;25-34;Led Zeppelin;Ramble On
+1032;male;25-34;Led Zeppelin;All My Love
+1032;male;25-34;Dire Straits;Sultans Of Swing
+1032;male;25-34;Creedence Clearwater Revival;Proud Mary
+553;female;35-44;AC/DC;You Shook Me All Night Long
+553;female;35-44;AC/DC;Highway To Hell
+553;female;35-44;Queen;You're My Best Friend
+553;female;35-44;AC/DC;Thunderstruck
+553;female;35-44;John Mellencamp;Jack & Diane
+553;female;35-44;Queen;Bohemian Rhapsody
+553;female;35-44;Queen;Killer Queen
+553;female;35-44;AC/DC;Highway To Hell
+553;female;35-44;Queen;Fat Bottomed Girls
+553;female;35-44;J. Geils Band;Centerfold
+553;female;35-44;John Mellencamp;Pink Houses
+553;female;35-44;Kansas;Carry On Wayward Son
+634;male;35-44;Boston;Feelin' Satisfied
+634;male;35-44;Steppenwolf;Magic Carpet Ride
+634;male;35-44;Thin Lizzy;The Boys Are Back In Town
+634;male;35-44;Journey;Lights
+634;male;35-44;Dire Straits;Sultans Of Swing
+634;male;35-44;Journey;Lights
+634;male;35-44;Dire Straits;Sultans of Swing
+634;male;35-44;Foreigner;Cold As Ice
+634;male;35-44;Heart;Barracuda
+634;male;35-44;Foreigner;Cold As Ice
+634;male;35-44;Heart;Magic Man
+634;male;35-44;Heart;Barracuda
+567;female;45-54;Rush;Freewill
+567;female;45-54;The Police;Roxanne
+567;female;45-54;Deep Purple;Woman From Tokyo
+567;female;45-54;AC/DC;Highway To Hell
+567;female;45-54;Phil Collins;In The Air Tonight
+567;female;45-54;Van Halen;Unchained
+567;female;45-54;Foreigner;Urgent
+567;female;45-54;AC/DC;You Shook Me All Night Long
+567;female;45-54;.38 Special;Hold On Loosely
+567;female;45-54;Def Leppard;Pour Some Sugar On Me
+567;female;45-54;AC/DC;You Shook Me All Night Long
+567;female;45-54;Electric Light Orchestra;Don't Bring Me Down
+228;male;45-54;Foreigner;Urgent
+228;male;45-54;Cars;My Best Friend's Girl
+228;male;45-54;The Rolling Stones;Start Me Up
+228;male;45-54;Journey;Don't Stop Believin'
+228;male;45-54;Led Zeppelin;Hey Hey What Can I Do
+228;male;45-54;Molly Hatchet;Flirtin' With Disaster
+228;male;45-54;Fleetwood Mac;Dreams
+228;male;45-54;Supertramp;Breakfast in America
+358;male;35-44;Styx;Renegade
+358;male;35-44;Styx;Renegade
+358;male;35-44;Dire Straits;Sultans Of Swing
+358;male;35-44;Sammy Hagar;I Can't Drive 55
+358;male;35-44;Supertramp;Give a Little Bit
+358;male;35-44;Ozzy Osbourne;Crazy Train
+358;male;35-44;John Mellencamp;Hurts So Good
+358;male;35-44;Boston;Foreplay/long Time
+358;male;35-44;Foghat;Slow Ride
+358;male;35-44;Creedence Clearwater Revival;Have You Ever Seen the Rain?
+358;male;35-44;Jimi Hendrix Experience;All Along The Watchtower
+358;male;35-44;Van Halen;Dancing In The Street
+358;male;35-44;Eddie Money;Two Tickets to Paradise
+335;male;35-44;The Guess Who;American Woman
+335;male;35-44;Rush;Limelight
+335;male;35-44;Styx;Renegade
+335;male;35-44;Thin Lizzy;The Boys Are Back In Town
+335;male;35-44;Bad Company;Can't Get Enough
+335;male;35-44;Deep Purple;Smoke On The Water
+335;male;35-44;Kansas;Carry on Wayward Son
+335;male;35-44;Foreigner;Juke Box Hero
+335;male;35-44;Led Zeppelin;Over the Hills and Far Away
+335;male;35-44;Van Halen;Dance the Night Away
+1078;male;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+1078;male;55-64;Pink Floyd;Time
+1078;male;55-64;Cheap Trick;Surrender
+1078;male;55-64;Led Zeppelin;Stairway to Heaven
+1078;male;55-64;Cheap Trick;Surrender
+1078;male;55-64;Boston;More Than a Feeling
+1078;male;55-64;Boston;More Than a Feeling
+451;male;25-34;Edgar Winter Group;Frankenstein
+451;male;25-34;Led Zeppelin;All My Love
+451;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+451;male;25-34;Led Zeppelin;Black Dog
+451;male;25-34;Led Zeppelin;Over The Hills And Far Away
+451;male;25-34;Led Zeppelin;Black Dog
+451;male;25-34;Jimi Hendrix Experience;All Along The Watchtower
+451;male;25-34;Guns N' Roses;Sweet Child O' Mine
+451;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+451;male;25-34;Led Zeppelin;Ramble On
+451;male;25-34;Dire Straits;Sultans of Swing
+451;male;25-34;Boston;Don't Look Back
+451;male;25-34;Rush;The Spirit Of Radio
+451;male;25-34;Led Zeppelin;Over The Hills And Far Away
+451;male;25-34;Lynyrd Skynyrd;Free Bird
+126;female;35-44;Queen;Another One Bites the Dust
+126;female;35-44;ZZ Top;Got Me Under Pressure
+126;female;35-44;Queen;Killer Queen
+126;female;35-44;AC/DC;Highway to Hell
+126;female;35-44;AC/DC;Hells Bells
+126;female;35-44;Aerosmith;Sweet Emotion
+126;female;35-44;Queen;Bohemian Rhapsody
+126;female;35-44;AC/DC;You Shook Me All Night Long
+126;female;35-44;Black Sabbath;Paranoid
+126;female;35-44;The Rolling Stones;Start Me Up
+707;male;45-54;Pat Benatar;Heartbreaker
+707;male;45-54;Aerosmith;Walk This Way
+707;male;45-54;Fleetwood Mac;Go Your Own Way
+707;male;45-54;Def Leppard;Rock Of Ages
+707;male;45-54;Fleetwood Mac;Go Your Own Way
+707;male;45-54;Van Halen;Dance the Night Away
+707;male;45-54;Aerosmith;Walk This Way
+707;male;45-54;Supertramp;The Logical Song
+707;male;45-54;Jimi Hendrix;Foxey Lady
+707;male;45-54;Billy Joel;You May Be Right
+707;male;45-54;Styx;Too Much Time On My Hands
+707;male;45-54;Journey;Any Way You Want It
+707;male;45-54;Molly Hatchet;Flirtin' With Disaster
+707;male;45-54;Rush;Tom Sawyer
+672;male;35-44;The Who;Pinball Wizard
+672;male;35-44;Fleetwood Mac;The Chain
+672;male;35-44;Foreigner;Juke Box Hero
+672;male;35-44;Def Leppard;Rock Of Ages
+672;male;35-44;Ram Jam;Black Betty
+672;male;35-44;Lynyrd Skynyrd;Gimme Three Steps
+672;male;35-44;Steve Miller Band;Swingtown
+672;male;35-44;Fleetwood Mac;Gypsy
+672;male;35-44;Van Halen;Beautiful Girls
+672;male;35-44;Aerosmith;Dream On
+672;male;35-44;Van Halen;Beautiful Girls
+672;male;35-44;Cars;Just What I Needed
+340;male;45-54;.38 Special;Hold On Loosely
+340;male;45-54;Supertramp;The Logical Song
+340;male;45-54;Rush;Limelight
+340;male;45-54;U2;Mysterious Ways
+340;male;45-54;Pat Benatar;Heartbreaker
+340;male;45-54;Van Halen;Unchained
+340;male;45-54;Free;All Right Now
+340;male;45-54;Aerosmith;Dream On
+340;male;45-54;AC/DC;You Shook Me All Night Long
+340;male;45-54;Queen / David Bowie;Under Pressure
+340;male;45-54;Van Halen;Unchained
+340;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+340;male;45-54;AC/DC;Highway to Hell
+340;male;45-54;Journey;Any Way You Want It
+1177;male;45-54;Queen;Bohemian Rhapsody
+1177;male;45-54;Supertramp;Breakfast in America
+1177;male;45-54;Night Ranger;Sister Christian
+1177;male;45-54;Supertramp;Give a Little Bit
+1177;male;45-54;Jimi Hendrix Experience;All Along The Watchtower
+1177;male;45-54;The Police;Roxanne
+1177;male;45-54;Van Halen;Beautiful Girls
+1177;male;45-54;Molly Hatchet;Flirtin' With Disaster
+330;female;65+;Santana;Oye Como Va
+330;female;65+;The Who;Baba O'Riley
+330;female;65+;Montrose;Bad Motor Scooter
+330;female;65+;The Rolling Stones;Under My Thumb
+330;female;65+;The Who;Baba O'Riley
+330;female;65+;Who;Behind Blue Eyes
+330;female;65+;Montrose;Bad Motor Scooter
+330;female;65+;Jimi Hendrix;Foxey Lady
+330;female;65+;38 Special;Hold On Loosely
+330;female;65+;The Who;Behind Blue Eyes
+330;female;65+;Golden Earring;Radar Love
+112;male;35-44;Heart;Magic Man
+112;male;35-44;Deep Purple;Smoke On The Water
+112;male;35-44;Heart;Barracuda
+112;male;35-44;Van Halen;Dance The Night Away
+112;male;35-44;Boston;Foreplay / Long Time
+112;male;35-44;Fleetwood Mac;Dreams
+112;male;35-44;Yes;Long Distance Runaround/the Fish
+112;male;35-44;Montrose;Bad Motor Scooter
+112;male;35-44;ZZ Top;Got Me Under Pressure
+112;male;35-44;Fleetwood Mac;Monday Morning
+112;male;35-44;Santana;Oye Como Va
+112;male;35-44;Ozzy Osbourne;Crazy Train
+112;male;35-44;Journey;Lights
+112;male;35-44;Santana;Oye Como Va
+177;male;65+;Santana;Oye Como Va
+177;male;65+;The Who;Baba O'Riley
+177;male;65+;Edgar Winter Group;Frankenstein
+177;male;65+;Def Leppard;Rock Of Ages
+177;male;65+;Golden Earring;Radar Love
+177;male;65+;AC/DC;Back In Black
+177;male;65+;ZZ Top;Tube Snake Boogie
+177;male;65+;ZZ Top;Gimme All Your Lovin
+829;male;45-54;AC/DC;Hells Bells
+829;male;45-54;Pink Floyd;Run Like Hell
+829;male;45-54;Jimi Hendrix;Foxey Lady
+829;male;45-54;Yes;Long Distance Runaround/the Fish
+829;male;45-54;Electric Light Orchestra;Don't Bring Me Down
+829;male;45-54;Van Halen;Unchained
+829;male;45-54;Black Sabbath;Paranoid
+829;male;45-54;Foreigner;Urgent
+829;male;45-54;Supertramp;The Logical Song
+829;male;45-54;Queen / David Bowie;Under Pressure
+829;male;45-54;Genesis;Abacab
+829;male;45-54;Aerosmith;Back in the Saddle
+829;male;45-54;Edgar Winter Group;Frankenstein
+829;male;45-54;.38 Special;Hold On Loosely
+829;male;45-54;Eagles;The Long Run
+829;male;45-54;Journey;Separate Ways (Worlds Apart)
+829;male;45-54;Santana;Evil Ways
+1128;male;35-44;Led Zeppelin;Immigrant Song
+1128;male;35-44;Joe Cocker;Feelin' Alright
+1128;male;35-44;Lynyrd Skynyrd;Sweet Home Alabama/
+1128;male;35-44;Cream;White Room
+1128;male;35-44;Foreigner;Cold As Ice
+1128;male;35-44;Eagles;Lyin' Eyes
+1128;male;35-44;Eagles;In The City
+1128;male;35-44;Billy Squier;Lonely Is the Night
+1128;male;35-44;Bad Company;Feel Like Makin' Love
+1128;male;35-44;Fleetwood Mac;Go Your Own Way
+165;female;45-54;Journey;Don't Stop Believin'
+165;female;45-54;Aerosmith;Sweet Emotion
+165;female;45-54;Queen / David Bowie;Under Pressure
+165;female;45-54;Aerosmith;Back in the Saddle
+165;female;45-54;The Rolling Stones;You Can't Always Get What You Want
+165;female;45-54;Pink Floyd;Wish You Were Here
+165;female;45-54;Santana;Oye Como Va
+165;female;45-54;Rush;The Spirit of Radio
+339;male;45-54;Van Halen;Dance the Night Away
+339;male;45-54;Triumph;Lay It On The Line
+339;male;45-54;Boston;Peace of Mind
+339;male;45-54;Police;Message In A Bottle
+339;male;45-54;Queen;Crazy Little Thing Called Love
+339;male;45-54;Queen / David Bowie;Under Pressure
+339;male;45-54;Manfred Mann's Earth Band;Blinded By The Light
+339;male;45-54;Aerosmith;Walk This Way
+339;male;45-54;Eagles;The Long Run
+339;male;45-54;Styx;Renegade
+339;male;45-54;Rush;Limelight
+339;male;45-54;Lynyrd Skynyrd;Sweet Home Alabama
+339;male;45-54;Pink Floyd;Run Like Hell
+339;male;45-54;Foreigner;Juke Box Hero
+174;male;55-64;Foreigner;Hot Blooded
+174;male;55-64;Boston;More Than a Feeling
+174;male;55-64;Boston;More Than A Feeling
+174;male;55-64;Boston;Rock And Roll Band
+174;male;55-64;Aerosmith;Back in the Saddle
+174;male;55-64;The Cars;Good Times Roll
+174;male;55-64;Jimi Hendrix Experience;All Along The Watchtower
+174;male;55-64;Queen;Killer Queen
+174;male;55-64;Styx;Renegade
+174;male;55-64;Boston;Smokin'
+137;male;18-24;David Bowie;Rebel Rebel
+137;male;18-24;Rush;Limelight
+137;male;18-24;Jimi Hendrix;Purple Haze
+137;male;18-24;The Rolling Stones;You Can't Always Get What You Want
+137;male;18-24;Steely Dan;Do It Again
+443;male;45-54;AC/DC;Highway to Hell
+443;male;45-54;Pat Benatar;Hit Me With Your Best Shot
+443;male;45-54;Aerosmith;Walk This Way
+443;male;45-54;Journey;Don't Stop Believin'
+443;male;45-54;Deep Purple;Woman From Tokyo
+443;male;45-54;Aerosmith;Back in the Saddle
+443;male;45-54;Queen / David Bowie;Under Pressure
+443;male;45-54;J. Geils Band;Give It To Me
+443;male;45-54;Genesis;That's All
+443;male;45-54;Rush;Tom Sawyer
+1183;male;45-54;Stevie Nicks;Edge of Seventeen
+1183;male;45-54;Molly Hatchet;Flirtin' With Disaster
+1183;male;45-54;Rush;Freewill
+1183;male;45-54;Black Sabbath;Paranoid
+1183;male;45-54;Styx;Renegade
+1183;male;45-54;Rolling Stones;Sympathy For The Devil
+1183;male;45-54;38 Special;Hold On Loosely
+1183;male;45-54;The Police;Every Little Thing She Does Is Magic
+1183;male;45-54;Cheap Trick;Surrender
+1183;male;45-54;Aerosmith;Sweet Emotion
+1183;male;45-54;J. Geils Band;Centerfold
+1183;male;45-54;ZZ Top;Cheap Sunglasses
+1183;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+1183;male;45-54;Aerosmith;Walk This Way
+631;male;65+;Tom Petty & The Heartbreakers;Breakdown
+631;male;65+;AC/DC;You Shook Me All Night Long
+631;male;65+;The Marshall Tucker Band;Can't You See
+631;male;65+;Santana;Oye Como Va
+631;male;65+;Aerosmith;Dream On
+631;male;65+;Steve Miller Band;The Joker
+631;male;65+;Santana;Oye Como Va
+348;female;35-44;Queen;Somebody to Love
+348;female;35-44;AC/DC;T.n.t.
+348;female;35-44;Queen;Somebody to Love
+348;female;35-44;AC/DC;You Shook Me All Night Long
+348;female;35-44;ZZ Top;Cheap Sunglasses
+348;female;35-44;AC/DC;You Shook Me All Night Long
+348;female;35-44;Pretenders;Back On The Chain Gang
+348;female;35-44;Foreigner;Hot Blooded
+348;female;35-44;Led Zeppelin;Black Dog
+348;female;35-44;AC/DC;Hells Bells
+348;female;35-44;Queen;Killer Queen
+348;female;35-44;Queen;Bohemian Rhapsody
+348;female;35-44;AC/DC;T.n.t.
+1195;male;55-64;Foreigner;Juke Box Hero
+1195;male;55-64;Led Zeppelin;Immigrant Song
+1195;male;55-64;Billy Squier;The Stroke
+1195;male;55-64;Queen;Somebody to Love
+1195;male;55-64;Heart;Straight On
+1195;male;55-64;Foreigner;Urgent
+1195;male;55-64;Foreigner;Urgent
+1195;male;55-64;The Rolling Stones;Start Me Up
+1195;male;55-64;Guns N' Roses;Knockin' On Heaven's Door
+1195;male;55-64;Pink Floyd;Run Like Hell
+790;female;45-54;Aerosmith;Sweet Emotion
+790;female;45-54;Pat Benatar;Heartbreaker
+790;female;45-54;Aerosmith;Walk This Way
+790;female;45-54;Santana;Black Magic Woman
+790;female;45-54;Fleetwood Mac;Go Your Own Way
+790;female;45-54;The Police;Every Little Thing She Does Is Magic
+790;female;45-54;Queen;Another One Bites the Dust
+790;female;45-54;David Bowie;Rebel Rebel
+790;female;45-54;Phil Collins;In the Air Tonight
+790;female;45-54;Aerosmith;Come Together
+790;female;45-54;Dire Straits;Sultans Of Swing
+790;female;45-54;Billy Squier;The Stroke
+790;female;45-54;Rush;Limelight
+790;female;45-54;Stevie Nicks;Edge of Seventeen
+1007;female;35-44;Queen;Bohemian Rhapsody
+1007;female;35-44;AC/DC;Hells Bells
+1007;female;35-44;Aerosmith;Sweet Emotion
+1007;female;35-44;AC/DC;Back In Black
+1007;female;35-44;Lynyrd Skynyrd;What's Your Name
+1007;female;35-44;Queen;Fat Bottomed Girls
+324;male;45-54;Phil Collins;In the Air Tonight
+324;male;45-54;Red Rider;Lunatic Fringe
+324;male;45-54;The Marshall Tucker Band;Can't You See
+324;male;45-54;Fleetwood Mac;The Chain
+324;male;45-54;Van Halen;I'll Wait
+324;male;45-54;Fleetwood Mac;Go Your Own Way
+324;male;45-54;Van Halen;Dance the Night Away
+324;male;45-54;Aerosmith;Back in the Saddle
+324;male;45-54;Triumph;Magic Power
+324;male;45-54;Van Halen;Hot For Teacher
+324;male;45-54;Pink Floyd;Young Lust
+324;male;45-54;AC/DC;You Shook Me All Night Long
+324;male;45-54;Fleetwood Mac;Go Your Own Way
+990;male;45-54;AC/DC;Hells Bells
+990;male;45-54;Foreigner;Juke Box Hero
+990;male;45-54;Foreigner;Head Games
+990;male;45-54;Aerosmith;Back in the Saddle
+990;male;45-54;Heart;Crazy On You
+990;male;45-54;Aerosmith;Sweet Emotion
+990;male;45-54;Fleetwood Mac;Gypsy
+990;male;45-54;Eagles;The Long Run
+990;male;45-54;Queen;Bohemian Rhapsody
+990;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+990;male;45-54;Van Halen;Dance the Night Away
+240;male;45-54;David Bowie;Space Oddity
+240;male;45-54;U2;I Still Haven't Found What I'm Looking For
+240;male;45-54;Cheap Trick;Surrender
+240;male;45-54;Molly Hatchet;Flirtin' With Disaster
+240;male;45-54;Rush;The Spirit Of Radio
+240;male;45-54;AC/DC;Hells Bells
+240;male;45-54;Fleetwood Mac;Go Your Own Way
+240;male;45-54;Journey;Don't Stop Believin'
+240;male;45-54;J. Geils Band;Centerfold
+240;male;45-54;Van Halen;Dance the Night Away
+240;male;45-54;Queen;Another One Bites The Dust
+1158;male;55-64;Billy Joel;You May Be Right
+1158;male;55-64;Heart;Straight On
+1158;male;55-64;Led Zeppelin;Black Dog
+1158;male;55-64;Pink Floyd;Money/
+1158;male;55-64;Journey;Wheel In the Sky
+1158;male;55-64;Boston;Peace Of Mind
+1158;male;55-64;Boston;Something About You
+1158;male;55-64;Foreigner;Hot Blooded
+1158;male;55-64;Foreigner;Juke Box Hero
+1158;male;55-64;Joe Walsh;Life's Been Good
+1158;male;55-64;Foreigner;Urgent
+1158;male;55-64;Pink Floyd;Comfortably Numb
+689;female;45-54;The Rolling Stones;Start Me Up
+689;female;45-54;Cream;White Room
+689;female;45-54;Pat Benatar;Hit Me With Your Best Shot
+689;female;45-54;Fleetwood Mac;Go Your Own Way
+689;female;45-54;Rush;Limelight
+689;female;45-54;Golden Earring;Radar Love
+689;female;45-54;AC/DC;Highway To Hell
+689;female;45-54;Eddie Money;Take Me Home Tonight
+689;female;45-54;Genesis;Abacab
+689;female;45-54;Foreigner;Juke Box Hero
+689;female;45-54;Black Sabbath;Iron Man
+689;female;45-54;Foreigner;Head Games
+689;female;45-54;AC/DC;Highway To Hell
+689;female;45-54;Rush;The Spirit Of Radio
+689;female;45-54;Pat Benatar;Heartbreaker
+695;male;55-64;Boston;More Than A Feeling
+695;male;55-64;Foreigner;Urgent
+695;male;55-64;Boston;Peace of Mind
+695;male;55-64;Iron Maiden;Run To The Hills
+695;male;55-64;Cheap Trick;Surrender
+695;male;55-64;Heart;Straight On
+695;male;55-64;The Who;Pinball Wizard
+695;male;55-64;Aerosmith;Sweet Emotion
+695;male;55-64;Pink Floyd;Money
+695;male;55-64;Cheap Trick;Surrender
+695;male;55-64;Phil Collins;In the Air Tonight
+695;male;55-64;Boston;More Than A Feeling
+589;female;45-54;ZZ Top;Cheap Sunglasses
+589;female;45-54;Aerosmith;Sweet Emotion
+589;female;45-54;Rush;Limelight
+589;female;45-54;Bad Company;Bad Company
+589;female;45-54;Stevie Nicks;Edge of Seventeen
+589;female;45-54;Led Zeppelin;Black Dog
+353;female;65+;The Who;Baba O'Riley
+353;female;65+;Steve Miller Band;The Joker
+353;female;65+;Who;Behind Blue Eyes
+353;female;65+;Yes;I've Seen All Good People
+353;female;65+;Aerosmith;Dream On
+353;female;65+;Steve Miller Band;The Joker
+353;female;65+;Led Zeppelin;Over the Hills and Far Away
+353;female;65+;Aerosmith;What It Takes
+353;female;65+;Santana;Oye Como Va
+353;female;65+;Santana;Oye Como Va
+353;female;65+;Jimi Hendrix;All Along the Watchtower
+908;female;45-54;AC/DC;You Shook Me All Night Long
+908;female;45-54;Supertramp;The Logical Song
+908;female;45-54;Van Halen;Beautiful Girls
+908;female;45-54;Foreigner;Urgent
+908;female;45-54;Tom Petty & The Heartbreakers;Breakdown
+908;female;45-54;Peter Gabriel;Sledgehammer
+908;female;45-54;Aerosmith;Walk This Way
+908;female;45-54;Van Halen;Beautiful Girls
+908;female;45-54;Van Halen;Dance the Night Away
+908;female;45-54;38 Special;Hold On Loosely
+908;female;45-54;AC/DC;Dirty Deeds Done Dirt Cheap
+908;female;45-54;Phil Collins;In The Air Tonight
+944;female;35-44;ZZ Top;Gimme All Your Lovin'
+944;female;35-44;AC/DC;You Shook Me All Night Long
+944;female;35-44;Styx;Come Sail Away
+944;female;35-44;Queen;We Will Rock You/we Are The Champions
+944;female;35-44;Queen;Killer Queen
+944;female;35-44;AC/DC;Highway to Hell
+944;female;35-44;Queen;Somebody To Love
+944;female;35-44;Supertramp;Goodbye Stranger
+944;female;35-44;Queen;Bohemian Rhapsody
+944;female;35-44;Queen;Killer Queen
+1017;female;35-44;Rush;Tom Sawyer
+1017;female;35-44;Queen;Bohemian Rhapsody
+1017;female;35-44;Queen;Bohemian Rhapsody
+1017;female;35-44;Queen;Bohemian Rhapsody
+1017;female;35-44;AC/DC;You Shook Me All Night Long
+1017;female;35-44;Aerosmith;Dream On
+1017;female;35-44;AC/DC;Hells Bells
+1017;female;35-44;AC/DC;You Shook Me All Night Long
+1017;female;35-44;AC/DC;Highway to Hell
+1017;female;35-44;AC/DC;Back In Black
+1017;female;35-44;Lynyrd Skynyrd;Sweet Home Alabama
+521;male;45-54;Eddie Money;Two Tickets to Paradise
+521;male;45-54;Rush;Tom Sawyer
+521;male;45-54;Queen / David Bowie;Under Pressure
+521;male;45-54;J. Geils Band;Centerfold
+521;male;45-54;Styx;Too Much Time On My Hands
+521;male;45-54;Deep Purple;Woman From Tokyo
+521;male;45-54;Pink Floyd;Young Lust
+521;male;45-54;Rush;The Spirit Of Radio
+521;male;45-54;AC/DC;Dirty Deeds Done Dirt Cheap
+521;male;45-54;Queen / David Bowie;Under Pressure
+521;male;45-54;ZZ Top;Cheap Sunglasses
+299;male;55-64;Jimi Hendrix Experience;All Along The Watchtower
+299;male;55-64;Boston;Don't Look Back
+299;male;55-64;Boston;More Than A Feeling
+299;male;55-64;Heart;Straight On
+299;male;55-64;Pink Floyd;Comfortably Numb
+299;male;55-64;Boston;Foreplay/long Time
+299;male;55-64;Pink Floyd;Run Like Hell
+299;male;55-64;Steely Dan;Do It Again
+201;male;25-34;Judas Priest;Living After Midnight
+201;male;25-34;Aerosmith;Dream On
+201;male;25-34;Led Zeppelin;Over the Hills and Far Away
+201;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+201;male;25-34;Manfred Mann's Earth Band;Blinded By The Light
+201;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+201;male;25-34;Dire Straits;Sultans of Swing
+201;male;25-34;Boston;Something About You
+201;male;25-34;ZZ Top;Legs/
+201;male;25-34;Led Zeppelin;The Ocean
+201;male;25-34;Yes;Long Distance Runaround/the Fish
+201;male;25-34;Led Zeppelin;Rock And Roll
+201;male;25-34;Led Zeppelin;Good Times Bad Times
+201;male;25-34;Led Zeppelin;Misty Mountain Hop
+204;male;35-44;John Mellencamp;Hurts So Good
+204;male;35-44;Tom Petty & The Heartbreakers;Don't Do Me Like That
+204;male;35-44;Fleetwood Mac;The Chain
+204;male;35-44;Van Halen;Dancing In The Street
+204;male;35-44;Eagles;Lyin' Eyes
+204;male;35-44;Foreigner;Head Games
+204;male;35-44;Foghat;Slow Ride
+204;male;35-44;The Who;Behind Blue Eyes
+204;male;35-44;Billy Squier;Everybody Wants You
+204;male;35-44;ZZ Top;Cheap Sunglasses
+204;male;35-44;Billy Squier;Everybody Wants You
+204;male;35-44;The Rolling Stones;Jumpin' Jack Flash
+779;female;55-64;Iron Maiden;Run To The Hills
+779;female;55-64;Foreigner;Urgent
+779;female;55-64;Boston;Peace of Mind
+779;female;55-64;Foreigner;Urgent
+779;female;55-64;Boston;Peace of Mind
+779;female;55-64;Guns N' Roses;Sweet Child O' Mine
+779;female;55-64;Def Leppard;Photograph
+779;female;55-64;Boston;More Than A Feeling
+779;female;55-64;Jimi Hendrix Experience;All Along The Watchtower
+779;female;55-64;Creedence Clearwater Revival;Proud Mary
+779;female;55-64;Black Sabbath;Sweet Leaf
+546;male;25-34;Led Zeppelin;Rock and Roll
+546;male;25-34;Led Zeppelin;All My Love
+546;male;25-34;Van Halen;Runnin' With The Devil
+546;male;25-34;Led Zeppelin;Stairway To Heaven
+546;male;25-34;Led Zeppelin;Immigrant Song
+546;male;25-34;Black Sabbath;Sweet Leaf
+546;male;25-34;Lynyrd Skynyrd;Simple Man
+546;male;25-34;Lynyrd Skynyrd;Free Bird
+546;male;25-34;Led Zeppelin;Over the Hills and Far Away
+546;male;25-34;Billy Squier;Lonely Is the Night
+546;male;25-34;Lynyrd Skynyrd;Simple Man
+546;male;25-34;Led Zeppelin;Over the Hills and Far Away
+546;male;25-34;Lynyrd Skynyrd;Free Bird
+467;male;25-34;Black Sabbath;Sweet Leaf
+467;male;25-34;Lynyrd Skynyrd;Free Bird
+467;male;25-34;Led Zeppelin;Stairway to Heaven
+467;male;25-34;Eagles;Hotel California
+467;male;25-34;Lynyrd Skynyrd;Free Bird
+467;male;25-34;Led Zeppelin;All My Love
+467;male;25-34;Judas Priest;Living After Midnight
+467;male;25-34;Led Zeppelin;Black Dog
+467;male;25-34;Pink Floyd;Time
+467;male;25-34;Led Zeppelin;Stairway To Heaven
+467;male;25-34;Dire Straits;Sultans of Swing
+467;male;25-34;Billy Squier;The Stroke
+992;female;45-54;Eagles;The Long Run
+992;female;45-54;Police;Message In A Bottle
+992;female;45-54;Steve Miller Band;The Joker
+992;female;45-54;The Cars;Just What I Needed
+992;female;45-54;Rush;Tom Sawyer
+992;female;45-54;Journey;Don't Stop Believin'
+992;female;45-54;Queen / David Bowie;Under Pressure
+992;female;45-54;Fleetwood Mac;Gypsy
+992;female;45-54;AC/DC;Highway To Hell
+992;female;45-54;The Rolling Stones;Start Me Up
+992;female;45-54;Phil Collins;In the Air Tonight
+992;female;45-54;Who;Won't Get Fooled Again
+992;female;45-54;Van Halen;Dance The Night Away
+992;female;45-54;Queen;Bohemian Rhapsody
+992;female;45-54;Aerosmith;Walk This Way
+992;female;45-54;Journey;Any Way You Want It
+525;female;65+;Aerosmith;Walk This Way
+525;female;65+;T. Rex;Bang A Gong {get It On}
+525;female;65+;Deep Purple;Smoke On The Water
+525;female;65+;The Who;Baba O'Riley
+525;female;65+;The Who;Behind Blue Eyes
+525;female;65+;Supertramp;The Logical Song
+525;female;65+;Alice Cooper;No More Mr. Nice Guy
+525;female;65+;The Who;Behind Blue Eyes
+525;female;65+;The Who;Behind Blue Eyes
+525;female;65+;Who;Won't Get Fooled Again
+525;female;65+;Aerosmith;Dream On
+525;female;65+;Golden Earring;Radar Love
+583;male;45-54;Fleetwood Mac;Don't Stop
+583;male;45-54;Molly Hatchet;Flirtin' With Disaster
+583;male;45-54;Rush;The Spirit Of Radio
+583;male;45-54;ZZ Top;Cheap Sunglasses
+583;male;45-54;Journey;Don't Stop Believin'
+583;male;45-54;Pink Floyd;Young Lust
+583;male;45-54;U2;Pride (In the Name of Love)
+583;male;45-54;Foreigner;Juke Box Hero
+583;male;45-54;Jimi Hendrix;Foxey Lady
+583;male;45-54;Pink Floyd;Wish You Were Here
+583;male;45-54;AC/DC;Highway To Hell
+583;male;45-54;Led Zeppelin;Stairway To Heaven
+583;male;45-54;Iron Maiden;Run To The Hills
+851;female;65+;Heart;Crazy On You
+851;female;65+;Steve Miller Band;The Joker
+851;female;65+;Who;Won't Get Fooled Again
+851;female;65+;Deep Purple;Smoke On The Water
+851;female;65+;The Who;Behind Blue Eyes
+851;female;65+;ZZ Top;Gimme All Your Lovin'
+851;female;65+;Who;Won't Get Fooled Again
+851;female;65+;Who;Behind Blue Eyes
+851;female;65+;The Marshall Tucker Band;Can't You See
+851;female;65+;Led Zeppelin;D'yer Mak'er
+851;female;65+;Led Zeppelin;Over The Hills And Far Away
+851;female;65+;Led Zeppelin;Immigrant Song
+160;female;55-64;Pink Floyd;Hey You
+160;female;55-64;Boston;Peace Of Mind
+160;female;55-64;Pink Floyd;Money
+160;female;55-64;U2;Pride (In the Name of Love)
+160;female;55-64;Queen;Crazy Little Thing Called Love
+160;female;55-64;Joe Walsh;All Night Long
+160;female;55-64;Styx;Renegade
+160;female;55-64;Boston;Foreplay/long Time
+160;female;55-64;Boston;Peace Of Mind
+160;female;55-64;Ted Nugent;Stranglehold
+1172;male;35-44;Dire Straits;Sultans of Swing
+1172;male;35-44;Heart;Barracuda
+1172;male;35-44;The Who;Who Are You
+1172;male;35-44;Aerosmith;What It Takes
+1172;male;35-44;Stevie Nicks;Stand Back
+1172;male;35-44;Boston;Don't Look Back
+1172;male;35-44;ZZ Top;Got Me Under Pressure
+1172;male;35-44;Dire Straits;Sultans of Swing
+1172;male;35-44;Heart;Barracuda
+1172;male;35-44;Eagles;Take It Easy
+1172;male;35-44;Queen;Somebody to Love
+1172;male;35-44;Electric Light Orchestra;Don't Bring Me Down
+1172;male;35-44;J. Geils Band;Centerfold
+1172;male;35-44;Kansas;Carry On Wayward Son
+774;female;55-64;Foreigner;Juke Box Hero
+774;female;55-64;Styx;Blue Collar Man
+774;female;55-64;Queen;Fat Bottomed Girls
+774;female;55-64;Lynyrd Skynyrd;Sweet Home Alabama
+774;female;55-64;Def Leppard;Photograph
+774;female;55-64;Def Leppard;Photograph
+774;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+774;female;55-64;Foreigner;Head Games
+774;female;55-64;R.E.M.;The One I Love
+774;female;55-64;Boston;Rock And Roll Band
+766;female;45-54;Manfred Mann's Earth Band;Blinded By The Light
+766;female;45-54;Foreigner;Head Games
+766;female;45-54;Aerosmith;Sweet Emotion
+766;female;45-54;Police;Message In A Bottle
+766;female;45-54;Aerosmith;Walk This Way
+766;female;45-54;U2;I Still Haven't Found What I'm Looking For
+766;female;45-54;38 Special;Hold On Loosely
+766;female;45-54;Rush;Tom Sawyer
+766;female;45-54;Rush;Freewill
+766;female;45-54;Journey;Any Way You Want It
+766;female;45-54;Twisted Sister;We're Not Gonna Take It
+766;female;45-54;AC/DC;You Shook Me All Night Long
+766;female;45-54;Led Zeppelin;Hey Hey What Can I Do
+205;male;55-64;Foreigner;Urgent
+205;male;55-64;Pink Floyd;Time
+205;male;55-64;Heart;Barracuda
+205;male;55-64;Foghat;Slow Ride
+205;male;55-64;Def Leppard;Photograph
+205;male;55-64;Queen;Bohemian Rhapsody
+205;male;55-64;Boston;Smokin'
+205;male;55-64;Def Leppard;Photograph
+205;male;55-64;Foreigner;Juke Box Hero
+205;male;55-64;Lynyrd Skynyrd;Tuesday's Gone
+205;male;55-64;Rod Stewart;Maggie May
+205;male;55-64;Cheap Trick;Surrender
+167;male;55-64;The Beatles;Revolution
+167;male;55-64;John Mellencamp;Jack & Diane
+167;male;55-64;Bryan Adams;Summer Of '69
+167;male;55-64;Cheap Trick;Surrender
+167;male;55-64;Billy Squier;The Stroke
+167;male;55-64;Def Leppard;Photograph
+167;male;55-64;Foreigner;Juke Box Hero
+167;male;55-64;Boston;Something About You
+167;male;55-64;Boston;Rock And Roll Band
+167;male;55-64;Boston;Peace Of Mind
+167;male;55-64;Fleetwood Mac;Gypsy
+517;male;35-44;Ozzy Osbourne;Flying High Again
+517;male;35-44;Who;Won't Get Fooled Again
+517;male;35-44;Blue Oyster Cult;Burnin' For You
+517;male;35-44;Van Halen;Beautiful Girls
+517;male;35-44;Kansas;Carry On Wayward Son
+517;male;35-44;Electric Light Orchestra;Don't Bring Me Down
+517;male;35-44;The Rolling Stones;Beast of Burden
+517;male;35-44;Journey;Lights
+517;male;35-44;Boston;Peace of Mind
+517;male;35-44;Bob Seger;Old Time Rock & Roll
+850;female;25-34;The Beatles;Revolution
+850;female;25-34;Pink Floyd;Comfortably Numb
+850;female;25-34;Dire Straits;Sultans Of Swing
+850;female;25-34;Black Sabbath;Sweet Leaf
+850;female;25-34;Steve Miller Band;Rock'n Me
+850;female;25-34;Led Zeppelin;Immigrant Song
+850;female;25-34;Golden Earring;Radar Love
+850;female;25-34;David Bowie;Space Oddity
+850;female;25-34;Aerosmith;Walk This Way
+850;female;25-34;Lynyrd Skynyrd;Free Bird
+850;female;25-34;Pink Floyd;Comfortably Numb
+850;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+850;female;25-34;Van Halen;You Really Got Me
+850;female;25-34;Dire Straits;Sultans of Swing
+850;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+452;female;65+;Deep Purple;Smoke On The Water
+452;female;65+;Aerosmith;Sweet Emotion
+452;female;65+;Queen;Bohemian Rhapsody
+452;female;65+;Who;Behind Blue Eyes
+452;female;65+;The Who;Behind Blue Eyes
+452;female;65+;Deep Purple;Smoke On The Water
+452;female;65+;The Who;Baba O'Riley
+452;female;65+;Eagles;Hotel California
+452;female;65+;Santana;Oye Como Va
+452;female;65+;Def Leppard;Pour Some Sugar On Me
+452;female;65+;Edgar Winter Group;Frankenstein
+216;male;25-34;Led Zeppelin;Stairway To Heaven
+216;male;25-34;Lynyrd Skynyrd;Free Bird
+216;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+216;male;25-34;Joe Walsh;All Night Long
+216;male;25-34;Led Zeppelin;D'yer Mak'er
+216;male;25-34;Lynyrd Skynyrd;Free Bird
+216;male;25-34;Led Zeppelin;D'yer Mak'er
+216;male;25-34;Led Zeppelin;Ramble On
+216;male;25-34;Led Zeppelin;Misty Mountain Hop
+216;male;25-34;Led Zeppelin;Rock and Roll
+359;female;65+;Edgar Winter Group;Frankenstein
+359;female;65+;The Who;Baba O'Riley
+359;female;65+;Montrose;Bad Motor Scooter
+359;female;65+;The Doobie Brothers;Black Water
+359;female;65+;Steve Miller Band;The Joker
+359;female;65+;Eagles;Lyin' Eyes
+359;female;65+;Aerosmith;Dream On
+359;female;65+;Edgar Winter Group;Frankenstein
+359;female;65+;Who;Won't Get Fooled Again
+359;female;65+;Santana;Oye Como Va
+359;female;65+;John Mellencamp;Jack & Diane
+359;female;65+;Boston;Peace of Mind
+359;female;65+;The Who;Behind Blue Eyes
+301;male;55-64;Pink Floyd;Money/
+301;male;55-64;Guns N' Roses;Knockin' On Heaven's Door
+301;male;55-64;Foreigner;Head Games
+301;male;55-64;Billy Squier;The Stroke
+301;male;55-64;ZZ Top;Legs/
+301;male;55-64;Queen;Crazy Little Thing Called Love
+301;male;55-64;Heart;Barracuda
+301;male;55-64;Boston;Peace Of Mind
+301;male;55-64;Def Leppard;Photograph
+301;male;55-64;Foreigner;Hot Blooded
+301;male;55-64;Rush;Tom Sawyer
+938;female;55-64;Pink Floyd;Money/
+938;female;55-64;Foreigner;Juke Box Hero
+938;female;55-64;Pink Floyd;Comfortably Numb
+938;female;55-64;Pink Floyd;Comfortably Numb
+938;female;55-64;Van Halen;Unchained
+938;female;55-64;Pink Floyd;Hey You
+938;female;55-64;Tom Petty;I Won't Back Down
+938;female;55-64;Talking Heads;Burning Down The House
+938;female;55-64;U2;Sunday Bloody Sunday
+938;female;55-64;Billy Squier;The Stroke
+1063;female;65+;Aerosmith;Dream On
+1063;female;65+;Lynyrd Skynyrd;Gimme Three Steps
+1063;female;65+;Who;Behind Blue Eyes
+1063;female;65+;The Who;Baba O'Riley
+1063;female;65+;Led Zeppelin;D'yer Mak'er
+1063;female;65+;Led Zeppelin;Over the Hills and Far Away
+1063;female;65+;Who;Behind Blue Eyes
+1063;female;65+;Ratt;Round And Round
+1063;female;65+;The Who;Behind Blue Eyes
+564;male;65+;Aerosmith;Dream On
+564;male;65+;Golden Earring;Radar Love
+564;male;65+;Scorpions;No One Like You
+564;male;65+;Aerosmith;Dream On
+564;male;65+;Who;Behind Blue Eyes
+564;male;65+;Yes;I've Seen All Good People
+564;male;65+;Yes;I've Seen All Good People
+564;male;65+;Guns N' Roses;Sweet Child O' Mine
+248;female;55-64;Boston;Peace Of Mind
+248;female;55-64;Def Leppard;Photograph
+248;female;55-64;Boston;Don't Look Back
+248;female;55-64;Guns N' Roses;Knockin' On Heaven's Door
+248;female;55-64;John Mellencamp;Hurts So Good
+248;female;55-64;Boston;Foreplay/long Time
+248;female;55-64;Boston;Peace of Mind
+248;female;55-64;Lynyrd Skynyrd;Sweet Home Alabama
+248;female;55-64;Queen;We Will Rock You/we Are The Champions
+1080;female;35-44;Queen;Bohemian Rhapsody
+1080;female;35-44;AC/DC;Highway To Hell
+1080;female;35-44;Kansas;Carry On Wayward Son
+1080;female;35-44;Supertramp;The Logical Song
+1080;female;35-44;Queen;Somebody to Love
+1080;female;35-44;Who;Who Are You
+1080;female;35-44;Van Halen;Dance The Night Away
+1080;female;35-44;Foghat;Slow Ride
+1080;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+292;female;55-64;Aerosmith;Sweet Emotion
+292;female;55-64;Styx;Renegade
+292;female;55-64;Foreigner;Hot Blooded
+292;female;55-64;Def Leppard;Photograph
+292;female;55-64;J. Geils Band;Centerfold
+292;female;55-64;John Mellencamp;Pink Houses
+292;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+292;female;55-64;Foreigner;Urgent
+292;female;55-64;Aerosmith;What It Takes
+292;female;55-64;Foreigner;Hot Blooded
+292;female;55-64;Pink Floyd;Money/
+292;female;55-64;Cheap Trick;Surrender
+953;male;18-24;Ratt;Round And Round
+953;male;18-24;The Rolling Stones;Honky Tonk Women
+953;male;18-24;David Bowie;Rebel Rebel
+953;male;18-24;Led Zeppelin;Black Dog
+953;male;18-24;ZZ Top;Legs/
+578;female;45-54;Journey;Any Way You Want It
+578;female;45-54;ZZ Top;Tush
+578;female;45-54;Phil Collins;In the Air Tonight
+578;female;45-54;AC/DC;You Shook Me All Night Long
+578;female;45-54;Eagles;In The City
+578;female;45-54;ZZ Top;Sharp Dressed Man
+578;female;45-54;Rush;Tom Sawyer
+578;female;45-54;Police;Don't Stand So Close To Me
+578;female;45-54;Judas Priest;Living After Midnight
+578;female;45-54;Pat Benatar;Hit Me With Your Best Shot
+1162;female;35-44;AC/DC;Highway to Hell
+1162;female;35-44;Phil Collins;I Don't Care Anymore
+1162;female;35-44;AC/DC;Thunderstruck
+1162;female;35-44;Queen;Another One Bites The Dust
+1162;female;35-44;Queen;Fat Bottomed Girls
+1162;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+1162;female;35-44;Queen;Somebody To Love
+1162;female;35-44;Stone Temple Pilots;Plush
+1162;female;35-44;AC/DC;T.n.t.
+1162;female;35-44;Queen;Bohemian Rhapsody
+1162;female;35-44;AC/DC;You Shook Me All Night Long
+1162;female;35-44;Black Sabbath;Iron Man
+1162;female;35-44;Queen;Another One Bites the Dust
+182;male;45-54;Eagles;The Long Run
+182;male;45-54;Pink Floyd;Money
+182;male;45-54;Rush;The Spirit of Radio
+182;male;45-54;The Cars;Let's Go
+182;male;45-54;Red Rider;Lunatic Fringe
+182;male;45-54;Red Rider;Lunatic Fringe
+182;male;45-54;Supertramp;Goodbye Stranger
+182;male;45-54;Aerosmith;Walk This Way
+558;male;45-54;AC/DC;Hells Bells
+558;male;45-54;Led Zeppelin;Black Dog
+558;male;45-54;AC/DC;Hells Bells
+558;male;45-54;Blue Oyster Cult;Burnin' For You
+558;male;45-54;J. Geils Band;Centerfold
+558;male;45-54;AC/DC;You Shook Me All Night Long
+558;male;45-54;Rush;The Spirit Of Radio
+558;male;45-54;AC/DC;Back In Black
+558;male;45-54;Journey;Don't Stop Believin'
+558;male;45-54;Pretenders;Brass In Pocket
+558;male;45-54;Foreigner;Urgent
+558;male;45-54;War;Low Rider
+1198;male;45-54;Fleetwood Mac;Don't Stop
+1198;male;45-54;Molly Hatchet;Flirtin' With Disaster
+1198;male;45-54;Aerosmith;Sweet Emotion
+1198;male;45-54;Rush;The Spirit of Radio
+1198;male;45-54;Red Rider;Lunatic Fringe
+1198;male;45-54;Pretenders;Brass In Pocket
+1198;male;45-54;Blue Oyster Cult;Burnin' For You
+1198;male;45-54;Phil Collins;In the Air Tonight
+1198;male;45-54;Stevie Nicks;Edge of Seventeen
+1198;male;45-54;Supertramp;Breakfast in America
+1198;male;45-54;Boston;More Than A Feeling
+1198;male;45-54;J. Geils Band;Centerfold
+1198;male;45-54;Buffalo Springfield;For What It's Worth
+1198;male;45-54;Pat Benatar;Heartbreaker
+1198;male;45-54;Aerosmith;Walk This Way
+1198;male;45-54;Foreigner;Head Games
+924;male;55-64;Queen;We Will Rock You/we Are The Champions
+924;male;55-64;Boston;More Than a Feeling
+924;male;55-64;Boston;Peace Of Mind
+924;male;55-64;Boston;Smokin'
+924;male;55-64;Bad Company;Burnin' Sky
+924;male;55-64;Foreigner;Juke Box Hero
+924;male;55-64;Lynyrd Skynyrd;Sweet Home Alabama
+924;male;55-64;Bad Company;Burnin' Sky
+924;male;55-64;Fleetwood Mac;Monday Morning
+924;male;55-64;Led Zeppelin;Kashmir
+924;male;55-64;Pink Floyd;Comfortably Numb
+1199;male;65+;Steve Miller Band;The Joker
+1199;male;65+;Aerosmith;Dream On
+1199;male;65+;The Who;Behind Blue Eyes
+1199;male;65+;The Cars;Just What I Needed
+1199;male;65+;Triumph;Lay It On The Line
+1199;male;65+;Steve Miller Band;The Joker
+1199;male;65+;The Who;Behind Blue Eyes
+1199;male;65+;Foghat;Slow Ride
+1199;male;65+;Santana;Oye Como Va
+1199;male;65+;Edgar Winter Group;Frankenstein
+772;female;25-34;Judas Priest;Living After Midnight
+772;female;25-34;Dire Straits;Sultans of Swing
+772;female;25-34;Eagles;Take It Easy
+772;female;25-34;Lynyrd Skynyrd;Free Bird
+772;female;25-34;Pink Floyd;Young Lust
+772;female;25-34;Pink Floyd;Young Lust
+772;female;25-34;Lynyrd Skynyrd;Simple Man
+772;female;25-34;Golden Earring;Twilight Zone
+772;female;25-34;Queen;Killer Queen
+772;female;25-34;The Doors;People Are Strange
+772;female;25-34;Foreigner;Double Vision
+658;female;25-34;Dire Straits;Sultans of Swing
+658;female;25-34;Van Halen;Unchained
+658;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+658;female;25-34;Lynyrd Skynyrd;Sweet Home Alabama
+658;female;25-34;Aerosmith;Come Together
+658;female;25-34;Lynyrd Skynyrd;Free Bird
+658;female;25-34;Montrose;Bad Motor Scooter
+658;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+658;female;25-34;Pink Floyd;Money
+120;male;18-24;Boston;Don't Look Back
+120;male;18-24;J. Geils Band;Centerfold
+120;male;18-24;The Rolling Stones;Honky Tonk Women
+120;male;18-24;Def Leppard;Rock Of Ages
+120;male;18-24;David Bowie;Rebel Rebel
+120;male;18-24;U2;Sunday Bloody Sunday
+200;female;65+;Golden Earring;Radar Love
+200;female;65+;Tom Petty;You Don't Know How It Feels
+200;female;65+;The Who;Behind Blue Eyes
+200;female;65+;Led Zeppelin;D'yer Mak'er
+200;female;65+;Talking Heads;Stay Up Late
+200;female;65+;Fleetwood Mac;The Chain
+200;female;65+;The Who;Baba O'Riley
+200;female;65+;Led Zeppelin;Over the Hills and Far Away
+200;female;65+;Santana;Oye Como Va
+200;female;65+;The Who;Behind Blue Eyes
+200;female;65+;Pat Benatar;Heartbreaker
+200;female;65+;Golden Earring;Radar Love
+200;female;65+;Aerosmith;Dream On
+200;female;65+;Edgar Winter Group;Frankenstein
+876;female;45-54;Eddie Money;Shakin'
+876;female;45-54;Van Halen;Jamie's Cryin'
+876;female;45-54;Rush;Freewill
+876;female;45-54;Van Halen;Unchained
+876;female;45-54;Bad Company;Feel Like Makin' Love
+876;female;45-54;Billy Joel;You May Be Right
+876;female;45-54;Aerosmith;Sweet Emotion
+876;female;45-54;Rush;Limelight
+876;female;45-54;Van Halen;Dance The Night Away
+876;female;45-54;U2;Sunday Bloody Sunday
+876;female;45-54;AC/DC;Back In Black
+876;female;45-54;Fleetwood Mac;Dreams
+347;female;65+;Dire Straits;Sultans of Swing
+347;female;65+;The Who;Baba O'Riley
+347;female;65+;The Who;Behind Blue Eyes
+347;female;65+;Van Halen;Jump
+347;female;65+;Cheap Trick;Surrender
+347;female;65+;Aerosmith;Dream On
+347;female;65+;Van Halen;Panama
+347;female;65+;Aerosmith;Dream On
+347;female;65+;Santana;Oye Como Va
+275;female;25-34;Dire Straits;Sultans Of Swing
+275;female;25-34;Ozzy Osbourne;Crazy Train
+275;female;25-34;The Rolling Stones;Under My Thumb
+275;female;25-34;Van Halen;Dance the Night Away
+275;female;25-34;Lynyrd Skynyrd;Free Bird
+275;female;25-34;Joe Walsh;Life's Been Good
+275;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+275;female;25-34;Lynyrd Skynyrd;Simple Man
+275;female;25-34;Def Leppard;Photograph
+275;female;25-34;Steppenwolf;Magic Carpet Ride
+275;female;25-34;Jimi Hendrix;Foxey Lady
+275;female;25-34;Jimi Hendrix;All Along the Watchtower
+939;male;25-34;Led Zeppelin;D'yer Mak'er
+939;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+939;male;25-34;Dire Straits;Sultans Of Swing
+939;male;25-34;Led Zeppelin;The Ocean
+939;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+939;male;25-34;Led Zeppelin;Over the Hills and Far Away
+939;male;25-34;Black Sabbath;Sweet Leaf
+939;male;25-34;Judas Priest;Living After Midnight
+939;male;25-34;Led Zeppelin;Ramble On
+939;male;25-34;T. Rex;Bang A Gong {get It On}
+939;male;25-34;John Mellencamp;Small Town
+951;female;55-64;Pink Floyd;Run Like Hell
+951;female;55-64;Steve Miller Band;Rock'n Me
+951;female;55-64;Pink Floyd;Run Like Hell
+951;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+951;female;55-64;Boston;Foreplay/long Time
+951;female;55-64;Queen;You're My Best Friend
+951;female;55-64;John Mellencamp;Jack & Diane
+951;female;55-64;Boston;More Than A Feeling
+951;female;55-64;Boston;More Than a Feeling
+951;female;55-64;Boston;Foreplay/long Time
+951;female;55-64;Steve Miller Band;Rock'n Me
+597;female;65+;Manfred Mann's Earth Band;Blinded By The Light
+597;female;65+;The Who;Behind Blue Eyes
+597;female;65+;John Mellencamp;Hurts So Good
+597;female;65+;Who;Behind Blue Eyes
+597;female;65+;Aerosmith;Dream On
+597;female;65+;Who;Behind Blue Eyes
+597;female;65+;Golden Earring;Radar Love
+597;female;65+;Heart;Barracuda
+597;female;65+;Van Halen;Jamie's Cryin'
+597;female;65+;Aerosmith;Dream On
+597;female;65+;U2;New Year's Day
+323;male;35-44;Cream;White Room
+323;male;35-44;Steve Miller Band;Swingtown
+323;male;35-44;AC/DC;Hells Bells
+323;male;35-44;Santana;Oye Como Va
+323;male;35-44;The Who;Baba O'Riley
+323;male;35-44;Styx;Renegade
+323;male;35-44;Fleetwood Mac;Go Your Own Way
+323;male;35-44;Eddie Money;Take Me Home Tonight
+323;male;35-44;Toto;Hold the Line
+323;male;35-44;Fleetwood Mac;Dreams
+323;male;35-44;Eagles;In The City
+323;male;35-44;Nazareth;Hair of the Dog
+323;male;35-44;Heart;Barracuda
+1127;female;35-44;Queen;Killer Queen
+1127;female;35-44;ZZ Top;Legs/
+1127;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+1127;female;35-44;Queen;Another One Bites The Dust
+1127;female;35-44;Queen;You're My Best Friend
+1127;female;35-44;AC/DC;Highway to Hell
+1127;female;35-44;Queen;Fat Bottomed Girls
+1127;female;35-44;Queen;Crazy Little Thing Called Love
+1127;female;35-44;Bad Company;Bad Company
+961;male;25-34;Led Zeppelin;Over The Hills And Far Away
+961;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+961;male;25-34;Led Zeppelin;Misty Mountain Hop
+961;male;25-34;Kiss;Rock And Roll All Nite
+961;male;25-34;Led Zeppelin;Stairway to Heaven
+961;male;25-34;Lynyrd Skynyrd;Free Bird
+961;male;25-34;Led Zeppelin;Rock And Roll
+961;male;25-34;Warren Zevon;Werewolves of London
+961;male;25-34;Red Rider;Lunatic Fringe
+961;male;25-34;Bad Company;Burnin' Sky
+961;male;25-34;Black Sabbath;Sweet Leaf
+961;male;25-34;Led Zeppelin;Immigrant Song
+273;male;65+;Rush;Freewill
+273;male;65+;Led Zeppelin;Over the Hills and Far Away
+273;male;65+;Who;Behind Blue Eyes
+273;male;65+;Steve Miller Band;Swingtown
+273;male;65+;The Who;Behind Blue Eyes
+273;male;65+;Steve Miller Band;The Joker
+273;male;65+;The Who;Baba O'Riley
+273;male;65+;Alice Cooper;No More Mr. Nice Guy
+273;male;65+;Who;Won't Get Fooled Again
+493;male;35-44;Van Halen;Beautiful Girls
+493;male;35-44;Cars;Just What I Needed
+493;male;35-44;John Mellencamp;Hurts So Good
+493;male;35-44;Twisted Sister;We're Not Gonna Take It
+493;male;35-44;Fleetwood Mac;Go Your Own Way
+493;male;35-44;Led Zeppelin;Over The Hills And Far Away
+493;male;35-44;Led Zeppelin;D'yer Mak'er
+493;male;35-44;Foghat;Slow Ride
+493;male;35-44;Led Zeppelin;Immigrant Song
+493;male;35-44;Aerosmith;Come Together
+493;male;35-44;ZZ Top;Sharp Dressed Man
+493;male;35-44;Rod Stewart;Maggie May
+493;male;35-44;Bad Company;Shooting Star
+107;female;45-54;AC/DC;T.N.T.
+107;female;45-54;Bad Company;Burnin' Sky
+107;female;45-54;Aerosmith;Sweet Emotion
+107;female;45-54;ZZ Top;Cheap Sunglasses
+107;female;45-54;Aerosmith;Walk This Way
+107;female;45-54;Styx;Too Much Time On My Hands
+107;female;45-54;Genesis;Abacab
+107;female;45-54;.38 Special;Hold On Loosely
+107;female;45-54;Boston;Feelin' Satisfied
+107;female;45-54;Def Leppard;Photograph
+504;male;25-34;AC/DC;T.N.T.
+504;male;25-34;Led Zeppelin;Stairway To Heaven
+504;male;25-34;Led Zeppelin;Stairway to Heaven
+504;male;25-34;Led Zeppelin;The Ocean
+504;male;25-34;Lynyrd Skynyrd;Free Bird
+504;male;25-34;Heart;Barracuda
+504;male;25-34;Lynyrd Skynyrd;Simple Man
+504;male;25-34;Lynyrd Skynyrd;Simple Man
+504;male;25-34;Judas Priest;Living After Midnight
+504;male;25-34;Pink Floyd;Money
+504;male;25-34;Van Halen;You Really Got Me
+995;female;65+;Yes;I've Seen All Good People
+995;female;65+;Santana;Oye Como Va
+995;female;65+;Steppenwolf;Born to Be Wild
+995;female;65+;Montrose;Bad Motor Scooter
+995;female;65+;Who;Behind Blue Eyes
+995;female;65+;Aerosmith;Dream On
+995;female;65+;Sex Pistols;God Save The Queen
+995;female;65+;Who;Behind Blue Eyes
+995;female;65+;Steve Miller Band;The Joker
+570;female;25-34;Lynyrd Skynyrd;Simple Man
+570;female;25-34;Peter Gabriel;Sledgehammer
+570;female;25-34;David Bowie;Space Oddity
+570;female;25-34;Stevie Nicks;Edge of Seventeen
+570;female;25-34;Bad Company;Feel Like Makin' Love
+570;female;25-34;Dire Straits;Sultans of Swing
+570;female;25-34;Lynyrd Skynyrd;Free Bird
+570;female;25-34;Lynyrd Skynyrd;Free Bird
+570;female;25-34;Steve Miller Band;Fly Like an Eagle
+570;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+570;female;25-34;Supertramp;Breakfast in America
+570;female;25-34;Pink Floyd;Hey You
+397;male;35-44;Rod Stewart;Maggie May
+397;male;35-44;Elton John;Tiny Dancer
+397;male;35-44;ZZ Top;Cheap Sunglasses
+397;male;35-44;Thin Lizzy;The Boys Are Back In Town
+397;male;35-44;Deep Purple;Smoke On The Water
+397;male;35-44;Jethro Tull;Locomotive Breath
+397;male;35-44;Queen;Fat Bottomed Girls
+397;male;35-44;Led Zeppelin;D'yer Mak'er
+397;male;35-44;Billy Squier;Everybody Wants You
+397;male;35-44;Toto;Hold the Line
+397;male;35-44;Eddie Money;Take Me Home Tonight
+932;female;45-54;Van Halen;Panama
+932;female;45-54;Journey;Don't Stop Believin'
+932;female;45-54;Cheap Trick;I Want You To Want Me
+932;female;45-54;ZZ Top;Cheap Sunglasses
+932;female;45-54;Molly Hatchet;Flirtin' With Disaster
+932;female;45-54;AC/DC;You Shook Me All Night Long
+932;female;45-54;Van Halen;Dance the Night Away
+932;female;45-54;AC/DC;You Shook Me All Night Long
+932;female;45-54;Van Halen;Unchained
+932;female;45-54;Metallica;Enter Sandman
+932;female;45-54;AC/DC;Highway to Hell
+932;female;45-54;Van Halen;Unchained
+932;female;45-54;Blue Oyster Cult;Burnin' For You
+932;female;45-54;AC/DC;Back In Black
+932;female;45-54;Eagles;Hotel California
+932;female;45-54;.38 Special;Hold On Loosely
+818;male;55-64;Boston;More Than A Feeling
+818;male;55-64;Heart;Straight On
+818;male;55-64;Pink Floyd;Time
+818;male;55-64;Foreigner;Hot Blooded
+818;male;55-64;Van Halen;Hot For Teacher
+818;male;55-64;J. Geils Band;Centerfold
+818;male;55-64;Foreigner;Urgent
+818;male;55-64;Peter Gabriel;Sledgehammer
+818;male;55-64;Queen;Bohemian Rhapsody
+853;male;65+;The Who;Behind Blue Eyes
+853;male;65+;Deep Purple;Smoke On The Water
+853;male;65+;The Who;Baba O'Riley
+853;male;65+;The Who;Behind Blue Eyes
+853;male;65+;Led Zeppelin;Over the Hills and Far Away
+853;male;65+;Skid Row;I Remember You
+853;male;65+;Kansas;Carry On Wayward Son
+853;male;65+;The Who;Baba O'Riley
+853;male;65+;Steve Miller Band;The Joker
+853;male;65+;Tom Petty & The Heartbreakers;Don't Do Me Like That
+1148;female;35-44;Queen;We Will Rock You/we Are The Champions
+1148;female;35-44;Led Zeppelin;Hey Hey What Can I Do
+1148;female;35-44;Queen;Another One Bites The Dust
+1148;female;35-44;AC/DC;Thunderstruck
+1148;female;35-44;Led Zeppelin;Immigrant Song
+1148;female;35-44;Styx;Renegade
+1148;female;35-44;Queen;Crazy Little Thing Called Love
+1148;female;35-44;Queen;Crazy Little Thing Called Love
+1148;female;35-44;Queen;Somebody to Love
+1148;female;35-44;AC/DC;You Shook Me All Night Long
+1148;female;35-44;AC/DC;Highway To Hell
+782;male;55-64;Foreigner;Juke Box Hero
+782;male;55-64;Def Leppard;Photograph
+782;male;55-64;The Cars;Just What I Needed
+782;male;55-64;Heart;Barracuda
+782;male;55-64;Billy Squier;The Stroke
+782;male;55-64;Bad Company;Bad Company
+782;male;55-64;Pink Floyd;Money/
+782;male;55-64;Pink Floyd;Money
+782;male;55-64;Boston;Foreplay/long Time
+782;male;55-64;Boston;Peace Of Mind
+782;male;55-64;Pink Floyd;Comfortably Numb
+782;male;55-64;Boston;Peace of Mind
+1119;male;25-34;Led Zeppelin;All My Love
+1119;male;25-34;Led Zeppelin;All My Love
+1119;male;25-34;ZZ Top;La Grange
+1119;male;25-34;Dire Straits;Sultans Of Swing
+1119;male;25-34;Led Zeppelin;Rock and Roll
+1119;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+1119;male;25-34;Led Zeppelin;Rock and Roll
+1119;male;25-34;Led Zeppelin;Over The Hills And Far Away
+1119;male;25-34;Dire Straits;Sultans Of Swing
+1119;male;25-34;Led Zeppelin;Rock And Roll
+1119;male;25-34;Lynyrd Skynyrd;Simple Man
+1119;male;25-34;Steve Miller Band;Swingtown
+1119;male;25-34;Foreigner;Urgent
+603;female;35-44;Boston;Feelin' Satisfied
+603;female;35-44;AC/DC;Dirty Deeds Done Dirt Cheap
+603;female;35-44;Queen;Another One Bites The Dust
+603;female;35-44;AC/DC;T.N.T.
+603;female;35-44;Boston;Peace of Mind
+603;female;35-44;AC/DC;You Shook Me All Night Long
+603;female;35-44;Pretenders;Back On The Chain Gang
+603;female;35-44;The Rolling Stones;Miss You
+603;female;35-44;Pink Floyd;Wish You Were Here
+603;female;35-44;Queen;We Will Rock You/we Are The Champions
+263;male;25-34;Led Zeppelin;Ramble On
+263;male;25-34;Lynyrd Skynyrd;Free Bird
+263;male;25-34;Led Zeppelin;All My Love
+263;male;25-34;Judas Priest;Living After Midnight
+263;male;25-34;Dire Straits;Sultans of Swing
+263;male;25-34;Bon Jovi;Wanted Dead or Alive
+263;male;25-34;Lynyrd Skynyrd;Simple Man
+263;male;25-34;Dire Straits;Sultans of Swing
+263;male;25-34;Led Zeppelin;Over the Hills and Far Away
+263;male;25-34;Led Zeppelin;Kashmir
+263;male;25-34;Led Zeppelin;All My Love
+263;male;25-34;Lynyrd Skynyrd;Tuesday's Gone
+1082;male;45-54;Pat Benatar;Heartbreaker
+1082;male;45-54;Foreigner;Head Games
+1082;male;45-54;Jimi Hendrix Experience;All Along The Watchtower
+1082;male;45-54;The Beatles;Revolution
+1082;male;45-54;Heart;Crazy On You
+1082;male;45-54;Supertramp;The Logical Song
+1082;male;45-54;Van Halen;Dance The Night Away
+408;female;35-44;Queen;Bohemian Rhapsody
+408;female;35-44;AC/DC;Hells Bells
+408;female;35-44;Queen;We Will Rock You/we Are The Champions
+408;female;35-44;Van Halen;Dance the Night Away
+408;female;35-44;The Cars;Let's Go
+408;female;35-44;Queen;You're My Best Friend
+408;female;35-44;AC/DC;Back In Black
+408;female;35-44;Queen;Killer Queen
+408;female;35-44;Def Leppard;Pour Some Sugar On Me
+408;female;35-44;AC/DC;You Shook Me All Night Long
+327;male;65+;Lynyrd Skynyrd;Free Bird
+327;male;65+;The Marshall Tucker Band;Can't You See
+327;male;65+;The Who;Behind Blue Eyes
+327;male;65+;Led Zeppelin;Over the Hills and Far Away
+327;male;65+;Who;Won't Get Fooled Again
+327;male;65+;The Who;Behind Blue Eyes
+327;male;65+;Who;Won't Get Fooled Again
+327;male;65+;Lynyrd Skynyrd;What's Your Name
+327;male;65+;Led Zeppelin;Over the Hills and Far Away
+327;male;65+;Yes;I've Seen All Good People
+1014;female;18-24;Pink Floyd;Young Lust
+1014;female;18-24;Joe Walsh;All Night Long
+1014;female;18-24;Bon Jovi;You Give Love a Bad Name
+1014;female;18-24;Billy Squier;Lonely Is the Night
+1014;female;18-24;Toto;Hold the Line
+1014;female;18-24;The Who;Who Are You
+1014;female;18-24;David Essex;Rock On
+1014;female;18-24;Tom Petty & The Heartbreakers;Don't Do Me Like That
+1014;female;18-24;Rush;Limelight
+1014;female;18-24;Bon Jovi;You Give Love A Bad Name
+1014;female;18-24;Talking Heads;Burning Down the House
+1014;female;18-24;Fleetwood Mac;The Chain
+1014;female;18-24;Stevie Nicks;Edge of Seventeen
+1014;female;18-24;Journey;Any Way You Want It
+1014;female;18-24;Steppenwolf;Magic Carpet Ride
+698;female;35-44;Queen;You're My Best Friend
+698;female;35-44;AC/DC;Hells Bells
+698;female;35-44;Queen;Bohemian Rhapsody
+698;female;35-44;AC/DC;T.n.t.
+698;female;35-44;Cars;Good Times Roll
+698;female;35-44;Queen;Bohemian Rhapsody
+698;female;35-44;Queen;Another One Bites the Dust
+698;female;35-44;Queen;Another One Bites The Dust
+698;female;35-44;Led Zeppelin;D'yer Mak'er
+858;male;35-44;Fleetwood Mac;Go Your Own Way
+858;male;35-44;Van Halen;Dance the Night Away
+858;male;35-44;Fleetwood Mac;Gypsy
+858;male;35-44;Dire Straits;Sultans Of Swing
+858;male;35-44;Blue Oyster Cult;Burnin' For You
+858;male;35-44;Steely Dan;Do It Again
+858;male;35-44;Bad Company;Feel Like Makin' Love
+858;male;35-44;Cream;White Room
+858;male;35-44;Queen;Killer Queen
+858;male;35-44;Led Zeppelin;Over the Hills and Far Away
+858;male;35-44;AC/DC;You Shook Me All Night Long
+858;male;35-44;Aerosmith;Dream On
+660;male;65+;Steve Miller Band;The Joker
+660;male;65+;The Who;Behind Blue Eyes
+660;male;65+;Aerosmith;Dream On
+660;male;65+;Alice Cooper;No More Mr. Nice Guy
+660;male;65+;Yes;I've Seen All Good People
+660;male;65+;Santana;Oye Como Va
+660;male;65+;Edgar Winter Group;Frankenstein
+660;male;65+;Steve Miller Band;The Joker
+660;male;65+;The Who;Baba O'Riley
+660;male;65+;Billy Idol;White Wedding
+660;male;65+;Aerosmith;Dream On
+660;male;65+;Yes;I've Seen All Good People
+923;female;55-64;Boston;More Than a Feeling
+923;female;55-64;Foreigner;Urgent
+923;female;55-64;Billy Idol;Rebel Yell
+923;female;55-64;Eric Clapton;Cocaine
+923;female;55-64;Scorpions;Rock You Like a Hurricane
+923;female;55-64;Boston;More Than A Feeling
+923;female;55-64;Billy Squier;The Stroke
+923;female;55-64;Boston;Don't Look Back
+923;female;55-64;ZZ Top;Legs (Edit Version)
+923;female;55-64;Guns N' Roses;Knockin' On Heaven's Door
+923;female;55-64;Queen;We Will Rock You/we Are The Champions
+923;female;55-64;Queen;We Will Rock You/we Are The Champions
+426;male;25-34;Led Zeppelin;Over the Hills and Far Away
+426;male;25-34;Styx;Renegade
+426;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+426;male;25-34;Lynyrd Skynyrd;Free Bird
+426;male;25-34;Journey;Don't Stop Believin'
+426;male;25-34;Led Zeppelin;Stairway to Heaven
+426;male;25-34;Judas Priest;Living After Midnight
+426;male;25-34;Dire Straits;Sultans Of Swing
+426;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+426;male;25-34;Billy Idol;White Wedding
+426;male;25-34;Pink Floyd;Time
+426;male;25-34;Led Zeppelin;Ramble On
+426;male;25-34;Bon Jovi;Wanted Dead or Alive
+163;female;45-54;Eagles;The Long Run
+163;female;45-54;Queen;Crazy Little Thing Called Love
+163;female;45-54;Aerosmith;Come Together
+163;female;45-54;Journey;Who's Crying Now
+163;female;45-54;Rush;Limelight
+163;female;45-54;Led Zeppelin;Misty Mountain Hop
+163;female;45-54;Foreigner;Juke Box Hero
+163;female;45-54;Judas Priest;Living After Midnight
+163;female;45-54;The Police;Every Little Thing She Does Is Magic
+163;female;45-54;The Police;Every Little Thing She Does Is Magic
+903;male;45-54;Boston;Feelin' Satisfied
+903;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+903;male;45-54;Queen;Crazy Little Thing Called Love
+903;male;45-54;Tom Petty;Runnin' Down a Dream
+903;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+903;male;45-54;AC/DC;Highway To Hell
+903;male;45-54;ZZ Top;La Grange
+903;male;45-54;Boston;Rock And Roll Band
+903;male;45-54;Eagles;Take It Easy
+1100;female;65+;Santana;Oye Como Va
+1100;female;65+;Steve Miller Band;The Joker
+1100;female;65+;Elton John;Tiny Dancer
+1100;female;65+;Santana;Oye Como Va
+1100;female;65+;Golden Earring;Radar Love
+1100;female;65+;Santana;Oye Como Va
+1100;female;65+;The Who;Behind Blue Eyes
+1100;female;65+;Phil Collins;In the Air Tonight
+593;female;35-44;Queen;Somebody To Love
+593;female;35-44;AC/DC;You Shook Me All Night Long
+593;female;35-44;AC/DC;Hells Bells
+593;female;35-44;Steve Miller Band;The Joker
+593;female;35-44;Bad Company;Rock And Roll Fantasy
+593;female;35-44;Queen;Crazy Little Thing Called Love
+593;female;35-44;Queen;Crazy Little Thing Called Love
+593;female;35-44;Queen;Bohemian Rhapsody
+593;female;35-44;Queen;You're My Best Friend
+619;female;35-44;Queen;Another One Bites the Dust
+619;female;35-44;Yes;Owner of a Lonely Heart
+619;female;35-44;Queen;Bohemian Rhapsody
+619;female;35-44;AC/DC;Thunderstruck
+619;female;35-44;Queen;Bohemian Rhapsody
+619;female;35-44;AC/DC;T.n.t.
+619;female;35-44;Queen;Somebody To Love
+619;female;35-44;AC/DC;You Shook Me All Night Long
+619;female;35-44;Jackson Browne;Running On Empty
+619;female;35-44;Pink Floyd;Comfortably Numb
+619;female;35-44;AC/DC;Highway To Hell
+619;female;35-44;Queen;Fat Bottomed Girls
+1027;male;25-34;Tom Petty;I Won't Back Down
+1027;male;25-34;Led Zeppelin;The Ocean
+1027;male;25-34;Led Zeppelin;The Ocean
+1027;male;25-34;Lynyrd Skynyrd;Free Bird
+1027;male;25-34;Kiss;Detroit Rock City
+1027;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+1027;male;25-34;Led Zeppelin;Over the Hills and Far Away
+1027;male;25-34;Peter Gabriel;Sledgehammer
+1027;male;25-34;Led Zeppelin;Black Dog
+1027;male;25-34;The Rolling Stones;Miss You
+1027;male;25-34;Led Zeppelin;Ramble On
+1027;male;25-34;Led Zeppelin;All My Love
+1027;male;25-34;Lynyrd Skynyrd;Simple Man
+1054;female;25-34;Pink Floyd;Time
+1054;female;25-34;Steppenwolf;Magic Carpet Ride
+1054;female;25-34;John Mellencamp;Hurts So Good
+1054;female;25-34;Dire Straits;Sultans of Swing
+1054;female;25-34;Led Zeppelin;Rock And Roll
+1054;female;25-34;Buffalo Springfield;For What It's Worth
+1054;female;25-34;Led Zeppelin;Immigrant Song
+1054;female;25-34;Dire Straits;Sultans of Swing
+1054;female;25-34;Dire Straits;Sultans of Swing
+1054;female;25-34;Pink Floyd;Comfortably Numb
+1054;female;25-34;Van Halen;Unchained
+1054;female;25-34;Boston;Peace Of Mind
+1054;female;25-34;Stevie Nicks;Stand Back
+1054;female;25-34;Dire Straits;Sultans of Swing
+865;male;55-64;Queen;We Will Rock You/we Are The Champions
+865;male;55-64;Pink Floyd;Money
+865;male;55-64;Pink Floyd;Comfortably Numb
+865;male;55-64;ZZ Top;Got Me Under Pressure
+865;male;55-64;Foreigner;Hot Blooded
+865;male;55-64;Led Zeppelin;Ramble On
+865;male;55-64;Def Leppard;Photograph
+865;male;55-64;Cheap Trick;Surrender
+865;male;55-64;Boston;Peace Of Mind
+865;male;55-64;Boston;Foreplay/long Time
+625;male;35-44;Red Rider;Lunatic Fringe
+625;male;35-44;Led Zeppelin;Black Dog
+625;male;35-44;Cream;White Room
+625;male;35-44;Eddie Money;Take Me Home Tonight
+625;male;35-44;Supertramp;Give a Little Bit
+625;male;35-44;Bad Company;Feel Like Makin' Love
+625;male;35-44;Van Halen;Dance the Night Away
+625;male;35-44;Kansas;Carry On Wayward Son
+625;male;35-44;Tom Petty;You Wreck Me
+625;male;35-44;Led Zeppelin;D'yer Mak'er
+625;male;35-44;Thin Lizzy;The Boys Are Back In Town
+625;male;35-44;Billy Squier;Everybody Wants You
+625;male;35-44;Nazareth;Hair of the Dog
+187;female;45-54;Jimi Hendrix;Purple Haze
+187;female;45-54;Styx;Renegade
+187;female;45-54;AC/DC;Highway to Hell
+187;female;45-54;Cream;White Room
+187;female;45-54;Supertramp;The Logical Song
+187;female;45-54;Queen;Another One Bites the Dust
+187;female;45-54;AC/DC;Highway To Hell
+187;female;45-54;AC/DC;Dirty Deeds Done Dirt Cheap
+187;female;45-54;Styx;Renegade
+187;female;45-54;Fleetwood Mac;Don't Stop
+295;male;45-54;Van Halen;Dance the Night Away
+295;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+295;male;45-54;Aerosmith;Walk This Way
+295;male;45-54;Billy Squier;The Stroke
+295;male;45-54;AC/DC;Highway to Hell
+295;male;45-54;AC/DC;Hells Bells
+295;male;45-54;ZZ Top;La Grange
+295;male;45-54;Red Rider;Lunatic Fringe
+295;male;45-54;Van Halen;Dance The Night Away
+295;male;45-54;Boston;Foreplay / Long Time
+295;male;45-54;Foreigner;Juke Box Hero
+295;male;45-54;J. Geils Band;Centerfold
+295;male;45-54;Red Rider;Lunatic Fringe
+295;male;45-54;AC/DC;You Shook Me All Night Long
+1005;male;45-54;Pat Benatar;Heartbreaker
+1005;male;45-54;AC/DC;Highway to Hell
+1005;male;45-54;Foreigner;Head Games
+1005;male;45-54;Steve Miller Band;The Joker
+1005;male;45-54;Van Halen;Dance the Night Away
+1005;male;45-54;Aerosmith;Sweet Emotion
+1005;male;45-54;Police;Message In A Bottle
+1005;male;45-54;Pink Floyd;Young Lust
+714;male;18-24;Queen;Crazy Little Thing Called Love
+714;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+714;male;18-24;Steve Miller Band;The Joker
+714;male;18-24;Boston;Peace Of Mind
+714;male;18-24;Boston;Peace of Mind
+714;male;18-24;Bad Company;Rock And Roll Fantasy
+714;male;18-24;Queen;Another One Bites the Dust
+714;male;18-24;John Mellencamp;Small Town
+714;male;18-24;The Rolling Stones;Under My Thumb
+959;male;55-64;Stevie Nicks;Edge of Seventeen
+959;male;55-64;Boston;Smokin'
+959;male;55-64;Pink Floyd;Hey You
+959;male;55-64;Heart;Straight On
+959;male;55-64;The Who;Pinball Wizard
+959;male;55-64;Boston;Smokin'
+959;male;55-64;Pink Floyd;Hey You
+959;male;55-64;Foreigner;Urgent
+959;male;55-64;Journey;Wheel In the Sky
+959;male;55-64;Queen;Crazy Little Thing Called Love
+959;male;55-64;Queen / David Bowie;Under Pressure
+959;male;55-64;Pink Floyd;Run Like Hell
+959;male;55-64;Boston;Peace of Mind
+796;male;35-44;The Who;Baba O'Riley
+796;male;35-44;Yes;Roundabout
+796;male;35-44;Def Leppard;Photograph
+796;male;35-44;Eagles;The Long Run
+796;male;35-44;Creedence Clearwater Revival;Have You Ever Seen the Rain?
+796;male;35-44;Jethro Tull;Locomotive Breath
+796;male;35-44;Led Zeppelin;Immigrant Song
+796;male;35-44;Van Halen;Dance The Night Away
+796;male;35-44;Aerosmith;Dream On
+796;male;35-44;Cream;White Room
+345;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+345;female;25-34;Lynyrd Skynyrd;Free Bird
+345;female;25-34;The Rolling Stones;You Can't Always Get What You Want
+345;female;25-34;Pink Floyd;Comfortably Numb
+345;female;25-34;Foreigner;Head Games
+345;female;25-34;Judas Priest;Living After Midnight
+345;female;25-34;Steppenwolf;Magic Carpet Ride
+345;female;25-34;Creedence Clearwater Revival;Proud Mary
+345;female;25-34;Dire Straits;Sultans Of Swing
+345;female;25-34;Judas Priest;Living After Midnight
+345;female;25-34;Led Zeppelin;Immigrant Song
+518;male;45-54;Van Halen;Unchained
+518;male;45-54;Rush;Limelight
+518;male;45-54;Fleetwood Mac;Go Your Own Way
+518;male;45-54;Rush;Tom Sawyer
+518;male;45-54;Cars;Good Times Roll
+518;male;45-54;AC/DC;Highway To Hell
+518;male;45-54;Guns N' Roses;Knockin' On Heaven's Door
+518;male;45-54;Rush;Freewill
+518;male;45-54;AC/DC;Highway To Hell
+518;male;45-54;Rush;Freewill
+227;female;25-34;Dire Straits;Sultans Of Swing
+227;female;25-34;Led Zeppelin;Black Dog
+227;female;25-34;Ratt;Round And Round
+227;female;25-34;Pink Floyd;Young Lust
+227;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+227;female;25-34;The Rolling Stones;Under My Thumb
+227;female;25-34;Pink Floyd;Money
+227;female;25-34;Dire Straits;Sultans Of Swing
+227;female;25-34;Pink Floyd;Time
+227;female;25-34;Black Sabbath;Sweet Leaf
+688;male;55-64;Def Leppard;Photograph
+688;male;55-64;Foreigner;Urgent
+688;male;55-64;Led Zeppelin;All My Love
+688;male;55-64;Boston;Don't Look Back
+688;male;55-64;Joe Cocker;Feelin' Alright
+688;male;55-64;Judas Priest;Living After Midnight
+688;male;55-64;Pink Floyd;Hey You
+688;male;55-64;Boston;Something About You
+688;male;55-64;Pink Floyd;Comfortably Numb
+1106;male;25-34;Led Zeppelin;Stairway To Heaven
+1106;male;25-34;Black Sabbath;Sweet Leaf
+1106;male;25-34;Lynyrd Skynyrd;Free Bird
+1106;male;25-34;Led Zeppelin;Whole Lotta Love
+1106;male;25-34;Led Zeppelin;Immigrant Song
+1106;male;25-34;Def Leppard;Pour Some Sugar On Me
+1106;male;25-34;Rolling Stones;Honky Tonk Women
+1106;male;25-34;Dire Straits;Sultans Of Swing
+1153;male;25-34;Dire Straits;Sultans of Swing
+1153;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+1153;male;25-34;Lynyrd Skynyrd;Simple Man
+1153;male;25-34;Led Zeppelin;Stairway To Heaven
+1153;male;25-34;Bon Jovi;Livin' On A Prayer
+1153;male;25-34;Rush;Freewill
+1153;male;25-34;Ted Nugent;Stranglehold
+1153;male;25-34;Lynyrd Skynyrd;Simple Man
+1153;male;25-34;Led Zeppelin;Over the Hills and Far Away
+1153;male;25-34;Led Zeppelin;Over the Hills and Far Away
+713;male;55-64;Foreigner;Juke Box Hero
+713;male;55-64;Dire Straits;Money for Nothing
+713;male;55-64;Queen;We Will Rock You/we Are The Champions
+713;male;55-64;Pink Floyd;Money
+713;male;55-64;Cheap Trick;I Want You to Want Me
+713;male;55-64;Journey;Stone In Love
+713;male;55-64;Queen;We Will Rock You/we Are The Champions
+713;male;55-64;Electric Light Orchestra;Don't Bring Me Down
+713;male;55-64;Heart;Straight On
+713;male;55-64;Tom Petty;Runnin' Down a Dream
+145;male;35-44;Boston;Foreplay / Long Time
+145;male;35-44;Heart;Crazy On You
+145;male;35-44;Bad Company;Can't Get Enough
+145;male;35-44;Fleetwood Mac;Go Your Own Way
+145;male;35-44;Heart;Crazy On You
+145;male;35-44;Led Zeppelin;Black Dog
+145;male;35-44;Kansas;Carry on Wayward Son
+145;male;35-44;Kansas;Carry On Wayward Son
+145;male;35-44;Pat Benatar;Heartbreaker
+145;male;35-44;Who;Won't Get Fooled Again
+145;male;35-44;Cream;White Room
+145;male;35-44;Van Halen;Jump
+739;male;25-34;Led Zeppelin;Black Dog
+739;male;25-34;Led Zeppelin;Black Dog
+739;male;25-34;Heart;Barracuda
+739;male;25-34;Black Sabbath;Sweet Leaf
+739;male;25-34;Led Zeppelin;Stairway to Heaven
+739;male;25-34;John Mellencamp;Jack & Diane
+739;male;25-34;Led Zeppelin;Black Dog
+739;male;25-34;Lynyrd Skynyrd;Simple Man
+739;male;25-34;Lynyrd Skynyrd;Simple Man
+739;male;25-34;Black Sabbath;Sweet Leaf
+739;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+188;female;65+;Led Zeppelin;Over the Hills and Far Away
+188;female;65+;The Who;Baba O'Riley
+188;female;65+;Aerosmith;Dream On
+188;female;65+;Yes;I've Seen All Good People
+188;female;65+;Journey;Who's Crying Now
+188;female;65+;Aerosmith;Dream On
+188;female;65+;Yes;I've Seen All Good People
+188;female;65+;Journey;Wheel In The Sky
+188;female;65+;Led Zeppelin;D'yer Mak'er
+188;female;65+;Boston;Don't Look Back
+1142;male;18-24;Tom Petty;You Don't Know How It Feels
+1142;male;18-24;Sex Pistols;God Save The Queen
+1142;male;18-24;Queen;Crazy Little Thing Called Love
+1142;male;18-24;Jethro Tull;Locomotive Breath
+1142;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+1142;male;18-24;The Rolling Stones;Honky Tonk Women
+1142;male;18-24;Elton John;Tiny Dancer
+1142;male;18-24;The Rolling Stones;Honky Tonk Women
+778;male;55-64;Guns N' Roses;Knockin' On Heaven's Door
+778;male;55-64;Pink Floyd;Hey You
+778;male;55-64;Heart;Barracuda
+778;male;55-64;Def Leppard;Photograph
+778;male;55-64;Styx;Too Much Time On My Hands
+778;male;55-64;.38 Special;Hold On Loosely
+778;male;55-64;Supertramp;The Logical Song
+778;male;55-64;Boston;More Than a Feeling
+778;male;55-64;Pink Floyd;Money
+778;male;55-64;Boston;Rock And Roll Band
+1097;male;25-34;ZZ Top;Gimme All Your Lovin'
+1097;male;25-34;Led Zeppelin;The Ocean
+1097;male;25-34;David Essex;Rock On
+1097;male;25-34;Led Zeppelin;Whole Lotta Love
+1097;male;25-34;Jimi Hendrix;Purple Haze
+1097;male;25-34;Bad Company;Shooting Star
+1097;male;25-34;Led Zeppelin;Ramble On
+1097;male;25-34;Lynyrd Skynyrd;Simple Man
+1097;male;25-34;Pink Floyd;Have a Cigar
+1097;male;25-34;Led Zeppelin;Rock and Roll
+1097;male;25-34;Lynyrd Skynyrd;Gimme Three Steps
+1097;male;25-34;Dire Straits;Sultans Of Swing
+683;female;25-34;Pink Floyd;Money/
+683;female;25-34;Dire Straits;Sultans of Swing
+683;female;25-34;Black Sabbath;Sweet Leaf
+683;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+683;female;25-34;Lynyrd Skynyrd;Simple Man
+683;female;25-34;The Jimi Hendrix Experience;Fire
+683;female;25-34;The Guess Who;American Woman
+683;female;25-34;Dire Straits;Sultans Of Swing
+683;female;25-34;Pink Floyd;Money
+683;female;25-34;Lynyrd Skynyrd;Free Bird
+640;female;35-44;AC/DC;Back In Black
+640;female;35-44;Queen;Fat Bottomed Girls
+640;female;35-44;Queen;Another One Bites The Dust
+640;female;35-44;Yes;Long Distance Runaround/the Fish
+640;female;35-44;AC/DC;Back In Black
+640;female;35-44;Queen;Bohemian Rhapsody
+640;female;35-44;Whitesnake;Here I Go Again
+640;female;35-44;Queen;Bohemian Rhapsody
+640;female;35-44;Aerosmith;Dream On
+640;female;35-44;AC/DC;You Shook Me All Night Long
+640;female;35-44;Rush;Limelight
+640;female;35-44;Queen;Another One Bites The Dust
+640;female;35-44;John Mellencamp;Jack & Diane
+428;male;25-34;Led Zeppelin;Hey Hey What Can I Do
+428;male;25-34;Foreigner;Cold As Ice
+428;male;25-34;Lynyrd Skynyrd;Free Bird
+428;male;25-34;Led Zeppelin;Misty Mountain Hop
+428;male;25-34;Led Zeppelin;Over The Hills And Far Away
+428;male;25-34;Led Zeppelin;Immigrant Song
+428;male;25-34;Cheap Trick;I Want You to Want Me
+428;male;25-34;Black Sabbath;Sweet Leaf
+428;male;25-34;Lynyrd Skynyrd;Free Bird
+428;male;25-34;Led Zeppelin;Rock and Roll
+428;male;25-34;Led Zeppelin;Whole Lotta Love
+428;male;25-34;Stone Temple Pilots;Plush
+428;male;25-34;Night Ranger;Sister Christian
+372;male;45-54;Aerosmith;Back in the Saddle
+372;male;45-54;Journey;Any Way You Want It
+372;male;45-54;Van Halen;Unchained
+372;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+372;male;45-54;Triumph;Lay It On The Line
+372;male;45-54;Bon Jovi;You Give Love A Bad Name
+372;male;45-54;.38 Special;Caught Up In You
+372;male;45-54;Creedence Clearwater Revival;Have You Ever Seen the Rain?
+372;male;45-54;Golden Earring;Radar Love
+372;male;45-54;Foreigner;Urgent
+372;male;45-54;Styx;Too Much Time On My Hands
+372;male;45-54;Triumph;Lay It On The Line
+372;male;45-54;Styx;Too Much Time On My Hands
+372;male;45-54;Aerosmith;Sweet Emotion
+372;male;45-54;Van Halen;Dance The Night Away
+372;male;45-54;J. Geils Band;Centerfold
+1171;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+1171;male;18-24;Bad Company;Rock And Roll Fantasy
+1171;male;18-24;Triumph;Lay It On The Line
+1171;male;18-24;The Rolling Stones;Under My Thumb
+1171;male;18-24;Pat Benatar;Heartbreaker
+1171;male;18-24;Heart;Crazy On You
+1171;male;18-24;The Rolling Stones;Start Me Up
+1171;male;18-24;Queen;Crazy Little Thing Called Love
+952;male;18-24;The Rolling Stones;Honky Tonk Women
+952;male;18-24;Toto;Hold the Line
+952;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+952;male;18-24;Bad Company;Rock And Roll Fantasy
+952;male;18-24;Cars;My Best Friend's Girl
+952;male;18-24;Guns N' Roses;Sweet Child O' Mine
+952;male;18-24;Queen;Crazy Little Thing Called Love
+952;male;18-24;ZZ Top;La Grange
+952;male;18-24;Tom Petty & The Heartbreakers;Don't Do Me Like That
+866;male;55-64;Boston;Foreplay/long Time
+866;male;55-64;.38 Special;Hold On Loosely
+866;male;55-64;Guns N' Roses;Paradise City
+866;male;55-64;Queen;Crazy Little Thing Called Love
+866;male;55-64;Pink Floyd;Comfortably Numb
+866;male;55-64;Boston;Don't Look Back
+866;male;55-64;Boston;More Than a Feeling
+866;male;55-64;Yes;Roundabout
+866;male;55-64;ZZ Top;Tube Snake Boogie
+866;male;55-64;Led Zeppelin;Stairway to Heaven
+866;male;55-64;Foreigner;Urgent
+349;male;35-44;Aerosmith;Walk This Way
+349;male;35-44;Led Zeppelin;Over The Hills And Far Away
+349;male;35-44;Heart;Magic Man
+349;male;35-44;Foreigner;Cold As Ice
+349;male;35-44;Queen;Killer Queen
+349;male;35-44;Journey;Lights
+349;male;35-44;Aerosmith;Dream On
+349;male;35-44;John Mellencamp;Hurts So Good
+349;male;35-44;Kiss;Rock And Roll All Nite
+349;male;35-44;Van Halen;Dancing In The Street
+1031;male;35-44;Boston;Foreplay / Long Time
+1031;male;35-44;Fleetwood Mac;The Chain
+1031;male;35-44;Police;Don't Stand So Close To Me
+1031;male;35-44;Billy Joel;Piano Man
+1031;male;35-44;Journey;Who's Crying Now
+1031;male;35-44;Yes;Roundabout
+1031;male;35-44;Led Zeppelin;Over the Hills and Far Away
+1031;male;35-44;The Rolling Stones;Beast of Burden
+1031;male;35-44;Boston;Feelin' Satisfied
+1031;male;35-44;John Mellencamp;Hurts So Good
+1031;male;35-44;Foghat;Slow Ride
+1114;male;25-34;Led Zeppelin;Stairway to Heaven
+1114;male;25-34;Led Zeppelin;Immigrant Song
+1114;male;25-34;Lynyrd Skynyrd;Simple Man
+1114;male;25-34;Led Zeppelin;Immigrant Song
+1114;male;25-34;Dire Straits;Sultans Of Swing
+1114;male;25-34;Dire Straits;Sultans of Swing
+1114;male;25-34;AC/DC;Dirty Deeds Done Dirt Cheap
+1114;male;25-34;David Essex;Rock On
+1114;male;25-34;Metallica;Enter Sandman
+1114;male;25-34;Lynyrd Skynyrd;Simple Man
+1114;male;25-34;Black Sabbath;Sweet Leaf
+1114;male;25-34;AC/DC;Back In Black
+239;male;18-24;The Rolling Stones;Start Me Up
+239;male;18-24;The Rolling Stones;Beast of Burden
+239;male;18-24;The Rolling Stones;You Can't Always Get What You Want
+239;male;18-24;Cheap Trick;I Want You to Want Me
+239;male;18-24;Foreigner;Hot Blooded
+239;male;18-24;The Rolling Stones;Start Me Up
+239;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+239;male;18-24;The Rolling Stones;Start Me Up
+982;female;55-64;Pink Floyd;Money/
+982;female;55-64;Foreigner;Juke Box Hero
+982;female;55-64;Def Leppard;Photograph
+982;female;55-64;Queen;We Will Rock You/we Are The Champions
+982;female;55-64;Pink Floyd;Run Like Hell
+982;female;55-64;Deep Purple;Woman From Tokyo
+982;female;55-64;Pink Floyd;Time
+982;female;55-64;Cheap Trick;Surrender
+982;female;55-64;AC/DC;Dirty Deeds Done Dirt Cheap
+982;female;55-64;Derek & The Dominos;Layla
+982;female;55-64;Pink Floyd;Comfortably Numb
+765;male;45-54;Van Halen;Unchained
+765;male;45-54;Electric Light Orchestra;Don't Bring Me Down
+765;male;45-54;.38 Special;Hold On Loosely
+765;male;45-54;Boston;Feelin' Satisfied
+765;male;45-54;The Guess Who;American Woman
+765;male;45-54;Journey;Don't Stop Believin'
+765;male;45-54;Lynyrd Skynyrd;What's Your Name
+412;female;55-64;Genesis;That's All
+412;female;55-64;Billy Squier;The Stroke
+412;female;55-64;Cheap Trick;Surrender
+412;female;55-64;Pink Floyd;Money/
+412;female;55-64;Foreigner;Head Games
+412;female;55-64;Cars;My Best Friend's Girl
+412;female;55-64;Santana;Evil Ways
+412;female;55-64;Foreigner;Juke Box Hero
+412;female;55-64;Queen;We Will Rock You/we Are The Champions
+412;female;55-64;Def Leppard;Photograph
+412;female;55-64;Pink Floyd;Money/
+412;female;55-64;Boston;More Than a Feeling
+573;male;45-54;AC/DC;You Shook Me All Night Long
+573;male;45-54;Red Rider;Lunatic Fringe
+573;male;45-54;ZZ Top;Cheap Sunglasses
+573;male;45-54;Rush;Limelight
+573;male;45-54;Lynyrd Skynyrd;Sweet Home Alabama/
+573;male;45-54;Aerosmith;Sweet Emotion
+573;male;45-54;Talking Heads;Stay Up Late
+573;male;45-54;Pink Floyd;Young Lust
+573;male;45-54;Yes;Long Distance Runaround/the Fish
+573;male;45-54;Cars;Good Times Roll
+573;male;45-54;J. Geils Band;Centerfold
+573;male;45-54;Rush;Limelight
+985;female;55-64;Boston;Rock And Roll Band
+985;female;55-64;Foreigner;Head Games
+985;female;55-64;38 Special;Hold On Loosely
+985;female;55-64;Boston;More Than A Feeling
+985;female;55-64;The Rolling Stones;Under My Thumb
+985;female;55-64;Aerosmith;Sweet Emotion
+985;female;55-64;Lynyrd Skynyrd;Sweet Home Alabama
+985;female;55-64;Queen;Crazy Little Thing Called Love
+985;female;55-64;Guns N' Roses;Knockin' On Heaven's Door
+179;male;45-54;Boston;Foreplay/long Time
+179;male;45-54;Rush;Tom Sawyer
+179;male;45-54;Journey;Don't Stop Believin'
+179;male;45-54;AC/DC;Highway To Hell
+179;male;45-54;Rush;The Spirit Of Radio
+179;male;45-54;AC/DC;Highway To Hell
+179;male;45-54;AC/DC;Back In Black
+179;male;45-54;Journey;Any Way You Want It
+179;male;45-54;Phil Collins;In The Air Tonight
+179;male;45-54;Rush;Limelight
+179;male;45-54;Aerosmith;Walk This Way
+179;male;45-54;Queen;Crazy Little Thing Called Love
+179;male;45-54;Journey;Lights
+179;male;45-54;Pretenders;Brass In Pocket
+114;female;25-34;Eagles;Take It Easy
+114;female;25-34;Black Sabbath;Sweet Leaf
+114;female;25-34;Led Zeppelin;Immigrant Song
+114;female;25-34;Pink Floyd;Young Lust
+114;female;25-34;Pink Floyd;Money/
+114;female;25-34;Dire Straits;Sultans Of Swing
+114;female;25-34;Dire Straits;Sultans of Swing
+114;female;25-34;Judas Priest;Living After Midnight
+114;female;25-34;Heart;Barracuda
+1110;male;45-54;Rush;Freewill
+1110;male;45-54;Peter Gabriel;In Your Eyes
+1110;male;45-54;Queen;Another One Bites The Dust
+1110;male;45-54;Rush;Limelight
+1110;male;45-54;Foreigner;Head Games
+1110;male;45-54;Bryan Adams;Summer Of '69
+1110;male;45-54;Queen;Crazy Little Thing Called Love
+1110;male;45-54;Sex Pistols;God Save The Queen
+1110;male;45-54;Led Zeppelin;Over the Hills and Far Away
+1110;male;45-54;Queen;Crazy Little Thing Called Love
+741;male;65+;Yes;I've Seen All Good People
+741;male;65+;Montrose;Bad Motor Scooter
+741;male;65+;Joe Walsh;Rocky Mountain Way
+741;male;65+;Alice Cooper;School's Out
+741;male;65+;Phil Collins;I Don't Care Anymore
+741;male;65+;Aerosmith;Dream On
+741;male;65+;Yes;I've Seen All Good People
+741;male;65+;The Marshall Tucker Band;Can't You See
+681;male;18-24;Bob Seger;Old Time Rock & Roll
+681;male;18-24;Boston;Foreplay / Long Time
+681;male;18-24;Phil Collins;In The Air Tonight
+681;male;18-24;The Rolling Stones;Jumpin' Jack Flash
+681;male;18-24;Steppenwolf;Magic Carpet Ride
+681;male;18-24;AC/DC;Hells Bells
+681;male;18-24;Phil Collins;I Don't Care Anymore
+207;male;55-64;Led Zeppelin;Hey Hey What Can I Do
+207;male;55-64;Thin Lizzy;The Boys Are Back In Town
+207;male;55-64;Def Leppard;Photograph
+207;male;55-64;Led Zeppelin;Kashmir
+207;male;55-64;Boston;More Than a Feeling
+207;male;55-64;Def Leppard;Photograph
+207;male;55-64;Foreigner;Urgent
+207;male;55-64;Boston;Peace of Mind
+207;male;55-64;Pink Floyd;Hey You
+180;male;55-64;Pink Floyd;Time
+180;male;55-64;Def Leppard;Photograph
+180;male;55-64;The Rolling Stones;Beast of Burden
+180;male;55-64;Boston;Don't Look Back
+180;male;55-64;Queen;Crazy Little Thing Called Love
+180;male;55-64;Pink Floyd;Hey You
+180;male;55-64;Journey;Lights
+180;male;55-64;Boston;Something About You
+180;male;55-64;Foreigner;Hot Blooded
+180;male;55-64;Whitesnake;Here I Go Again
+180;male;55-64;Pink Floyd;Comfortably Numb
+655;female;45-54;Foreigner;Head Games
+655;female;45-54;Queen;Crazy Little Thing Called Love
+655;female;45-54;Van Halen;Dance The Night Away
+655;female;45-54;.38 Special;Hold On Loosely
+655;female;45-54;AC/DC;You Shook Me All Night Long
+655;female;45-54;ZZ Top;Tube Snake Boogie
+655;female;45-54;John Mellencamp;Small Town
+655;female;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+655;female;45-54;Styx;Renegade
+655;female;45-54;Phil Collins;In the Air Tonight
+655;female;45-54;Journey;Any Way You Want It
+655;female;45-54;Led Zeppelin;Immigrant Song
+655;female;45-54;AC/DC;Highway to Hell
+1060;male;35-44;Steve Miller Band;Fly Like an Eagle
+1060;male;35-44;Led Zeppelin;Ramble On
+1060;male;35-44;Fleetwood Mac;Gypsy
+1060;male;35-44;Eagles;Take It Easy
+1060;male;35-44;Tom Petty & The Heartbreakers;American Girl
+1060;male;35-44;ZZ Top;Tube Snake Boogie
+1060;male;35-44;Rolling Stones;Honky Tonk Women
+1060;male;35-44;Fleetwood Mac;The Chain
+1060;male;35-44;Eddie Money;Two Tickets to Paradise
+1060;male;35-44;Lynyrd Skynyrd;Free Bird
+1060;male;35-44;Queen;Killer Queen
+1060;male;35-44;Heart;Barracuda
+1060;male;35-44;Thin Lizzy;The Boys Are Back In Town
+623;female;65+;Queen;Somebody to Love
+623;female;65+;The Who;Baba O'Riley
+623;female;65+;Who;Won't Get Fooled Again
+623;female;65+;Steve Miller Band;Fly Like an Eagle
+623;female;65+;Led Zeppelin;Over the Hills and Far Away
+623;female;65+;Edgar Winter Group;Frankenstein
+623;female;65+;AC/DC;Hells Bells
+623;female;65+;Who;Won't Get Fooled Again
+623;female;65+;Montrose;Bad Motor Scooter
+623;female;65+;Jimi Hendrix;Purple Haze
+623;female;65+;The Marshall Tucker Band;Can't You See
+623;female;65+;The Who;Baba O'Riley
+963;male;25-34;Led Zeppelin;Stairway to Heaven
+963;male;25-34;Led Zeppelin;All My Love
+963;male;25-34;Black Sabbath;Sweet Leaf
+963;male;25-34;Lynyrd Skynyrd;Free Bird
+963;male;25-34;Def Leppard;Photograph
+963;male;25-34;Led Zeppelin;Kashmir
+963;male;25-34;Pink Floyd;Money
+963;male;25-34;Judas Priest;Living After Midnight
+963;male;25-34;Led Zeppelin;Stairway To Heaven
+963;male;25-34;Led Zeppelin;Ramble On
+963;male;25-34;Van Halen;Runnin' With The Devil
+963;male;25-34;Bad Company;Rock And Roll Fantasy
+963;male;25-34;Led Zeppelin;All My Love
+963;male;25-34;Led Zeppelin;Rock and Roll
+963;male;25-34;Black Sabbath;Sweet Leaf
+963;male;25-34;Lynyrd Skynyrd;Simple Man
+948;male;45-54;The Rolling Stones;Start Me Up
+948;male;45-54;Journey;Any Way You Want It
+948;male;45-54;J. Geils Band;Centerfold
+948;male;45-54;Journey;Don't Stop Believin'
+948;male;45-54;Skid Row;I Remember You
+948;male;45-54;Aerosmith;Come Together
+948;male;45-54;Pink Floyd;Young Lust
+948;male;45-54;Pretenders;Brass In Pocket
+948;male;45-54;Montrose;Bad Motor Scooter
+948;male;45-54;AC/DC;Hells Bells
+948;male;45-54;Ozzy Osbourne;Flying High Again
+948;male;45-54;Led Zeppelin;Stairway To Heaven
+462;female;35-44;AC/DC;You Shook Me All Night Long
+462;female;35-44;AC/DC;Thunderstruck
+462;female;35-44;AC/DC;You Shook Me All Night Long
+462;female;35-44;Heart;Crazy On You
+462;female;35-44;Queen;Another One Bites the Dust
+462;female;35-44;The Doobie Brothers;Black Water
+462;female;35-44;John Mellencamp;Pink Houses
+462;female;35-44;Queen;Fat Bottomed Girls
+462;female;35-44;Led Zeppelin;Kashmir
+462;female;35-44;Queen;We Will Rock You/we Are The Champions
+462;female;35-44;Queen;Fat Bottomed Girls
+1008;male;45-54;Molly Hatchet;Flirtin' With Disaster
+1008;male;45-54;Rush;Tom Sawyer
+1008;male;45-54;Rush;Tom Sawyer
+1008;male;45-54;Styx;Renegade
+1008;male;45-54;AC/DC;Highway To Hell
+1008;male;45-54;Blue Oyster Cult;Burnin' For You
+1008;male;45-54;Foreigner;Hot Blooded
+1008;male;45-54;Electric Light Orchestra;Don't Bring Me Down
+1008;male;45-54;The Rolling Stones;Start Me Up
+1008;male;45-54;Supertramp;The Logical Song
+355;male;45-54;AC/DC;Highway To Hell
+355;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+355;male;45-54;Billy Idol;Rebel Yell
+355;male;45-54;Van Halen;Jump
+355;male;45-54;Pat Benatar;Heartbreaker
+355;male;45-54;Foreigner;Head Games
+355;male;45-54;Journey;Lights
+355;male;45-54;Van Halen;Beautiful Girls
+355;male;45-54;Fleetwood Mac;Don't Stop
+355;male;45-54;The Rolling Stones;Sympathy for the Devil
+483;male;65+;The Who;Behind Blue Eyes
+483;male;65+;Steve Miller Band;The Joker
+483;male;65+;The Who;Baba O'Riley
+483;male;65+;Yes;I've Seen All Good People
+483;male;65+;The Who;Behind Blue Eyes
+483;male;65+;Tom Petty & The Heartbreakers;American Girl
+483;male;65+;Yes;I've Seen All Good People
+483;male;65+;Deep Purple;Smoke On The Water
+483;male;65+;Led Zeppelin;Over the Hills and Far Away
+483;male;65+;Journey;Any Way You Want It
+483;male;65+;Van Halen;Hot For Teacher
+483;male;65+;Steve Miller Band;The Joker
+396;male;25-34;Black Sabbath;Sweet Leaf
+396;male;25-34;Led Zeppelin;D'yer Mak'er
+396;male;25-34;Led Zeppelin;Misty Mountain Hop
+396;male;25-34;Lynyrd Skynyrd;Free Bird
+396;male;25-34;Joe Walsh;Life's Been Good
+396;male;25-34;Lynyrd Skynyrd;Free Bird
+396;male;25-34;Boston;Something About You
+396;male;25-34;Pink Floyd;Hey You
+396;male;25-34;Led Zeppelin;Misty Mountain Hop
+396;male;25-34;Led Zeppelin;Over the Hills and Far Away
+396;male;25-34;Led Zeppelin;D'yer Mak'er
+859;female;25-34;Dire Straits;Sultans of Swing
+859;female;25-34;John Mellencamp;Jack & Diane
+859;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+859;female;25-34;Foreigner;Urgent
+859;female;25-34;Judas Priest;Living After Midnight
+859;female;25-34;Yes;Owner of a Lonely Heart
+859;female;25-34;Steppenwolf;Magic Carpet Ride
+859;female;25-34;Led Zeppelin;Immigrant Song
+859;female;25-34;Dire Straits;Sultans of Swing
+859;female;25-34;Judas Priest;Living After Midnight
+859;female;25-34;War;Low Rider
+859;female;25-34;Led Zeppelin;Stairway To Heaven
+979;male;45-54;The Rolling Stones;Start Me Up
+979;male;45-54;Aerosmith;Walk This Way
+979;male;45-54;J. Geils Band;Centerfold
+979;male;45-54;Ozzy Osbourne;Flying High Again
+979;male;45-54;Boston;Feelin' Satisfied
+979;male;45-54;38 Special;Hold On Loosely
+979;male;45-54;Tom Petty & The Heartbreakers;Don't Do Me Like That
+979;male;45-54;AC/DC;You Shook Me All Night Long
+979;male;45-54;The Rolling Stones;Start Me Up
+979;male;45-54;Boston;Feelin' Satisfied
+979;male;45-54;Skid Row;I Remember You
+979;male;45-54;Foreigner;Double Vision
+979;male;45-54;Journey;Who's Crying Now
+979;male;45-54;Styx;Renegade
+979;male;45-54;Supertramp;The Logical Song
+979;male;45-54;Aerosmith;Sweet Emotion
+979;male;45-54;Foreigner;Juke Box Hero
+979;male;45-54;Pretenders;Brass In Pocket
+661;female;25-34;Aerosmith;Come Together
+661;female;25-34;Creedence Clearwater Revival;Proud Mary
+661;female;25-34;Lynyrd Skynyrd;Simple Man
+661;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+661;female;25-34;Jimi Hendrix;Foxey Lady
+661;female;25-34;Black Sabbath;Sweet Leaf
+661;female;25-34;Queen;Another One Bites the Dust
+661;female;25-34;Lynyrd Skynyrd;What's Your Name
+661;female;25-34;Lynyrd Skynyrd;Gimme Three Steps
+661;female;25-34;Pink Floyd;Hey You
+661;female;25-34;Black Sabbath;Sweet Leaf
+661;female;25-34;Led Zeppelin;Immigrant Song
+661;female;25-34;Jimi Hendrix Experience;All Along The Watchtower
+661;female;25-34;ZZ Top;Gimme All Your Lovin'
+414;female;35-44;AC/DC;Back In Black
+414;female;35-44;AC/DC;T.N.T.
+414;female;35-44;Boston;More Than a Feeling
+414;female;35-44;Queen;Another One Bites the Dust
+414;female;35-44;AC/DC;Hells Bells
+414;female;35-44;Stevie Nicks;Edge of Seventeen
+414;female;35-44;Lynyrd Skynyrd;Sweet Home Alabama
+414;female;35-44;Queen;Somebody to Love
+414;female;35-44;AC/DC;Hells Bells
+414;female;35-44;AC/DC;You Shook Me All Night Long
+414;female;35-44;Queen;Bohemian Rhapsody
+414;female;35-44;Paul McCartney;Live and Let Die
